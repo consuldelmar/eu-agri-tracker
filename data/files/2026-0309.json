@@ -9,7 +9,7 @@
  "committees": [],
  "people": [],
  "started": "2026-10-13",
- "last_activity": "2026-11-27",
+ "last_activity": "2026-11-30",
  "events": [
   {
    "date": "2026-10-15",
@@ -61,21 +61,21 @@
    "source": "council"
   },
   {
-   "id": "council-agenda-CM-5176-2026-INIT",
+   "id": "council-agenda-ST-16487-2026-INIT",
    "date": "2026-12-02",
    "body": "Coreper I",
-   "title": "Orden del día (CM 5176/26)",
-   "url": "https://data.consilium.europa.eu/doc/document/CM-5176-2026-INIT/en/pdf",
+   "title": "Orden del día (ST 16487/26)",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16487-2026-INIT/en/pdf",
    "source": "council"
   }
  ],
  "scheduled": [
   {
-   "id": "council-agenda-CM-5176-2026-INIT",
+   "id": "council-agenda-ST-16487-2026-INIT",
    "date": "2026-12-02",
    "body": "Coreper I",
-   "title": "Orden del día (CM 5176/26)",
-   "url": "https://data.consilium.europa.eu/doc/document/CM-5176-2026-INIT/en/pdf",
+   "title": "Orden del día (ST 16487/26)",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16487-2026-INIT/en/pdf",
    "source": "council"
   }
  ],
@@ -147,11 +147,11 @@
    "meeting_date": null
   },
   {
-   "id": "CM-5176-2026-INIT",
-   "code": "CM 5176/26",
-   "date": "2026-11-27",
+   "id": "ST-16487-2026-INIT",
+   "code": "ST 16487/26",
+   "date": "2026-11-30",
    "title": "PERMANENT REPRESENTATIVES COMMITTEE (Part 1)",
-   "url": "https://data.consilium.europa.eu/doc/document/CM-5176-2026-INIT/en/pdf",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16487-2026-INIT/en/pdf",
    "kind": "agenda",
    "body": "Coreper I",
    "step": "Orientación general",

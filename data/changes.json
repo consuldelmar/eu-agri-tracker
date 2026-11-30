@@ -1813,5 +1813,71 @@
   "importance": "high",
   "seen": "2026-11-30",
   "file_id": "2026-0268"
+ },
+ {
+  "id": "0e667cf137ef",
+  "date": "2026-11-27",
+  "ref": "2025/0106(COD)",
+  "kind": "event",
+  "text": "2026-11-27: Publicado en el Diario Oficial",
+  "url": "",
+  "importance": "high",
+  "seen": "2026-11-30",
+  "file_id": "2025-0106"
+ },
+ {
+  "id": "dd13ce6d10a1",
+  "date": "2026-11-30",
+  "ref": "2025/0106(COD)",
+  "kind": "status",
+  "text": "Expediente concluido",
+  "url": "",
+  "importance": "high",
+  "seen": "2026-11-30",
+  "file_id": "2025-0106"
+ },
+ {
+  "id": "563bb8230a76",
+  "date": "2026-11-30",
+  "ref": "2023/0227(COD)",
+  "kind": "scheduled",
+  "text": "Previsto: Coreper I, 2026-12-02 — Orden del día (ST 16487/26)",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-16487-2026-INIT/en/pdf",
+  "importance": "high",
+  "seen": "2026-11-30",
+  "file_id": "2023-0227"
+ },
+ {
+  "id": "453c2829cdd7",
+  "date": "2026-11-30",
+  "ref": "2026/0310(NLE)",
+  "kind": "scheduled",
+  "text": "Previsto: Coreper I, 2026-12-02 — Orden del día (ST 16487/26)",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-16487-2026-INIT/en/pdf",
+  "importance": "high",
+  "seen": "2026-11-30",
+  "file_id": "2026-0310"
+ },
+ {
+  "id": "de8c3143aa7c",
+  "date": "2026-11-30",
+  "ref": "2026/0309(NLE)",
+  "kind": "scheduled",
+  "text": "Previsto: Coreper I, 2026-12-02 — Orden del día (ST 16487/26)",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-16487-2026-INIT/en/pdf",
+  "importance": "high",
+  "seen": "2026-11-30",
+  "file_id": "2026-0309"
+ },
+ {
+  "id": "9e45bdf8b650",
+  "date": "2026-11-30",
+  "ref": "2026/0311(NLE)",
+  "kind": "scheduled",
+  "text": "Previsto: Coreper I, 2026-12-02 — Orden del día (ST 16487/26)",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-16487-2026-INIT/en/pdf",
+  "importance": "high",
+  "seen": "2026-11-30",
+  "file_id": "2026-0311"
  }
 ]

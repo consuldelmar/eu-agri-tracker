@@ -4,8 +4,8 @@
  "type": "COD",
  "title": "Incorporación al Derecho de la Unión de medidas adoptadas por varias organizaciones regionales de ordenación pesquera",
  "title_en": "Implementation into Union law of measures adopted by several Regional Fisheries Management Organisations",
- "stage": "Acto firmado",
- "ongoing": true,
+ "stage": "Publicado en el Diario Oficial",
+ "ongoing": false,
  "committees": [
   {
    "code": "PECH",
@@ -73,7 +73,7 @@
   }
  ],
  "started": "2025-06-16",
- "last_activity": "2026-10-21",
+ "last_activity": "2026-11-27",
  "events": [
   {
    "date": "2025-06-16",
@@ -223,6 +223,12 @@
    "type": "SIGNATURE",
    "title": "Acto firmado",
    "docs": []
+  },
+  {
+   "date": "2026-11-27",
+   "type": "PUBLICATION_OFFICIAL_JOURNAL",
+   "title": "Publicado en el Diario Oficial",
+   "docs": []
   }
  ],
  "docs": [
@@ -289,7 +295,7 @@
    "source": "ep",
    "body": "Pleno del PE",
    "title": "Votación (punto V-38)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-09-15_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-09-15_ES.html",
    "refs": [
     "2025/0106(COD)"
    ]
@@ -310,7 +316,7 @@
    "date": "2026-09-15",
    "body": "Pleno del PE",
    "title": "Votación (punto V-38)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-09-15_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-09-15_ES.html",
    "source": "ep"
   },
   {
@@ -391,8 +397,6 @@
    "meeting_date": null
   }
  ],
- "followed": false,
- "follow_url": "",
  "tags": [
   "Pesca"
  ],
@@ -457,17 +461,19 @@
    {
     "key": "published",
     "label": "Diario Oficial",
-    "state": "current",
-    "date": null,
-    "detail": ""
+    "state": "done",
+    "date": "2026-11-27",
+    "detail": "publicado"
    }
   ],
-  "done": 8,
+  "done": 9,
   "total": 9,
-  "current": "published",
+  "current": null,
   "current_label": "Diario Oficial",
-  "hint": "Publicación en el Diario Oficial",
+  "hint": "",
   "next_label": "",
   "next_date": null
- }
+ },
+ "followed": false,
+ "follow_url": ""
 }
