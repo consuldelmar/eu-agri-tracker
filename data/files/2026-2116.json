@@ -41,8 +41,6 @@
  "agenda": [],
  "scheduled": [],
  "council_docs": [],
- "followed": false,
- "follow_url": "",
  "tags": [
   "Cohesión"
  ],
@@ -77,5 +75,7 @@
   "hint": "La comisión del PE prepara y vota su informe",
   "next_label": "Pleno del PE",
   "next_date": null
- }
+ },
+ "followed": false,
+ "follow_url": ""
 }

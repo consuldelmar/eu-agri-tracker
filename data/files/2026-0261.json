@@ -75,6 +75,15 @@
    "since": "2026-11-04"
   },
   {
+   "id": "204418",
+   "name": "Nora MEBAREK",
+   "group": "S&D",
+   "country": "FR",
+   "role": "shadow",
+   "committee": "REGI",
+   "since": "2026-11-24"
+  },
+  {
    "id": "204419",
    "name": "Sandro GOZI",
    "group": "Renew",
@@ -82,6 +91,24 @@
    "role": "shadow",
    "committee": "REGI",
    "since": "2026-11-04"
+  },
+  {
+   "id": "256813",
+   "name": "Vladimir PREBILIČ",
+   "group": "Verts/ALE",
+   "country": "SI",
+   "role": "shadow",
+   "committee": "REGI",
+   "since": "2026-11-26"
+  },
+  {
+   "id": "30482",
+   "name": "Younous OMARJEE",
+   "group": "The Left",
+   "country": "FR",
+   "role": "shadow",
+   "committee": "REGI",
+   "since": "2026-11-18"
   },
   {
    "id": "256920",
@@ -165,6 +192,15 @@
    "since": "2026-11-17"
   },
   {
+   "id": "256990",
+   "name": "Anna STROLENBERG",
+   "group": "Verts/ALE",
+   "country": "NL",
+   "role": "opinion_shadow",
+   "committee": "LIBE",
+   "since": "2026-11-25"
+  },
+  {
    "id": "197574",
    "name": "Damien CARÊME",
    "group": "The Left",
@@ -175,19 +211,40 @@
   }
  ],
  "started": "2026-11-11",
- "last_activity": "2026-11-11",
+ "last_activity": "2026-11-27",
  "events": [
   {
    "date": "2026-11-11",
    "type": "REFERRAL",
    "title": "Remitido a comisión",
    "docs": []
+  },
+  {
+   "date": "2026-11-27",
+   "type": "COMMITTEE_TABLING_AMENDMENT",
+   "title": "Enmiendas presentadas en comisión",
+   "docs": [
+    {
+     "id": "REGI-AM-798618",
+     "title": "Enmiendas en comisión REGI (798618)",
+     "url": "https://www.europarl.europa.eu/doceo/document/REGI-AM-798618_EN.pdf",
+     "kind": "committee_amendments"
+    }
+   ]
   }
  ],
- "docs": [],
+ "docs": [
+  {
+   "id": "REGI-AM-798618",
+   "title": "Enmiendas en comisión REGI (798618)",
+   "url": "https://www.europarl.europa.eu/doceo/document/REGI-AM-798618_EN.pdf",
+   "kind": "committee_amendments",
+   "date": "2026-11-27"
+  }
+ ],
  "amendments": {
   "plenary": 0,
-  "committee_documents": 0
+  "committee_documents": 1
  },
  "ep_scheduled": [],
  "links": {

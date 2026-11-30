@@ -1736,5 +1736,82 @@
   "importance": "normal",
   "seen": "2026-11-28",
   "file_id": "2026-0336"
+ },
+ {
+  "id": "2de5ad61a16c",
+  "date": "2026-11-27",
+  "ref": "2026/0261(CNS)",
+  "kind": "event",
+  "text": "2026-11-27: Enmiendas presentadas en comisión",
+  "url": "https://www.europarl.europa.eu/doceo/document/REGI-AM-798618_EN.pdf",
+  "importance": "low",
+  "seen": "2026-11-30",
+  "file_id": "2026-0261"
+ },
+ {
+  "id": "0aa5c5dc5231",
+  "date": "2026-11-27",
+  "ref": "2026/0261(CNS)",
+  "kind": "doc",
+  "text": "Nuevo documento: Enmiendas en comisión REGI (798618)",
+  "url": "https://www.europarl.europa.eu/doceo/document/REGI-AM-798618_EN.pdf",
+  "importance": "low",
+  "seen": "2026-11-30",
+  "file_id": "2026-0261"
+ },
+ {
+  "id": "b1c0d226c482",
+  "date": "2026-11-30",
+  "ref": "2026/0261(CNS)",
+  "kind": "people",
+  "text": "Ponente alternativo: Nora MEBAREK (S&D, REGI)",
+  "url": "",
+  "importance": "normal",
+  "seen": "2026-11-30",
+  "file_id": "2026-0261"
+ },
+ {
+  "id": "2396804469ae",
+  "date": "2026-11-30",
+  "ref": "2026/0261(CNS)",
+  "kind": "people",
+  "text": "Ponente alternativo: Vladimir PREBILIČ (Verts/ALE, REGI)",
+  "url": "",
+  "importance": "normal",
+  "seen": "2026-11-30",
+  "file_id": "2026-0261"
+ },
+ {
+  "id": "e6c5724b6b52",
+  "date": "2026-11-30",
+  "ref": "2026/0261(CNS)",
+  "kind": "people",
+  "text": "Ponente alternativo: Younous OMARJEE (The Left, REGI)",
+  "url": "",
+  "importance": "normal",
+  "seen": "2026-11-30",
+  "file_id": "2026-0261"
+ },
+ {
+  "id": "255b46de9113",
+  "date": "2026-11-30",
+  "ref": "2026/0268(COD)",
+  "kind": "people",
+  "text": "Ponente: Dirk GOTINK (PPE, IMCO)",
+  "url": "",
+  "importance": "high",
+  "seen": "2026-11-30",
+  "file_id": "2026-0268"
+ },
+ {
+  "id": "94db98c26c57",
+  "date": "2026-11-30",
+  "ref": "2026/0268(COD)",
+  "kind": "people",
+  "text": "Ponente: Georgia TRAMACERE (S&D, IMCO)",
+  "url": "",
+  "importance": "high",
+  "seen": "2026-11-30",
+  "file_id": "2026-0268"
  }
 ]

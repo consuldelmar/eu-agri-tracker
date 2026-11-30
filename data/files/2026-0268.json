@@ -91,6 +91,24 @@
    "role": "opinion_rapporteur",
    "committee": "EMPL",
    "since": "2026-10-15"
+  },
+  {
+   "id": "97399",
+   "name": "Dirk GOTINK",
+   "group": "PPE",
+   "country": "NL",
+   "role": "rapporteur",
+   "committee": "IMCO",
+   "since": "2026-11-16"
+  },
+  {
+   "id": "275087",
+   "name": "Georgia TRAMACERE",
+   "group": "S&D",
+   "country": "IT",
+   "role": "rapporteur",
+   "committee": "IMCO",
+   "since": "2026-11-16"
   }
  ],
  "started": "2026-10-22",
