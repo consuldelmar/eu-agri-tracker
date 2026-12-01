@@ -5,7 +5,7 @@
   "source": "council",
   "body": "Consejo AGRIFISH",
   "title": "Agriculture and Fisheries Council",
-  "description": "",
+  "description": "Ministers will aim to reach a political agreement on the proposals on fishing opportunities in the Atlantic and the North Sea for 2027, and in some cases for 2028 and 2029, and on fishing opportunities in the Mediterranean and Black Seas for 2027. The Council will also discuss the topic of farm safety, most notably the findings of the SafeHabitus project.",
   "url": "https://www.consilium.europa.eu/en/meetings/agrifish/2026/12/14-15/",
   "refs": []
  },
@@ -920,26 +920,6 @@
   "refs": []
  },
  {
-  "id": "council-coreper-mpo_363109",
-  "date": "2026-12-02",
-  "source": "council",
-  "body": "Coreper I",
-  "title": "Coreper 1 - Permanent Representatives Committee",
-  "description": "",
-  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/12/coreper-1-permanent-representatives-committee-(363109)/",
-  "refs": []
- },
- {
-  "id": "council-coreper-mpo_363108",
-  "date": "2026-12-02",
-  "source": "council",
-  "body": "Coreper II",
-  "title": "Coreper 2 - Permanent Representatives Committee",
-  "description": "",
-  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/12/coreper-2-permanent-representatives-committee-(363108)/",
-  "refs": []
- },
- {
   "id": "council-coreper-mpo_373448",
   "date": "2026-12-04",
   "source": "council",
@@ -1390,6 +1370,36 @@
   "refs": []
  },
  {
+  "id": "council-coreper-mpo_368647",
+  "date": "2027-04-07",
+  "source": "council",
+  "body": "Coreper II",
+  "title": "Coreper 2 - Permanent Representatives Committee",
+  "description": "",
+  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/4/coreper-2-permanent-representatives-committee-(368647)/",
+  "refs": []
+ },
+ {
+  "id": "council-coreper-mpo_368650",
+  "date": "2027-04-09",
+  "source": "council",
+  "body": "Coreper I",
+  "title": "Coreper 1 - Permanent Representatives Committee",
+  "description": "",
+  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/4/coreper-1-permanent-representatives-committee-(368650)/",
+  "refs": []
+ },
+ {
+  "id": "council-coreper-mpo_368651",
+  "date": "2027-04-09",
+  "source": "council",
+  "body": "Coreper II",
+  "title": "Coreper 2 - Permanent Representatives Committee (posible)",
+  "description": "",
+  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/4/poss-coreper-2-permanent-representatives-committee-(368651)/",
+  "refs": []
+ },
+ {
   "id": "council-agenda-ST-14710-2026-INIT",
   "date": "2026-10-26",
   "source": "council",
@@ -1715,12 +1725,12 @@
   ]
  },
  {
-  "id": "council-agenda-ST-16487-2026-INIT",
+  "id": "council-agenda-ST-16487-2026-REV-1",
   "date": "2026-12-02",
   "source": "council",
   "body": "Coreper I",
-  "title": "Orden del día (ST 16487/26)",
-  "url": "https://data.consilium.europa.eu/doc/document/ST-16487-2026-INIT/en/pdf",
+  "title": "Orden del día (ST 16487/26 REV 1)",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-16487-2026-REV-1/en/pdf",
   "refs": [
    "2023/0227(COD)",
    "2026/0309(NLE)",

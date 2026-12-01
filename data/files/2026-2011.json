@@ -4,7 +4,7 @@
  "type": "INI",
  "title": "Refuerzo de la competitividad, la resiliencia y la equidad en la agricultura de la Unión",
  "title_en": "Strengthening competitiveness, resilience and fairness in EU agriculture",
- "stage": "Proyecto de informe presentado en comisión",
+ "stage": "Informe aprobado en comisión",
  "ongoing": true,
  "committees": [
   {
@@ -73,7 +73,7 @@
   }
  ],
  "started": "2026-02-12",
- "last_activity": "2026-09-10",
+ "last_activity": "2026-12-01",
  "events": [
   {
    "date": "2026-02-12",
@@ -119,6 +119,12 @@
      "kind": "other"
     }
    ]
+  },
+  {
+   "date": "2026-12-01",
+   "type": "COMMITTEE_ADOPTING_REPORT",
+   "title": "Informe aprobado en comisión",
+   "docs": []
   }
  ],
  "docs": [

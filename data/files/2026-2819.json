@@ -111,7 +111,7 @@
    "source": "ep",
    "body": "Pleno del PE",
    "title": "Votación (punto V-79)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-10-20_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-10-20_ES.html",
    "refs": [
     "2026/2819(DEA)"
    ]
@@ -132,14 +132,12 @@
    "date": "2026-10-20",
    "body": "Pleno del PE",
    "title": "Votación (punto V-79)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-10-20_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-10-20_ES.html",
    "source": "ep"
   }
  ],
  "scheduled": [],
  "council_docs": [],
- "followed": false,
- "follow_url": "",
  "tags": [],
  "progress": {
   "stages": [
@@ -172,5 +170,7 @@
   "hint": "",
   "next_label": "",
   "next_date": null
- }
+ },
+ "followed": false,
+ "follow_url": ""
 }

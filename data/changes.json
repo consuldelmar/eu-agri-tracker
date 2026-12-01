@@ -1934,5 +1934,148 @@
   "importance": "high",
   "seen": "2026-12-01",
   "file_id": "2026-0349"
+ },
+ {
+  "id": "12c7996aef4e",
+  "date": "2026-12-01",
+  "ref": "2025/0394(COD)",
+  "kind": "event",
+  "text": "2026-12-01: Informe aprobado en comisión",
+  "url": "",
+  "importance": "high",
+  "seen": "2026-12-01",
+  "file_id": "2025-0394"
+ },
+ {
+  "id": "c30e7df31d26",
+  "date": "2026-12-01",
+  "ref": "2025/0394(COD)",
+  "kind": "scheduled",
+  "text": "Previsto: Pleno del PE, 2026-12-15 — Votación (punto V-49)",
+  "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-15_ES.html",
+  "importance": "high",
+  "seen": "2026-12-01",
+  "file_id": "2025-0394"
+ },
+ {
+  "id": "ea5465e10369",
+  "date": "2026-12-01",
+  "ref": "2026/0182(NLE)",
+  "kind": "people",
+  "text": "Ponente alternativo: Bart GROOTHUIS (Renew, INTA)",
+  "url": "",
+  "importance": "normal",
+  "seen": "2026-12-01",
+  "file_id": "2026-0182"
+ },
+ {
+  "id": "e2e0721bad19",
+  "date": "2026-12-01",
+  "ref": "2026/0182(NLE)",
+  "kind": "scheduled",
+  "text": "Previsto: Pleno del PE, 2026-12-17 — Debate (punto D-34)",
+  "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-17_ES.html",
+  "importance": "high",
+  "seen": "2026-12-01",
+  "file_id": "2026-0182"
+ },
+ {
+  "id": "ccbd86cb5e36",
+  "date": "2026-12-01",
+  "ref": "2026/2011(INI)",
+  "kind": "event",
+  "text": "2026-12-01: Informe aprobado en comisión",
+  "url": "",
+  "importance": "high",
+  "seen": "2026-12-01",
+  "file_id": "2026-2011"
+ },
+ {
+  "id": "b49ccc891c02",
+  "date": "2026-12-01",
+  "ref": "2023/0227(COD)",
+  "kind": "scheduled",
+  "text": "Previsto: Coreper I, 2026-12-02 — Orden del día (ST 16487/26 REV 1)",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-16487-2026-REV-1/en/pdf",
+  "importance": "high",
+  "seen": "2026-12-01",
+  "file_id": "2023-0227"
+ },
+ {
+  "id": "5b88f5b69cd6",
+  "date": "2026-12-01",
+  "ref": "2026/0260(CNS)",
+  "kind": "scheduled",
+  "text": "Previsto: Pleno del PE, 2026-12-16 — Votación (punto V-64)",
+  "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-16_ES.html",
+  "importance": "high",
+  "seen": "2026-12-01",
+  "file_id": "2026-0260"
+ },
+ {
+  "id": "500b08789e81",
+  "date": "2026-12-01",
+  "ref": "2026/0310(NLE)",
+  "kind": "scheduled",
+  "text": "Previsto: Coreper I, 2026-12-02 — Orden del día (ST 16487/26 REV 1)",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-16487-2026-REV-1/en/pdf",
+  "importance": "high",
+  "seen": "2026-12-01",
+  "file_id": "2026-0310"
+ },
+ {
+  "id": "12332a03ba34",
+  "date": "2026-11-19",
+  "ref": "2025/0241(COD)",
+  "kind": "doc",
+  "text": "Nuevo documento: Opinión BUDG (786807)",
+  "url": "https://www.europarl.europa.eu/doceo/document/BUDG-AD-786807_EN.pdf",
+  "importance": "low",
+  "seen": "2026-12-01",
+  "file_id": "2025-0241"
+ },
+ {
+  "id": "05a6c3565fdf",
+  "date": "2026-12-01",
+  "ref": "2025/0349(COD)",
+  "kind": "event",
+  "text": "2026-12-01: Publicado en el Diario Oficial",
+  "url": "",
+  "importance": "high",
+  "seen": "2026-12-01",
+  "file_id": "2025-0349"
+ },
+ {
+  "id": "96f2813be554",
+  "date": "2026-12-01",
+  "ref": "2025/0349(COD)",
+  "kind": "status",
+  "text": "Expediente concluido",
+  "url": "",
+  "importance": "high",
+  "seen": "2026-12-01",
+  "file_id": "2025-0349"
+ },
+ {
+  "id": "8c730a22588f",
+  "date": "2026-12-01",
+  "ref": "2026/0309(NLE)",
+  "kind": "scheduled",
+  "text": "Previsto: Coreper I, 2026-12-02 — Orden del día (ST 16487/26 REV 1)",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-16487-2026-REV-1/en/pdf",
+  "importance": "high",
+  "seen": "2026-12-01",
+  "file_id": "2026-0309"
+ },
+ {
+  "id": "a3ae539f44bc",
+  "date": "2026-12-01",
+  "ref": "2026/0311(NLE)",
+  "kind": "scheduled",
+  "text": "Previsto: Coreper I, 2026-12-02 — Orden del día (ST 16487/26 REV 1)",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-16487-2026-REV-1/en/pdf",
+  "importance": "high",
+  "seen": "2026-12-01",
+  "file_id": "2026-0311"
  }
 ]

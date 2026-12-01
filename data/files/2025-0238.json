@@ -469,8 +469,6 @@
   }
  ],
  "council_docs": [],
- "followed": false,
- "follow_url": "",
  "tags": [
   "MFF 2028-2034",
   "Cohesión"
@@ -551,5 +549,7 @@
    "date": "2026-12-07",
    "body": "Comisión REGI del PE"
   }
- }
+ },
+ "followed": false,
+ "follow_url": ""
 }

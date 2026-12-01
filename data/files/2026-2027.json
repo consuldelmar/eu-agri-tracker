@@ -233,7 +233,7 @@
    "source": "ep",
    "body": "Pleno del PE",
    "title": "Debate (punto D-68)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-10-19_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-10-19_ES.html",
    "refs": [
     "2026/2027(INI)"
    ]
@@ -244,7 +244,7 @@
    "source": "ep",
    "body": "Pleno del PE",
    "title": "Votación (punto V-68)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-10-20_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-10-20_ES.html",
    "refs": [
     "2026/2027(INI)"
    ]
@@ -265,7 +265,7 @@
    "date": "2026-10-19",
    "body": "Pleno del PE",
    "title": "Debate (punto D-68)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-10-19_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-10-19_ES.html",
    "source": "ep"
   },
   {
@@ -273,14 +273,12 @@
    "date": "2026-10-20",
    "body": "Pleno del PE",
    "title": "Votación (punto V-68)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-10-20_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-10-20_ES.html",
    "source": "ep"
   }
  ],
  "scheduled": [],
  "council_docs": [],
- "followed": false,
- "follow_url": "",
  "tags": [
   "Cohesión"
  ],
@@ -315,5 +313,7 @@
   "hint": "",
   "next_label": "",
   "next_date": null
- }
+ },
+ "followed": false,
+ "follow_url": ""
 }

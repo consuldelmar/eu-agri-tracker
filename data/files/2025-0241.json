@@ -431,7 +431,14 @@
    "date": "2026-11-19",
    "type": "COMMITTEE_ADOPTING_OPINION",
    "title": "Opinión aprobada en comisión",
-   "docs": []
+   "docs": [
+    {
+     "id": "BUDG-AD-786807",
+     "title": "Opinión BUDG (786807)",
+     "url": "https://www.europarl.europa.eu/doceo/document/BUDG-AD-786807_EN.pdf",
+     "kind": "opinion"
+    }
+   ]
   }
  ],
  "docs": [
@@ -546,6 +553,13 @@
    "url": "https://www.europarl.europa.eu/doceo/document/AGRI-AM-790898_EN.pdf",
    "kind": "committee_amendments",
    "date": "2026-07-17"
+  },
+  {
+   "id": "BUDG-AD-786807",
+   "title": "Opinión BUDG (786807)",
+   "url": "https://www.europarl.europa.eu/doceo/document/BUDG-AD-786807_EN.pdf",
+   "kind": "opinion",
+   "date": "2026-11-19"
   }
  ],
  "amendments": {
@@ -891,8 +905,6 @@
    "meeting_date": null
   }
  ],
- "followed": true,
- "follow_url": "https://github.com/consuldelmar/eu-agri-tracker/issues/1",
  "tags": [
   "PAC",
   "MFF 2028-2034"
@@ -970,5 +982,7 @@
   "hint": "La comisión del PE prepara y vota su informe",
   "next_label": "Posición del PE",
   "next_date": null
- }
+ },
+ "followed": true,
+ "follow_url": "https://github.com/consuldelmar/eu-agri-tracker/issues/1"
 }

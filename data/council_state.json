@@ -8517,6 +8517,68 @@
    ],
    "read": true,
    "ref_titles": {}
+  },
+  "ST-16487-2026-REV-1": {
+   "id": "ST-16487-2026-REV-1",
+   "code": "ST 16487/26 REV 1",
+   "kind": "agenda",
+   "body": "Coreper I",
+   "title": "PERMANENT REPRESENTATIVES COMMITTEE (Part 1)",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16487-2026-REV-1/en/pdf",
+   "date": "2026-12-01",
+   "step": "Orientación general",
+   "refs": [],
+   "read": true,
+   "ref_titles": {},
+   "meeting_date": "2026-12-02",
+   "doc_numbers": [
+    "16039/26",
+    "16058/26",
+    "16106/26",
+    "16219/26",
+    "16375/26",
+    "2003/87"
+   ],
+   "cm_clean": true
+  },
+  "WK-12930-2022-INIT": {
+   "id": "WK-12930-2022-INIT",
+   "code": "WK 12930/22",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Industrial Emissions Portal Regulation: WPE meeting on 4 October 2022 – Steering note from the Presidency",
+   "url": "https://data.consilium.europa.eu/doc/document/WK-12930-2022-INIT/en/pdf",
+   "date": "2026-12-01",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
+  },
+  "WK-5352-2022-INIT": {
+   "id": "WK-5352-2022-INIT",
+   "code": "WK 5352/22",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Directive on Industrial emissions and Regulation on the Industrial Emission Portal: Commission Regulatory Scrutiny Board Opinion",
+   "url": "https://data.consilium.europa.eu/doc/document/WK-5352-2022-INIT/en/pdf",
+   "date": "2026-12-01",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
+  },
+  "WK-5352-2022-REV-1": {
+   "id": "WK-5352-2022-REV-1",
+   "code": "WK 5352/22 REV 1",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Directive on Industrial emissions and Regulation on the Industrial Emission Portal: Commission Regulatory Scrutiny Board Opinion",
+   "url": "https://data.consilium.europa.eu/doc/document/WK-5352-2022-REV-1/en/pdf",
+   "date": "2026-12-01",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
   }
  },
  "first_run_done": true,

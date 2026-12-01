@@ -4,8 +4,8 @@
  "type": "COD",
  "title": "Concesión a Francia de la facultad para adherirse a la Convención Interamericana para la Protección y Conservación de las Tortugas Marinas",
  "title_en": "Empowering France to accede to the Inter-American Convention for the Protection and Conservation of Sea Turtles",
- "stage": "Acto firmado",
- "ongoing": true,
+ "stage": "Publicado en el Diario Oficial",
+ "ongoing": false,
  "committees": [
   {
    "code": "ENVI",
@@ -127,7 +127,7 @@
   }
  ],
  "started": "2025-12-15",
- "last_activity": "2026-11-25",
+ "last_activity": "2026-12-01",
  "events": [
   {
    "date": "2025-12-15",
@@ -269,6 +269,12 @@
    "date": "2026-11-25",
    "type": "SIGNATURE",
    "title": "Acto firmado",
+   "docs": []
+  },
+  {
+   "date": "2026-12-01",
+   "type": "PUBLICATION_OFFICIAL_JOURNAL",
+   "title": "Publicado en el Diario Oficial",
    "docs": []
   }
  ],
@@ -482,16 +488,16 @@
    {
     "key": "published",
     "label": "Diario Oficial",
-    "state": "current",
-    "date": null,
-    "detail": ""
+    "state": "done",
+    "date": "2026-12-01",
+    "detail": "publicado"
    }
   ],
-  "done": 8,
+  "done": 9,
   "total": 9,
-  "current": "published",
+  "current": null,
   "current_label": "Diario Oficial",
-  "hint": "Publicación en el Diario Oficial",
+  "hint": "",
   "next_label": "",
   "next_date": null
  },
