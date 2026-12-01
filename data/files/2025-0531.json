@@ -412,16 +412,16 @@
    "title": "Debate en el Pleno",
    "docs": [
     {
-     "id": "C-10-2025-0143",
-     "title": "Propuesta o documento recibido C10-0143/2025",
-     "url": "",
-     "kind": "proposal"
-    },
-    {
      "id": "A-10-2026-0104",
      "title": "Informe A10-0104/2026",
      "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0104_EN.html",
      "kind": "report"
+    },
+    {
+     "id": "C-10-2025-0143",
+     "title": "Propuesta o documento recibido C10-0143/2025",
+     "url": "",
+     "kind": "proposal"
     }
    ]
   },
@@ -562,17 +562,17 @@
    "date": "2026-10-14"
   },
   {
-   "id": "C-10-2025-0143",
-   "title": "Propuesta o documento recibido C10-0143/2025",
-   "url": "",
-   "kind": "proposal",
-   "date": "2026-10-22"
-  },
-  {
    "id": "A-10-2026-0104",
    "title": "Informe A10-0104/2026",
    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0104_EN.html",
    "kind": "report",
+   "date": "2026-10-22"
+  },
+  {
+   "id": "C-10-2025-0143",
+   "title": "Propuesta o documento recibido C10-0143/2025",
+   "url": "",
+   "kind": "proposal",
    "date": "2026-10-22"
   },
   {

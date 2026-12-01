@@ -1213,6 +1213,17 @@
    "body": "Consejo",
    "step": "Orientación general o mandato parcial",
    "meeting_date": null
+  },
+  {
+   "id": "ST-16652-2026-INIT",
+   "code": "ST 16652/26",
+   "date": "2026-11-30",
+   "title": "Vote at the European Parliament on file 2025/0555 (COD) - Regulation on establishing the European Competitiveness Fund",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16652-2026-INIT/en/pdf",
+   "kind": "document",
+   "body": "Consejo",
+   "step": null,
+   "meeting_date": null
   }
  ],
  "tags": [

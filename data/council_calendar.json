@@ -920,16 +920,6 @@
   "refs": []
  },
  {
-  "id": "council-coreper-mpo_363108",
-  "date": "2026-12-02",
-  "source": "council",
-  "body": "Coreper II",
-  "title": "Coreper 2 - Permanent Representatives Committee",
-  "description": "",
-  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/12/coreper-2-permanent-representatives-committee-(363108)/",
-  "refs": []
- },
- {
   "id": "council-coreper-mpo_363109",
   "date": "2026-12-02",
   "source": "council",
@@ -940,6 +930,16 @@
   "refs": []
  },
  {
+  "id": "council-coreper-mpo_363108",
+  "date": "2026-12-02",
+  "source": "council",
+  "body": "Coreper II",
+  "title": "Coreper 2 - Permanent Representatives Committee",
+  "description": "",
+  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/12/coreper-2-permanent-representatives-committee-(363108)/",
+  "refs": []
+ },
+ {
   "id": "council-coreper-mpo_373448",
   "date": "2026-12-04",
   "source": "council",
@@ -947,6 +947,16 @@
   "title": "Coreper 1 - Permanent Representatives Committee",
   "description": "",
   "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/12/coreper-1-permanent-representatives-committee-(373448)/",
+  "refs": []
+ },
+ {
+  "id": "council-coreper-mpo_373479",
+  "date": "2026-12-07",
+  "source": "council",
+  "body": "Coreper II",
+  "title": "Coreper 2 - Permanent Representatives Committee",
+  "description": "",
+  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/12/coreper-2-permanent-representatives-committee-(373479)/",
   "refs": []
  },
  {
@@ -1130,16 +1140,6 @@
   "refs": []
  },
  {
-  "id": "council-coreper-mpo_368593",
-  "date": "2027-02-03",
-  "source": "council",
-  "body": "Coreper I",
-  "title": "Coreper 1 - Permanent Representatives Committee",
-  "description": "",
-  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/2/coreper-1-permanent-representatives-committee-(368593)/",
-  "refs": []
- },
- {
   "id": "council-coreper-mpo_368594",
   "date": "2027-02-03",
   "source": "council",
@@ -1147,6 +1147,16 @@
   "title": "Coreper 2 - Permanent Representatives Committee",
   "description": "",
   "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/2/coreper-2-permanent-representatives-committee-(368594)/",
+  "refs": []
+ },
+ {
+  "id": "council-coreper-mpo_368593",
+  "date": "2027-02-03",
+  "source": "council",
+  "body": "Coreper I",
+  "title": "Coreper 1 - Permanent Representatives Committee",
+  "description": "",
+  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/2/coreper-1-permanent-representatives-committee-(368593)/",
   "refs": []
  },
  {
@@ -1377,16 +1387,6 @@
   "title": "Coreper 1 - Permanent Representatives Committee",
   "description": "",
   "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/4/coreper-1-permanent-representatives-committee-(368646)/",
-  "refs": []
- },
- {
-  "id": "council-coreper-mpo_368647",
-  "date": "2027-04-07",
-  "source": "council",
-  "body": "Coreper II",
-  "title": "Coreper 2 - Permanent Representatives Committee",
-  "description": "",
-  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/4/coreper-2-permanent-representatives-committee-(368647)/",
   "refs": []
  },
  {
@@ -1737,6 +1737,18 @@
   "url": "https://data.consilium.europa.eu/doc/document/CM-5163-2026-INIT/en/pdf",
   "refs": [
    "2026/0336(COD)"
+  ]
+ },
+ {
+  "id": "council-agenda-CM-5239-2026-INIT",
+  "date": "2026-12-03",
+  "source": "council",
+  "body": "Grupo de trabajo: Fisheries Policy",
+  "title": "Orden del día (CM 5239/26)",
+  "url": "https://data.consilium.europa.eu/doc/document/CM-5239-2026-INIT/en/pdf",
+  "refs": [
+   "2026/0269(NLE)",
+   "2026/0349(NLE)"
   ]
  }
 ]

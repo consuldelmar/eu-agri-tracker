@@ -1879,5 +1879,60 @@
   "importance": "high",
   "seen": "2026-11-30",
   "file_id": "2026-0311"
+ },
+ {
+  "id": "3402a7faf4a6",
+  "date": "2026-11-27",
+  "ref": "2023/0227(COD)",
+  "kind": "council_doc",
+  "text": "Consejo: Posición del Consejo — ST 16258/26 ADD 1",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-16258-2026-ADD-1/en/pdf",
+  "importance": "high",
+  "seen": "2026-12-01",
+  "file_id": "2023-0227"
+ },
+ {
+  "id": "c5928a78ef96",
+  "date": "2026-11-30",
+  "ref": "2025/0555(COD)",
+  "kind": "council_doc",
+  "text": "Documento del Consejo: Vote at the European Parliament on file 2025/0555 (COD) - Regulation on establishing the European Competitiveness Fund — ST 16652/26",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-16652-2026-INIT/en/pdf",
+  "importance": "low",
+  "seen": "2026-12-01",
+  "file_id": "2025-0555"
+ },
+ {
+  "id": "27011ee8b85d",
+  "date": "2026-11-30",
+  "ref": "2025/0417(COD)",
+  "kind": "council_doc",
+  "text": "Documento del Consejo: REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulation (EU) 2018/848 as regards certain production, labelling and cert — PE 68/26",
+  "url": "https://data.consilium.europa.eu/doc/document/PE-68-2026-INIT/en/pdf",
+  "importance": "low",
+  "seen": "2026-12-01",
+  "file_id": "2025-0417"
+ },
+ {
+  "id": "66a21f943112",
+  "date": "2026-12-01",
+  "ref": "2026/0269(NLE)",
+  "kind": "scheduled",
+  "text": "Previsto: Grupo de trabajo: Fisheries Policy, 2026-12-03 — Orden del día (CM 5239/26)",
+  "url": "https://data.consilium.europa.eu/doc/document/CM-5239-2026-INIT/en/pdf",
+  "importance": "high",
+  "seen": "2026-12-01",
+  "file_id": "2026-0269"
+ },
+ {
+  "id": "f1d23dd68ac8",
+  "date": "2026-12-01",
+  "ref": "2026/0349(NLE)",
+  "kind": "scheduled",
+  "text": "Previsto: Grupo de trabajo: Fisheries Policy, 2026-12-03 — Orden del día (CM 5239/26)",
+  "url": "https://data.consilium.europa.eu/doc/document/CM-5239-2026-INIT/en/pdf",
+  "importance": "high",
+  "seen": "2026-12-01",
+  "file_id": "2026-0349"
  }
 ]
