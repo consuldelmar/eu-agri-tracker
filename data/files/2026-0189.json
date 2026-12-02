@@ -200,7 +200,7 @@
    "source": "ep",
    "body": "Pleno del PE",
    "title": "Votación (punto V-111)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-09-15_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-09-15_ES.html",
    "refs": [
     "2026/0189(COD)"
    ]
@@ -221,7 +221,7 @@
    "date": "2026-09-15",
    "body": "Pleno del PE",
    "title": "Votación (punto V-111)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-09-15_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-09-15_ES.html",
    "source": "ep"
   }
  ],
@@ -239,8 +239,6 @@
    "meeting_date": null
   }
  ],
- "followed": false,
- "follow_url": "",
  "tags": [],
  "progress": {
   "stages": [
@@ -315,5 +313,7 @@
   "hint": "",
   "next_label": "",
   "next_date": null
- }
+ },
+ "followed": false,
+ "follow_url": ""
 }
