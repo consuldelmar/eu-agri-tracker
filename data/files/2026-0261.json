@@ -138,6 +138,15 @@
    "since": "2026-11-04"
   },
   {
+   "id": "257025",
+   "name": "Kristoffer STORM",
+   "group": "ECR",
+   "country": "DK",
+   "role": "opinion_shadow",
+   "committee": "PECH",
+   "since": "2026-12-01"
+  },
+  {
    "id": "197581",
    "name": "Stéphanie YON-COURTIN",
    "group": "Renew",
@@ -145,6 +154,15 @@
    "role": "opinion_shadow",
    "committee": "PECH",
    "since": "2026-11-03"
+  },
+  {
+   "id": "256915",
+   "name": "Mélissa CAMARA",
+   "group": "Verts/ALE",
+   "country": "FR",
+   "role": "opinion_shadow",
+   "committee": "PECH",
+   "since": "2026-12-01"
   },
   {
    "id": "99945",

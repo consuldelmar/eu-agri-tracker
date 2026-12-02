@@ -761,7 +761,7 @@
   }
  ],
  "started": "2025-10-23",
- "last_activity": "2026-11-26",
+ "last_activity": "2026-11-30",
  "events": [
   {
    "date": "2025-10-23",
@@ -935,19 +935,6 @@
    ]
   },
   {
-   "date": "2026-11-04",
-   "type": "COMMITTEE_TABLING_AMENDMENT",
-   "title": "Enmiendas presentadas en comisión",
-   "docs": [
-    {
-     "id": "CJ13-AM-797542",
-     "title": "CJ13-AM-797542",
-     "url": "",
-     "kind": "other"
-    }
-   ]
-  },
-  {
    "date": "2026-11-10",
    "type": "COMMITTEE_TABLING_AMENDMENT",
    "title": "Enmiendas presentadas en comisión",
@@ -999,6 +986,19 @@
     {
      "id": "CJ13-AM-797496",
      "title": "CJ13-AM-797496",
+     "url": "",
+     "kind": "other"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "type": "COMMITTEE_TABLING_AMENDMENT",
+   "title": "Enmiendas presentadas en comisión",
+   "docs": [
+    {
+     "id": "CJ13-AM-797542",
+     "title": "CJ13-AM-797542",
      "url": "",
      "kind": "other"
     }
@@ -1126,13 +1126,6 @@
    "date": "2026-11-03"
   },
   {
-   "id": "CJ13-AM-797542",
-   "title": "CJ13-AM-797542",
-   "url": "",
-   "kind": "other",
-   "date": "2026-11-04"
-  },
-  {
    "id": "CJ13-AM-797543",
    "title": "CJ13-AM-797543",
    "url": "",
@@ -1173,6 +1166,13 @@
    "url": "",
    "kind": "other",
    "date": "2026-11-26"
+  },
+  {
+   "id": "CJ13-AM-797542",
+   "title": "CJ13-AM-797542",
+   "url": "",
+   "kind": "other",
+   "date": "2026-11-30"
   }
  ],
  "amendments": {
