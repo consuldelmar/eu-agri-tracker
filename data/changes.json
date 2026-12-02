@@ -2077,5 +2077,38 @@
   "importance": "high",
   "seen": "2026-12-01",
   "file_id": "2026-0311"
+ },
+ {
+  "id": "519ab46d6848",
+  "date": "2026-12-01",
+  "ref": "2026/0310(NLE)",
+  "kind": "council_doc",
+  "text": "Documento del Consejo: Proposal for a COUNCIL DECISION on the signing, and provisional application of the Sustainable Fisheries Partnership Agreement and its Imple — ST 14582/26 ADD 1",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-14582-2026-ADD-1/en/pdf",
+  "importance": "low",
+  "seen": "2026-12-02",
+  "file_id": "2026-0310"
+ },
+ {
+  "id": "5fc3d3779fd7",
+  "date": "2026-12-01",
+  "ref": "2026/0309(NLE)",
+  "kind": "council_doc",
+  "text": "Documento del Consejo: Proposal for a COUNCIL DECISION on the signing, and provisional application of the Sustainable Fisheries Partnership Agreement and its Imple — ST 14582/26 ADD 1",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-14582-2026-ADD-1/en/pdf",
+  "importance": "low",
+  "seen": "2026-12-02",
+  "file_id": "2026-0309"
+ },
+ {
+  "id": "51fd47a8dcb2",
+  "date": "2026-12-01",
+  "ref": "2026/0311(NLE)",
+  "kind": "council_doc",
+  "text": "Documento del Consejo: Proposal for a COUNCIL DECISION on the signing, and provisional application of the Sustainable Fisheries Partnership Agreement and its Imple — ST 14582/26 ADD 1",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-14582-2026-ADD-1/en/pdf",
+  "importance": "low",
+  "seen": "2026-12-02",
+  "file_id": "2026-0311"
  }
 ]

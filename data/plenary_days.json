@@ -138,7 +138,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-02",
    "place": "Bruselas",
    "final": false
   },
@@ -574,7 +574,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-02",
    "place": "Bruselas",
    "final": false
   },
@@ -705,7 +705,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-02",
    "place": "Estrasburgo",
    "final": false
   },
@@ -1121,7 +1121,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-02",
    "place": "Estrasburgo",
    "final": false
   },
@@ -1991,7 +1991,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-02",
    "place": "Estrasburgo",
    "final": false
   },
@@ -2221,39 +2221,968 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-02",
    "place": "Estrasburgo",
    "final": false
   },
   "2026-12-14": {
    "date": "2026-12-14",
-   "items": [],
+   "items": [
+    {
+     "id": "D-1",
+     "kind": "debate",
+     "title": "Reanudación del período de sesiones y orden de los trabajos",
+     "order": 1.0,
+     "time": "17:00",
+     "end": "20:00",
+     "slot": "Debates",
+     "docs": []
+    },
+    {
+     "id": "D-45",
+     "kind": "debate",
+     "title": "Plan de acción de la Unión sobre enfermedades raras",
+     "order": 2.0,
+     "time": "17:00",
+     "end": "20:00",
+     "slot": "Debates",
+     "long": "Informe con recomendaciones destinadas a la Comisión sobre un plan de acción de la Unión sobre enfermedades raras",
+     "type": "Informe",
+     "refs": [
+      "2025/2130(INL)"
+     ],
+     "orgs": [
+      "SANT"
+     ],
+     "people": [
+      "Nicolás González Casares"
+     ],
+     "docs": []
+    },
+    {
+     "id": "D-2",
+     "kind": "debate",
+     "title": "Intervenciones de un minuto (artículo 179 del Reglamento interno)",
+     "order": 3.0,
+     "time": "17:00",
+     "end": "20:00",
+     "slot": "Debates",
+     "docs": []
+    }
+   ],
    "source": "agenda",
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-02",
    "place": "Estrasburgo",
    "final": false
   },
   "2026-12-15": {
    "date": "2026-12-15",
-   "items": [],
+   "items": [
+    {
+     "id": "V-3",
+     "kind": "vote",
+     "title": "(si procede) Votación de las solicitudes de decisión de urgencia (artículo 170 del Reglamento interno)",
+     "order": 4.0,
+     "time": "12:30",
+     "end": "13:30",
+     "slot": "TURNO DE VOTACIONES",
+     "docs": []
+    },
+    {
+     "id": "V-67",
+     "kind": "vote",
+     "title": "Directiva sobre servicios de pago en el mercado interior",
+     "order": 5.0,
+     "time": "12:30",
+     "end": "13:30",
+     "slot": "TURNO DE VOTACIONES",
+     "type": "Recomendación para la segunda lectura",
+     "symbol": "***II",
+     "refs": [
+      "2023/0209(COD)"
+     ],
+     "orgs": [
+      "ECON"
+     ],
+     "people": [
+      "Morten Løkkegaard"
+     ],
+     "docs": []
+    },
+    {
+     "id": "V-66",
+     "kind": "vote",
+     "title": "Reglamento sobre servicios de pago en el mercado interior",
+     "order": 6.0,
+     "time": "12:30",
+     "end": "13:30",
+     "slot": "TURNO DE VOTACIONES",
+     "type": "Recomendación para la segunda lectura",
+     "symbol": "***II",
+     "refs": [
+      "2023/0210(COD)"
+     ],
+     "orgs": [
+      "ECON"
+     ],
+     "people": [
+      "René Repasi"
+     ],
+     "docs": []
+    },
+    {
+     "id": "V-42",
+     "kind": "vote",
+     "title": "Lucha contra los abusos sexuales y la explotación sexual de los menores y el material de abuso sexual de menores (versión refundida)",
+     "order": 7.0,
+     "time": "12:30",
+     "end": "13:30",
+     "slot": "TURNO DE VOTACIONES",
+     "long": "Informe sobre la propuesta de Directiva del Parlamento Europeo y del Consejo relativa a la lucha contra los abusos sexuales y la explotación sexual de los menores y el material de abuso sexual de menores y por la que se sustituye la Decisión marco 2004/68/JAI del Consejo (versión refundida)",
+     "type": "Informe",
+     "symbol": "***I",
+     "refs": [
+      "2024/0035(COD)"
+     ],
+     "com": "COM(2024)0060",
+     "docs": [
+      "A10-0097/2025"
+     ],
+     "orgs": [
+      "LIBE"
+     ],
+     "people": [
+      "Jeroen Lenaers"
+     ]
+    },
+    {
+     "id": "V-78",
+     "kind": "vote",
+     "title": "Valores revisados de los parámetros de referencia de calor y combustible para el período 2026-2030",
+     "order": 8.0,
+     "time": "12:30",
+     "end": "13:30",
+     "slot": "TURNO DE VOTACIONES",
+     "long": "Informe sobre la propuesta de Reglamento del Parlamento Europeo y del Consejo por el que se modifica la Directiva 2003/87/CE en lo que respecta a los valores revisados de los parámetros de referencia de calor y combustible para el período 2026-2030",
+     "type": "Informe",
+     "symbol": "***I",
+     "refs": [
+      "2026/0211(COD)"
+     ],
+     "com": "COM(2026)0619",
+     "docs": [
+      "A10-0276/2026"
+     ],
+     "orgs": [
+      "ENVI"
+     ],
+     "people": [
+      "Adam Jarubas"
+     ]
+    },
+    {
+     "id": "V-56",
+     "kind": "vote",
+     "title": "Normas de comportamiento en materia de emisiones de CO2 de los vehículos ligeros nuevos y etiquetado de los vehículos",
+     "order": 9.0,
+     "time": "12:30",
+     "end": "13:30",
+     "slot": "TURNO DE VOTACIONES",
+     "long": "Informe sobre la propuesta de Reglamento del Parlamento Europeo y del Consejo por el que se modifica el Reglamento (UE) 2019/631 en lo relativo a las normas de comportamiento en materia de emisiones de CO2 de los vehículos ligeros nuevos y al etiquetado de los vehículos y por el que se deroga la Directiva 1999/94/CE",
+     "type": "Informe",
+     "symbol": "***I",
+     "refs": [
+      "2025/0420(COD)"
+     ],
+     "com": "COM(2025)0995",
+     "docs": [
+      "A10-0315/2026"
+     ],
+     "orgs": [
+      "ENVI"
+     ],
+     "people": [
+      "Massimiliano Salini"
+     ]
+    },
+    {
+     "id": "V-57",
+     "kind": "vote",
+     "title": "Vehículos de empresa limpios",
+     "order": 10.0,
+     "time": "12:30",
+     "end": "13:30",
+     "slot": "TURNO DE VOTACIONES",
+     "long": "Informe sobre la propuesta de Reglamento del Parlamento Europeo y del Consejo sobre vehículos de empresa limpios",
+     "type": "Informe",
+     "symbol": "***I",
+     "refs": [
+      "2025/0421(COD)"
+     ],
+     "com": "COM(2025)0994",
+     "docs": [
+      "A10-0316/2026"
+     ],
+     "orgs": [
+      "ENVI",
+      "TRAN"
+     ],
+     "people": [
+      "Tiemo Wölken",
+      "François Kalfon"
+     ]
+    },
+    {
+     "id": "V-18",
+     "kind": "vote",
+     "title": "Simplificación de los requisitos técnicos y los procedimientos de ensayo de los vehículos de motor (paquete ómnibus IX sobre automoción)",
+     "order": 11.0,
+     "time": "12:30",
+     "end": "13:30",
+     "slot": "TURNO DE VOTACIONES",
+     "long": "Informe sobre la propuesta de Reglamento del Parlamento Europeo y del Consejo por el que se modifican los Reglamentos (CE) n.º 561/2006, (UE) 2018/858, (UE) 2019/2144 y (UE) 2024/1257 del Parlamento Europeo y del Consejo en lo que respecta a la simplificación de los requisitos técnicos y los procedimientos de ensayo de los vehículos de motor y se derogan la Directiva 70/157/CEE del Consejo y el Reglamento (UE) n.º 540/2014 del Parlamento Europeo y del Consejo",
+     "type": "Informe",
+     "symbol": "***I",
+     "refs": [
+      "2025/0422(COD)"
+     ],
+     "com": "COM(2025)0993",
+     "docs": [
+      "A10-0303/2026"
+     ],
+     "orgs": [
+      "ENVI",
+      "IMCO",
+      "TRAN"
+     ],
+     "people": [
+      "Michael Bloss",
+      "Andreas Schwab",
+      "Merja Kyllönen"
+     ]
+    },
+    {
+     "id": "V-62",
+     "kind": "vote",
+     "title": "Exención de determinados vehículos eléctricos de la categoría N2 del requisito relativo a la instalación y utilización de un dispositivo de limitación de velocidad (paquete ómnibus IX sobre automoción)",
+     "order": 12.0,
+     "time": "12:30",
+     "end": "13:30",
+     "slot": "TURNO DE VOTACIONES",
+     "long": "Informe sobre la propuesta de Directiva del Parlamento Europeo y del Consejo por la que se modifica la Directiva 92/6/CEE con el fin de eximir a determinados vehículos eléctricos de la categoría N2 del requisito relativo a la instalación y utilización de un dispositivo de limitación de velocidad",
+     "type": "Informe",
+     "symbol": "***I",
+     "refs": [
+      "2025/0424(COD)"
+     ],
+     "com": "COM(2025)0999",
+     "docs": [
+      "A10-0285/2026"
+     ],
+     "orgs": [
+      "TRAN"
+     ],
+     "people": [
+      "Merja Kyllönen"
+     ]
+    },
+    {
+     "id": "V-49",
+     "kind": "vote",
+     "title": "Simplificación de determinados requisitos y reducción de la carga administrativa en la legislación sobre residuos y emisiones industriales (paquete ómnibus VIII sobre legislación medioambiental)",
+     "order": 13.0,
+     "time": "12:30",
+     "end": "13:30",
+     "slot": "TURNO DE VOTACIONES",
+     "type": "Informe",
+     "symbol": "***I",
+     "refs": [
+      "2025/0394(COD)"
+     ],
+     "com": "COM(2025)0986",
+     "orgs": [
+      "ENVI"
+     ],
+     "people": [
+      "Susana Solís Pérez"
+     ],
+     "docs": []
+    },
+    {
+     "id": "V-48",
+     "kind": "vote",
+     "title": "Simplificación de determinados requisitos y reducción de la carga administrativa en los ámbitos de las pilas y baterías y de la notificación de las emisiones industriales (paquete ómnibus VIII sobre legislación medioambiental)",
+     "order": 14.0,
+     "time": "12:30",
+     "end": "13:30",
+     "slot": "TURNO DE VOTACIONES",
+     "type": "Informe",
+     "symbol": "***I",
+     "refs": [
+      "2025/0397(COD)"
+     ],
+     "com": "COM(2025)0981",
+     "orgs": [
+      "ENVI"
+     ],
+     "people": [
+      "Susana Solís Pérez"
+     ],
+     "docs": []
+    },
+    {
+     "id": "V-75",
+     "kind": "vote",
+     "title": "Restablecimiento del Estado de Derecho y de los valores fundamentales de la Unión en Hungría (a raíz de las elecciones legislativas de 2026)",
+     "order": 15.0,
+     "time": "12:30",
+     "end": "13:30",
+     "slot": "TURNO DE VOTACIONES",
+     "type": "Propuestas de Resolución",
+     "refs": [
+      "2026/2946(RSP)"
+     ],
+     "docs": []
+    },
+    {
+     "id": "V-84",
+     "kind": "vote",
+     "title": "(ECON 07/12) Nombramiento del presidente del Banco Central Europeo",
+     "order": 16.0,
+     "time": "12:30",
+     "end": "13:30",
+     "slot": "TURNO DE VOTACIONES",
+     "docs": []
+    },
+    {
+     "id": "V-85",
+     "kind": "vote",
+     "title": "(ECON 07/12) Nombramiento de un miembro del Comité Ejecutivo del Banco Central Europeo",
+     "order": 17.0,
+     "time": "12:30",
+     "end": "13:30",
+     "slot": "TURNO DE VOTACIONES",
+     "docs": []
+    },
+    {
+     "id": "V-86",
+     "kind": "vote",
+     "title": "(ECON 07/12) Nombramiento de un miembro del Comité Ejecutivo del Banco Central Europeo",
+     "order": 18.0,
+     "time": "12:30",
+     "end": "13:30",
+     "slot": "TURNO DE VOTACIONES",
+     "docs": []
+    },
+    {
+     "id": "V-47",
+     "kind": "vote",
+     "title": "Deliberaciones de la Comisión de Peticiones durante el año 2025",
+     "order": 19.0,
+     "time": "12:30",
+     "end": "13:30",
+     "slot": "TURNO DE VOTACIONES",
+     "type": "Informe",
+     "refs": [
+      "2026/2072(INI)"
+     ],
+     "orgs": [
+      "PETI"
+     ],
+     "people": [
+      "Nils Ušakovs"
+     ],
+     "docs": []
+    },
+    {
+     "id": "V-61",
+     "kind": "vote",
+     "title": "Competitividad del sector bancario en la Unión Europea",
+     "order": 20.0,
+     "time": "12:30",
+     "end": "13:30",
+     "slot": "TURNO DE VOTACIONES",
+     "type": "Informe",
+     "refs": [
+      "2026/2112(INI)"
+     ],
+     "orgs": [
+      "ECON"
+     ],
+     "people": [
+      "Isabel Benjumea Benjumea"
+     ],
+     "docs": []
+    },
+    {
+     "id": "V-4",
+     "kind": "vote",
+     "title": "Textos cuyo debate haya concluido",
+     "order": 21.0,
+     "time": "12:30",
+     "end": "13:30",
+     "slot": "TURNO DE VOTACIONES",
+     "docs": []
+    },
+    {
+     "id": "D-37",
+     "kind": "debate",
+     "title": "Régimen de comercio de derechos de emisión de la UE y reserva de estabilidad del mercado: competitividad y descarbonización rentable",
+     "order": 22.0,
+     "time": "13:30",
+     "end": "15:00",
+     "slot": "Debate (o al final del turno de votaciones)",
+     "type": "Informe",
+     "symbol": "***I",
+     "refs": [
+      "2026/0212(COD)"
+     ],
+     "com": "COM(2026)0616",
+     "orgs": [
+      "ENVI"
+     ],
+     "people": [
+      "Peter Liese"
+     ],
+     "docs": []
+    },
+    {
+     "id": "D-38",
+     "kind": "debate",
+     "title": "Transporte marítimo: seguimiento, notificación y verificación, y adaptación a las revisiones del régimen de comercio de derechos de emisión de la UE",
+     "order": 23.0,
+     "time": "13:30",
+     "end": "15:00",
+     "slot": "Debate (o al final del turno de votaciones)",
+     "type": "Informe",
+     "symbol": "***I",
+     "refs": [
+      "2026/0210(COD)"
+     ],
+     "com": "COM(2026)0620",
+     "orgs": [
+      "ENVI"
+     ],
+     "people": [
+      "Peter Liese"
+     ],
+     "docs": []
+    },
+    {
+     "id": "D-53",
+     "kind": "debate",
+     "title": "Sesión de control",
+     "order": 24.0,
+     "time": "15:00",
+     "end": "20:00",
+     "slot": "Debates",
+     "docs": []
+    },
+    {
+     "id": "D-5",
+     "kind": "debate",
+     "title": "Turno de preguntas a la Comisión",
+     "order": 25.0,
+     "time": "15:00",
+     "end": "20:00",
+     "slot": "Debates",
+     "docs": []
+    },
+    {
+     "id": "D-6",
+     "kind": "debate",
+     "title": "Debate sobre asuntos de política exterior en presencia de la vicepresidenta de la Comisión / alta representante de la Unión para Asuntos Exteriores y Política de Seguridad (por determinar)",
+     "order": 26.0,
+     "time": "15:00",
+     "end": "20:00",
+     "slot": "Debates",
+     "docs": []
+    },
+    {
+     "id": "D-8",
+     "kind": "debate",
+     "title": "Explicaciones de voto",
+     "order": 27.0,
+     "time": "15:00",
+     "end": "20:00",
+     "slot": "Debates",
+     "docs": []
+    },
+    {
+     "id": "D-7",
+     "kind": "debate",
+     "title": "Turno de preguntas a la VP/AR",
+     "order": 28.0,
+     "time": "15:00",
+     "end": "20:00",
+     "slot": "Debates",
+     "docs": []
+    }
+   ],
    "source": "agenda",
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-02",
    "place": "Estrasburgo",
    "final": false
   },
   "2026-12-16": {
    "date": "2026-12-16",
-   "items": [],
+   "items": [
+    {
+     "id": "D-79",
+     "kind": "debate",
+     "title": "Preparación de la reunión del Consejo Europeo de los días 17 y 18 de diciembre de 2026",
+     "order": 29.0,
+     "time": "09:00",
+     "end": "11:50",
+     "slot": "DEBATE PRIORITARIO",
+     "type": "Declaraciones del Consejo y de la Comisión",
+     "refs": [
+      "2026/2976(RSP)"
+     ],
+     "docs": []
+    },
+    {
+     "id": "V-83",
+     "kind": "vote",
+     "title": "Suspensión de la aplicación de las normas relativas a la responsabilidad ampliada del productor en relación con las pilas y baterías y sus residuos y los envases y residuos de envases (Ómnibus VIII sobre legislación medioambiental)",
+     "order": 30.0,
+     "time": "12:00",
+     "end": "13:00",
+     "slot": "TURNO DE VOTACIONES",
+     "long": "Informe sobre la propuesta de Reglamento del Parlamento Europeo y del Consejo por el que se suspende la aplicación de las normas relativas a la designación de un representante autorizado a efectos de la responsabilidad ampliada del productor en relación con las pilas y baterías y sus residuos y los envases y residuos de envases",
+     "type": "Informe",
+     "symbol": "***I",
+     "refs": [
+      "2025/0395(COD)"
+     ],
+     "com": "COM(2025)0982",
+     "docs": [
+      "A10-0266/2026"
+     ],
+     "orgs": [
+      "ENVI"
+     ],
+     "people": [
+      "Ingeborg Ter Laak"
+     ]
+    },
+    {
+     "id": "V-41",
+     "kind": "vote",
+     "title": "Simplificación y reducción de la carga de las normas sobre los productos sanitarios y los productos sanitarios para diagnóstico in vitro",
+     "order": 31.0,
+     "time": "12:00",
+     "end": "13:00",
+     "slot": "TURNO DE VOTACIONES",
+     "type": "Informe",
+     "symbol": "***I",
+     "refs": [
+      "2025/0404(COD)"
+     ],
+     "com": "COM(2025)1023",
+     "orgs": [
+      "SANT"
+     ],
+     "people": [
+      "Oliver Schenk"
+     ],
+     "docs": []
+    },
+    {
+     "id": "V-64",
+     "kind": "vote",
+     "title": "Régimen del arbitrio de los departamentos franceses de ultramar en las regiones ultraperiféricas francesas",
+     "order": 32.0,
+     "time": "12:00",
+     "end": "13:00",
+     "slot": "TURNO DE VOTACIONES",
+     "type": "Informe",
+     "symbol": "*",
+     "refs": [
+      "2026/0260(CNS)"
+     ],
+     "com": "COM(2026)0662",
+     "orgs": [
+      "REGI"
+     ],
+     "people": [
+      "Gabriella Gerzsenyi"
+     ],
+     "docs": []
+    },
+    {
+     "id": "V-40",
+     "kind": "vote",
+     "title": "Convenio de La Haya del año 2000 sobre la protección internacional de los adultos: autorización a determinados Estados miembros a convertirse en parte",
+     "order": 33.0,
+     "time": "12:00",
+     "end": "13:00",
+     "slot": "TURNO DE VOTACIONES",
+     "type": "Recomendación",
+     "symbol": "***",
+     "refs": [
+      "2023/0170(NLE)"
+     ],
+     "com": "COM(2023)0281",
+     "orgs": [
+      "JURI"
+     ],
+     "people": [
+      "Jana Toom"
+     ],
+     "docs": []
+    },
+    {
+     "id": "V-27",
+     "kind": "vote",
+     "title": "Acuerdo UE-Reino Unido con respecto a Gibraltar",
+     "order": 34.0,
+     "time": "12:00",
+     "end": "13:00",
+     "slot": "TURNO DE VOTACIONES",
+     "type": "Recomendación",
+     "symbol": "***",
+     "refs": [
+      "2026/0058(NLE)"
+     ],
+     "com": "COM(2026)0092",
+     "orgs": [
+      "AFET",
+      "INTA"
+     ],
+     "people": [
+      "Thijs Reuten",
+      "Nina Carberry"
+     ],
+     "docs": []
+    },
+    {
+     "id": "V-76",
+     "kind": "vote",
+     "title": "Recomendación al Consejo sobre las prioridades de la Unión para el septuagésimo primer período de sesiones de la Comisión de la Condición Jurídica y Social de la Mujer de las Naciones Unidas",
+     "order": 35.0,
+     "time": "12:00",
+     "end": "13:00",
+     "slot": "TURNO DE VOTACIONES",
+     "type": "Informe",
+     "refs": [
+      "2026/2124(INI)"
+     ],
+     "orgs": [
+      "FEMM"
+     ],
+     "people": [
+      "Giusi Princi"
+     ],
+     "docs": []
+    },
+    {
+     "id": "V-46",
+     "kind": "vote",
+     "title": "Evaluación de los logros alcanzados y las enseñanzas extraídas de las ampliaciones de la Unión desde 2004 por lo que respecta a la ejecución del presupuesto de la Unión",
+     "order": 36.0,
+     "time": "12:00",
+     "end": "13:00",
+     "slot": "TURNO DE VOTACIONES",
+     "long": "Informe sobre la evaluación de los logros alcanzados y las enseñanzas extraídas de las ampliaciones de la Unión desde 2004 por lo que respecta a la ejecución del presupuesto de la Unión",
+     "type": "Informe",
+     "refs": [
+      "2025/2071(INI)"
+     ],
+     "docs": [
+      "A10-0306/2026"
+     ],
+     "orgs": [
+      "CONT"
+     ],
+     "people": [
+      "Tomáš Zdechovský"
+     ]
+    },
+    {
+     "id": "V-32",
+     "kind": "vote",
+     "title": "Introducción de un mecanismo de registro y solicitud para la aviación",
+     "order": 37.0,
+     "time": "12:00",
+     "end": "13:00",
+     "slot": "TURNO DE VOTACIONES",
+     "type": "Informe",
+     "refs": [
+      "2026/2040(INI)"
+     ],
+     "orgs": [
+      "TRAN"
+     ],
+     "people": [
+      "Jan-Christoph Oetjen"
+     ],
+     "docs": []
+    },
+    {
+     "id": "V-87",
+     "kind": "vote",
+     "title": "Sentencia de la Corte Internacional de Justicia sobre Myanmar/Birmania",
+     "order": 38.0,
+     "time": "12:00",
+     "end": "13:00",
+     "slot": "TURNO DE VOTACIONES",
+     "type": "Propuestas de Resolución",
+     "refs": [
+      "2026/3002(RSP)"
+     ],
+     "docs": []
+    },
+    {
+     "id": "V-9",
+     "kind": "vote",
+     "title": "Textos cuyo debate haya concluido",
+     "order": 39.0,
+     "time": "12:00",
+     "end": "13:00",
+     "slot": "TURNO DE VOTACIONES",
+     "docs": []
+    },
+    {
+     "id": "D-10",
+     "kind": "debate",
+     "title": "Debate de actualidad solicitado por un grupo político (S&D) (artículo 169 del Reglamento interno)",
+     "order": 40.0,
+     "time": "13:00",
+     "end": "20:00",
+     "slot": "Debates (o al final del turno de votaciones)",
+     "docs": []
+    },
+    {
+     "id": "D-60",
+     "kind": "debate",
+     "title": "Futura revisión del Reglamento sobre la Fiscalía Europea",
+     "order": 41.0,
+     "time": "13:00",
+     "end": "20:00",
+     "slot": "Debates (o al final del turno de votaciones)",
+     "long": "Informe con recomendaciones destinadas a la Comisión sobre la futura revisión del Reglamento (UE) 2017/1939 del Consejo, de 12 de octubre de 2017, por el que se establece una cooperación reforzada para la creación de la Fiscalía Europea",
+     "type": "Informe",
+     "refs": [
+      "2026/2125(INL)"
+     ],
+     "docs": [
+      "A10-0317/2026"
+     ],
+     "orgs": [
+      "CONT",
+      "LIBE"
+     ],
+     "people": [
+      "Gilles Boyer",
+      "Raquel García Hermida-Van Der Walle"
+     ]
+    },
+    {
+     "id": "D-11",
+     "kind": "debate",
+     "title": "Debates sobre casos de violaciones de los derechos humanos, de la democracia y del Estado de Derecho (artículo 150 del Reglamento interno)",
+     "order": 42.0,
+     "time": "13:00",
+     "end": "20:00",
+     "slot": "Debates (o al final del turno de votaciones)",
+     "docs": []
+    },
+    {
+     "id": "D-12",
+     "kind": "debate",
+     "title": "Explicaciones de voto",
+     "order": 43.0,
+     "time": "13:00",
+     "end": "20:00",
+     "slot": "Debates (o al final del turno de votaciones)",
+     "docs": []
+    }
+   ],
    "source": "agenda",
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-02",
    "place": "Estrasburgo",
    "final": false
   },
   "2026-12-17": {
    "date": "2026-12-17",
-   "items": [],
+   "items": [
+    {
+     "id": "D-65",
+     "kind": "debate",
+     "title": "Acuerdo de Asociación Económica Global entre la Unión Europea e Indonesia (informe provisional)",
+     "order": 44.0,
+     "time": "09:00",
+     "end": "11:50",
+     "slot": "Debate",
+     "type": "Informe",
+     "refs": [
+      "2026/0182R(NLE)"
+     ],
+     "orgs": [
+      "INTA"
+     ],
+     "people": [
+      "Iuliu Winkler"
+     ],
+     "docs": []
+    },
+    {
+     "id": "D-34",
+     "kind": "debate",
+     "title": "Acuerdo de Asociación Económica Global entre la Unión Europea e Indonesia",
+     "order": 45.0,
+     "time": "09:00",
+     "end": "11:50",
+     "slot": "Debate",
+     "type": "Recomendación",
+     "symbol": "***",
+     "refs": [
+      "2026/0182(NLE)"
+     ],
+     "com": "COM(2026)0340",
+     "orgs": [
+      "INTA"
+     ],
+     "people": [
+      "Iuliu Winkler"
+     ],
+     "docs": []
+    },
+    {
+     "id": "D-33",
+     "kind": "debate",
+     "title": "Acuerdo de Protección de las Inversiones entre la Unión Europea e Indonesia",
+     "order": 46.0,
+     "time": "09:00",
+     "end": "11:50",
+     "slot": "Debate",
+     "type": "Recomendación",
+     "symbol": "***",
+     "refs": [
+      "2026/0185(NLE)"
+     ],
+     "com": "COM(2026)0343",
+     "orgs": [
+      "INTA"
+     ],
+     "people": [
+      "Iuliu Winkler"
+     ],
+     "docs": []
+    },
+    {
+     "id": "V-35",
+     "kind": "vote",
+     "title": "Acuerdo sobre Comercio Digital entre la Unión Europea y la República de Corea",
+     "order": 47.0,
+     "time": "12:00",
+     "end": "14:00",
+     "slot": "TURNO DE VOTACIONES",
+     "type": "Recomendación",
+     "symbol": "***",
+     "refs": [
+      "2025/0273(NLE)"
+     ],
+     "com": "COM(2025)0479",
+     "orgs": [
+      "INTA"
+     ],
+     "people": [
+      "Lina Gálvez"
+     ],
+     "docs": []
+    },
+    {
+     "id": "V-74",
+     "kind": "vote",
+     "title": "Acuerdo sobre Comercio Digital entre la Unión Europea y la República de Corea (Resolución)",
+     "order": 48.0,
+     "time": "12:00",
+     "end": "14:00",
+     "slot": "TURNO DE VOTACIONES",
+     "type": "Informe",
+     "refs": [
+      "2025/0273M(NLE)"
+     ],
+     "orgs": [
+      "INTA"
+     ],
+     "people": [
+      "Lina Gálvez"
+     ],
+     "docs": []
+    },
+    {
+     "id": "V-44",
+     "kind": "vote",
+     "title": "Necesidad de reforzar la posición de las personas mayores en la Unión Europea haciendo frente a los retos a los que se enfrentan a la hora de acceder a las prestaciones relacionadas con la edad en todos los Estados miembros",
+     "order": 49.0,
+     "time": "12:00",
+     "end": "14:00",
+     "slot": "TURNO DE VOTACIONES",
+     "type": "Propuestas de Resolución",
+     "refs": [
+      "2026/2788(RSP)"
+     ],
+     "docs": []
+    },
+    {
+     "id": "V-24",
+     "kind": "vote",
+     "title": "Relaciones políticas estratégicas con Australia: potencial para unos vínculos más estrechos ante un orden internacional volátil",
+     "order": 50.0,
+     "time": "12:00",
+     "end": "14:00",
+     "slot": "TURNO DE VOTACIONES",
+     "long": "Informe sobre las relaciones políticas estratégicas con Australia: potencial para unos vínculos más estrechos ante un orden internacional volátil",
+     "type": "Informe",
+     "refs": [
+      "2026/2034(INI)"
+     ],
+     "docs": [
+      "A10-0307/2026"
+     ],
+     "orgs": [
+      "AFET"
+     ],
+     "people": [
+      "Željana Zovko"
+     ]
+    },
+    {
+     "id": "V-13",
+     "kind": "vote",
+     "title": "Textos cuyo debate haya concluido",
+     "order": 51.0,
+     "time": "12:00",
+     "end": "14:00",
+     "slot": "TURNO DE VOTACIONES",
+     "docs": []
+    },
+    {
+     "id": "D-14",
+     "kind": "debate",
+     "title": "Interpelaciones mayores (artículo 145 del Reglamento interno)",
+     "order": 52.0,
+     "time": "15:00",
+     "end": "16:00",
+     "slot": "Debates",
+     "docs": []
+    },
+    {
+     "id": "D-15",
+     "kind": "debate",
+     "title": "Explicaciones de voto",
+     "order": 53.0,
+     "time": "15:00",
+     "end": "16:00",
+     "slot": "Debates",
+     "docs": []
+    }
+   ],
    "source": "agenda",
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-02",
    "place": "Estrasburgo",
    "final": false
   },

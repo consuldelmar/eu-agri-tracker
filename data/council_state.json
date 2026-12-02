@@ -8579,6 +8579,58 @@
    "refs": [],
    "read": true,
    "ref_titles": {}
+  },
+  "CM-5255-2026-INIT": {
+   "id": "CM-5255-2026-INIT",
+   "code": "CM 5255/26",
+   "kind": "agenda",
+   "body": "Consejo",
+   "title": "CONSEILLERS/ATTACHES AGRI",
+   "url": "https://data.consilium.europa.eu/doc/document/CM-5255-2026-INIT/en/pdf",
+   "date": "2026-12-01",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {},
+   "meeting_date": "2026-12-11",
+   "doc_numbers": [
+    "16610/26"
+   ],
+   "cm_clean": true
+  },
+  "ST-14582-2026-ADD-1": {
+   "id": "ST-14582-2026-ADD-1",
+   "code": "ST 14582/26 ADD 1",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Proposal for a COUNCIL DECISION on the signing, and provisional application of the Sustainable Fisheries Partnership Agreement and its Implementing Protocol (2026-2030) between the European Union and the Republic of Mauritius - Adoption Proposal for a COUNCIL DECISION on the conclusion of the Sustainable Fisheries Partnership Agreement and its Implementing Protocol (2026-2030) between the European Union and the Republic of Mauritius - Agreement in principle - Request for the consent of the European Parliament Statement by the Commission",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-14582-2026-ADD-1/en/pdf",
+   "date": "2026-12-01",
+   "step": null,
+   "refs": [
+    "2026/0309(NLE)",
+    "2026/0310(NLE)",
+    "2026/0311(NLE)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2026/0309(NLE)": "COUNCIL DECISION on the signing, and provisional application of the Sustainable Fisheries Partnership Agreement and its Implementing Protocol (2026-2030) between the European Union and the Republic of Mauritius",
+    "2026/0310(NLE)": "COUNCIL DECISION on the signing, and provisional application of the Sustainable Fisheries Partnership Agreement and its Implementing Protocol (2026-2030) between the European Union and the Republic of Mauritius",
+    "2026/0311(NLE)": "COUNCIL DECISION on the signing, and provisional application of the Sustainable Fisheries Partnership Agreement and its Implementing Protocol (2026-2030) between the European Union and the Republic of Mauritius"
+   }
+  },
+  "ST-16031-2026-INIT": {
+   "id": "ST-16031-2026-INIT",
+   "code": "ST 16031/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "AOB for the meeting of the Competitiveness Council of 03 December 2026: Biotech Act II: Unlocking the full potential of biotechnology for Europe’s Competitiveness and Resilience - Information from Denmark, the Czech Republic, Estonia, Finland and Latvia",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16031-2026-INIT/en/pdf",
+   "date": "2026-12-01",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
   }
  },
  "first_run_done": true,
@@ -8689,6 +8741,7 @@
   "16264/26": "2026-11-28",
   "16362/26": "2026-11-28",
   "15609/26": "2026-12-01",
-  "16551/26": "2026-12-01"
+  "16551/26": "2026-12-01",
+  "16610/26": "2026-12-02"
  }
 }
