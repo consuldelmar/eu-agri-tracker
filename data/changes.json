@@ -2198,5 +2198,93 @@
   "importance": "high",
   "seen": "2026-12-03",
   "file_id": "2026-0349"
+ },
+ {
+  "id": "348fae1c49f1",
+  "date": "2026-12-03",
+  "ref": "2026/0107(NLE)",
+  "kind": "people",
+  "text": "Ponente alternativo: Anja HAZEKAMP (The Left, PECH)",
+  "url": "",
+  "importance": "normal",
+  "seen": "2026-12-03",
+  "file_id": "2026-0107"
+ },
+ {
+  "id": "613f93028d29",
+  "date": "2026-11-16",
+  "ref": "2026/0260(CNS)",
+  "kind": "event",
+  "text": "2026-11-16: Enmiendas presentadas en comisión",
+  "url": "https://www.europarl.europa.eu/doceo/document/REGI-AM-797731_EN.pdf",
+  "importance": "low",
+  "seen": "2026-12-03",
+  "file_id": "2026-0260"
+ },
+ {
+  "id": "8453ce162d09",
+  "date": "2026-12-03",
+  "ref": "2026/0260(CNS)",
+  "kind": "event",
+  "text": "2026-12-03: Informe aprobado en comisión",
+  "url": "",
+  "importance": "high",
+  "seen": "2026-12-03",
+  "file_id": "2026-0260"
+ },
+ {
+  "id": "5da1287dee62",
+  "date": "2026-11-16",
+  "ref": "2026/0260(CNS)",
+  "kind": "doc",
+  "text": "Nuevo documento: Enmiendas en comisión REGI (797731)",
+  "url": "https://www.europarl.europa.eu/doceo/document/REGI-AM-797731_EN.pdf",
+  "importance": "low",
+  "seen": "2026-12-03",
+  "file_id": "2026-0260"
+ },
+ {
+  "id": "30b48bae5914",
+  "date": "2026-12-03",
+  "ref": "2023/0131(COD)",
+  "kind": "event",
+  "text": "2026-12-03: Publicado en el Diario Oficial",
+  "url": "",
+  "importance": "high",
+  "seen": "2026-12-03",
+  "file_id": "2023-0131"
+ },
+ {
+  "id": "6dc21149744d",
+  "date": "2026-12-03",
+  "ref": "2023/0131(COD)",
+  "kind": "status",
+  "text": "Expediente concluido",
+  "url": "",
+  "importance": "high",
+  "seen": "2026-12-03",
+  "file_id": "2023-0131"
+ },
+ {
+  "id": "af2d048ede3b",
+  "date": "2026-12-03",
+  "ref": "2026/2175(INI)",
+  "kind": "people",
+  "text": "Ponente: Sérgio GONÇALVES (S&D, REGI)",
+  "url": "",
+  "importance": "high",
+  "seen": "2026-12-03",
+  "file_id": "2026-2175"
+ },
+ {
+  "id": "d45651e730af",
+  "date": "2026-12-03",
+  "ref": "2026/2175(INI)",
+  "kind": "people",
+  "text": "Ponente alternativo: Guillaume PELTIER (ECR, REGI)",
+  "url": "",
+  "importance": "normal",
+  "seen": "2026-12-03",
+  "file_id": "2026-2175"
  }
 ]

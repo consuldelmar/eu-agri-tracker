@@ -4,7 +4,7 @@
  "type": "CNS",
  "title": "Régimen del arbitrio de los departamentos franceses de ultramar en las regiones ultraperiféricas francesas",
  "title_en": "Dock dues scheme in the French outermost regions",
- "stage": "Remitido a comisión",
+ "stage": "Informe aprobado en comisión",
  "ongoing": true,
  "committees": [
   {
@@ -51,19 +51,46 @@
   }
  ],
  "started": "2026-11-11",
- "last_activity": "2026-11-11",
+ "last_activity": "2026-12-03",
  "events": [
   {
    "date": "2026-11-11",
    "type": "REFERRAL",
    "title": "Remitido a comisión",
    "docs": []
+  },
+  {
+   "date": "2026-11-16",
+   "type": "COMMITTEE_TABLING_AMENDMENT",
+   "title": "Enmiendas presentadas en comisión",
+   "docs": [
+    {
+     "id": "REGI-AM-797731",
+     "title": "Enmiendas en comisión REGI (797731)",
+     "url": "https://www.europarl.europa.eu/doceo/document/REGI-AM-797731_EN.pdf",
+     "kind": "committee_amendments"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "type": "COMMITTEE_ADOPTING_REPORT",
+   "title": "Informe aprobado en comisión",
+   "docs": []
   }
  ],
- "docs": [],
+ "docs": [
+  {
+   "id": "REGI-AM-797731",
+   "title": "Enmiendas en comisión REGI (797731)",
+   "url": "https://www.europarl.europa.eu/doceo/document/REGI-AM-797731_EN.pdf",
+   "kind": "committee_amendments",
+   "date": "2026-11-16"
+  }
+ ],
  "amendments": {
   "plenary": 0,
-  "committee_documents": 0
+  "committee_documents": 1
  },
  "ep_scheduled": [
   {
@@ -137,14 +164,14 @@
    {
     "key": "ep_committee",
     "label": "Comisión del PE",
-    "state": "current",
-    "date": null,
-    "detail": ""
+    "state": "done",
+    "date": "2026-12-03",
+    "detail": "informe aprobado"
    },
    {
     "key": "ep_plenary",
     "label": "Dictamen del PE",
-    "state": "pending",
+    "state": "current",
     "date": null,
     "detail": ""
    },
@@ -163,12 +190,12 @@
     "detail": ""
    }
   ],
-  "done": 1,
+  "done": 2,
   "total": 5,
-  "current": "ep_committee",
-  "current_label": "Comisión del PE",
-  "hint": "La comisión del PE prepara y vota su informe",
-  "next_label": "Dictamen del PE",
+  "current": "ep_plenary",
+  "current_label": "Dictamen del PE",
+  "hint": "Votación en el Pleno del PE",
+  "next_label": "Adopción del Consejo",
   "next_date": {
    "date": "2026-12-03",
    "body": "Comisión REGI del PE"

@@ -22,6 +22,24 @@
  ],
  "people": [
   {
+   "id": "257079",
+   "name": "Sérgio GONÇALVES",
+   "group": "S&D",
+   "country": "PT",
+   "role": "rapporteur",
+   "committee": "REGI",
+   "since": "2026-11-19"
+  },
+  {
+   "id": "30123",
+   "name": "Guillaume PELTIER",
+   "group": "ECR",
+   "country": "FR",
+   "role": "shadow",
+   "committee": "REGI",
+   "since": "2026-12-02"
+  },
+  {
    "id": "256813",
    "name": "Vladimir PREBILIČ",
    "group": "Verts/ALE",
