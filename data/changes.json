@@ -2121,5 +2121,82 @@
   "importance": "low",
   "seen": "2026-12-02",
   "file_id": "2025-0545"
+ },
+ {
+  "id": "e5036800bbc9",
+  "date": "2026-11-25",
+  "ref": "2026/0290(COD)",
+  "kind": "council_doc",
+  "text": "Consejo: Mandato de negociación con el PE — ST 16322/26",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-16322-2026-INIT/en/pdf",
+  "importance": "high",
+  "seen": "2026-12-03",
+  "file_id": "2026-0290"
+ },
+ {
+  "id": "182a7fe21dbf",
+  "date": "2026-12-03",
+  "ref": "2025/0417(COD)",
+  "kind": "scheduled",
+  "text": "Previsto: Comité Especial de Agricultura (CEA), 2026-12-07 — Orden del día (CM 5163/26)",
+  "url": "https://data.consilium.europa.eu/doc/document/CM-5163-2026-INIT/en/pdf",
+  "importance": "high",
+  "seen": "2026-12-03",
+  "file_id": "2025-0417"
+ },
+ {
+  "id": "29a47a2f697f",
+  "date": "2026-12-02",
+  "ref": "2025/0417(COD)",
+  "kind": "council_doc",
+  "text": "Consejo: Adopción por el Consejo — ST 16264/26",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-16264-2026-INIT/en/pdf",
+  "importance": "high",
+  "seen": "2026-12-03",
+  "file_id": "2025-0417"
+ },
+ {
+  "id": "0b837ac8199d",
+  "date": "2026-12-03",
+  "ref": "2025/0241(COD)",
+  "kind": "scheduled",
+  "text": "Previsto: Consejo, 2026-12-11 — Orden del día (CM 5255/26)",
+  "url": "https://data.consilium.europa.eu/doc/document/CM-5255-2026-INIT/en/pdf",
+  "importance": "high",
+  "seen": "2026-12-03",
+  "file_id": "2025-0241"
+ },
+ {
+  "id": "4e4f8fc0cca8",
+  "date": "2026-12-02",
+  "ref": "2025/0241(COD)",
+  "kind": "council_doc",
+  "text": "Consejo: Orientación general o mandato parcial — ST 16610/26",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-16610-2026-INIT/en/pdf",
+  "importance": "high",
+  "seen": "2026-12-03",
+  "file_id": "2025-0241"
+ },
+ {
+  "id": "d09c74be7c20",
+  "date": "2026-12-03",
+  "ref": "2026/0269(NLE)",
+  "kind": "scheduled",
+  "text": "Previsto: Grupo de trabajo: Fisheries Policy, 2026-12-03 — Orden del día (CM 5239/26 REV 1)",
+  "url": "https://data.consilium.europa.eu/doc/document/CM-5239-2026-REV-1/en/pdf",
+  "importance": "high",
+  "seen": "2026-12-03",
+  "file_id": "2026-0269"
+ },
+ {
+  "id": "0c319820ad4f",
+  "date": "2026-12-03",
+  "ref": "2026/0349(NLE)",
+  "kind": "scheduled",
+  "text": "Previsto: Grupo de trabajo: Fisheries Policy, 2026-12-03 — Orden del día (CM 5239/26 REV 1)",
+  "url": "https://data.consilium.europa.eu/doc/document/CM-5239-2026-REV-1/en/pdf",
+  "importance": "high",
+  "seen": "2026-12-03",
+  "file_id": "2026-0349"
  }
 ]

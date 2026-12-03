@@ -46,6 +46,14 @@
    "title": "Orden del día (CM 4319/26)",
    "url": "https://data.consilium.europa.eu/doc/document/CM-4319-2026-INIT/en/pdf",
    "source": "council"
+  },
+  {
+   "id": "council-agenda-ST-16487-2026-REV-1",
+   "date": "2026-12-02",
+   "body": "Coreper I",
+   "title": "Orden del día (ST 16487/26 REV 1)",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16487-2026-REV-1/en/pdf",
+   "source": "council"
   }
  ],
  "scheduled": [],
@@ -104,6 +112,28 @@
    "body": "Consejo",
    "step": null,
    "meeting_date": null
+  },
+  {
+   "id": "ST-16322-2026-INIT",
+   "code": "ST 16322/26",
+   "date": "2026-11-25",
+   "title": "Proposal for a Regulation of the European Parliament and the Council laying down management, conservation and control measures applicable in the Convention area of the North Pacific Fisheries Commission - Mandate for negotiations with the European Parliament",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16322-2026-INIT/en/pdf",
+   "kind": "document",
+   "body": "Consejo",
+   "step": "Mandato de negociación con el PE",
+   "meeting_date": null
+  },
+  {
+   "id": "ST-16487-2026-REV-1",
+   "code": "ST 16487/26 REV 1",
+   "date": "2026-12-01",
+   "title": "PERMANENT REPRESENTATIVES COMMITTEE (Part 1)",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16487-2026-REV-1/en/pdf",
+   "kind": "agenda",
+   "body": "Coreper I",
+   "step": "Orientación general",
+   "meeting_date": "2026-12-02"
   }
  ],
  "followed": false,
@@ -123,23 +153,23 @@
    {
     "key": "ep_committee",
     "label": "Comisión del PE",
-    "state": "current",
+    "state": "implied",
     "date": null,
     "detail": ""
    },
    {
     "key": "ep_mandate",
     "label": "Posición del PE",
-    "state": "pending",
+    "state": "current",
     "date": null,
     "detail": ""
    },
    {
     "key": "council_mandate",
     "label": "Posición del Consejo",
-    "state": "pending",
-    "date": null,
-    "detail": ""
+    "state": "done",
+    "date": "2026-11-25",
+    "detail": "mandato de negociación con el pe (ST 16322/26)"
    },
    {
     "key": "trilogues",
@@ -177,12 +207,12 @@
     "detail": ""
    }
   ],
-  "done": 1,
+  "done": 3,
   "total": 9,
-  "current": "ep_committee",
-  "current_label": "Comisión del PE",
-  "hint": "La comisión del PE prepara y vota su informe",
-  "next_label": "Posición del PE",
+  "current": "ep_mandate",
+  "current_label": "Posición del PE",
+  "hint": "El PE fija su posición o el mandato para negociar",
+  "next_label": "Trílogos",
   "next_date": null
  }
 }

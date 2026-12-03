@@ -8106,6 +8106,7 @@
    "step": "Orientación general",
    "refs": [
     "2023/0227(COD)",
+    "2026/0290(COD)",
     "2026/0309(NLE)",
     "2026/0310(NLE)",
     "2026/0311(NLE)"
@@ -8180,6 +8181,7 @@
    "date": "2026-11-27",
    "step": "Adopción por el Consejo",
    "refs": [
+    "2025/0417(COD)",
     "2026/0336(COD)"
    ],
    "read": true,
@@ -8589,7 +8591,9 @@
    "url": "https://data.consilium.europa.eu/doc/document/CM-5255-2026-INIT/en/pdf",
    "date": "2026-12-01",
    "step": null,
-   "refs": [],
+   "refs": [
+    "2025/0241(COD)"
+   ],
    "read": true,
    "ref_titles": {},
    "meeting_date": "2026-12-11",
@@ -8640,6 +8644,152 @@
    "title": "AOB for the meeting of the Competitiveness Council of 03 December 2026: Biotech Act II: Unlocking the full potential of biotechnology for Europe’s Competitiveness and Resilience - Information from Denmark, the Czech Republic, Estonia, Finland, Latvia and Spain",
    "url": "https://data.consilium.europa.eu/doc/document/ST-16031-2026-REV-1/en/pdf",
    "date": "2026-12-02",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-16126-2026-INIT": {
+   "id": "ST-16126-2026-INIT",
+   "code": "ST 16126/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "AOB item for the meeting of the “Agriculture and Fisheries” Council on 14-15 December 2026: Global Bioeconomy Summit 2026 (Dublin, 19 – 22 October 2026) - Information from the Presidency",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16126-2026-INIT/en/pdf",
+   "date": "2026-12-02",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-16610-2026-INIT": {
+   "id": "ST-16610-2026-INIT",
+   "code": "ST 16610/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Regulation establishing the conditions for the implementation of Union support under the CAP - Presidency suggestions on recitals",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16610-2026-INIT/en/pdf",
+   "date": "2026-12-02",
+   "step": "Orientación general o mandato parcial",
+   "refs": [
+    "2025/0241(COD)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2025/0241(COD)": "Regulation establishing the conditions for the implementation of Union support under the CAP"
+   }
+  },
+  "ST-16264-2026-INIT": {
+   "id": "ST-16264-2026-INIT",
+   "code": "ST 16264/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Draft REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulation (EU) 2018/848 as regards certain production, labelling and certification rules and certain rules on trade with third countries (first reading) - Adoption of the legislative act",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16264-2026-INIT/en/pdf",
+   "date": "2026-12-02",
+   "step": "Adopción por el Consejo",
+   "refs": [
+    "2025/0417(COD)"
+   ],
+   "read": true,
+   "ref_titles": {}
+  },
+  "CM-5239-2026-REV-1": {
+   "id": "CM-5239-2026-REV-1",
+   "code": "CM 5239/26 REV 1",
+   "kind": "agenda",
+   "body": "Grupo de trabajo: Fisheries Policy",
+   "title": "Working Party on Fisheries Policy",
+   "url": "https://data.consilium.europa.eu/doc/document/CM-5239-2026-REV-1/en/pdf",
+   "date": "2026-12-02",
+   "step": "Texto de compromiso de la Presidencia",
+   "refs": [
+    "2026/0349(NLE)"
+   ],
+   "read": true,
+   "ref_titles": {},
+   "meeting_date": "2026-12-03",
+   "doc_numbers": [
+    "14310/26",
+    "15162/26",
+    "15609/26",
+    "16551/26",
+    "18522/26"
+   ],
+   "cm_clean": true
+  },
+  "CM-5335-2026-INIT": {
+   "id": "CM-5335-2026-INIT",
+   "code": "CM 5335/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Joint Committee Meeting of the FPA EU-Mauritius under the 2022-2026 Protocol | 8-9 December 2026 (Online) - EU coordination meeting",
+   "url": "https://data.consilium.europa.eu/doc/document/CM-5335-2026-INIT/en/pdf",
+   "date": "2026-12-02",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-16322-2026-INIT": {
+   "id": "ST-16322-2026-INIT",
+   "code": "ST 16322/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Proposal for a Regulation of the European Parliament and the Council laying down management, conservation and control measures applicable in the Convention area of the North Pacific Fisheries Commission - Mandate for negotiations with the European Parliament",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16322-2026-INIT/en/pdf",
+   "date": "2026-11-25",
+   "step": "Mandato de negociación con el PE",
+   "refs": [
+    "2026/0290(COD)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2026/0290(COD)": "Regulation of the European Parliament and the Council laying down management, conservation and control measures applicable in the Convention area of the North Pacific Fisheries Commission"
+   }
+  },
+  "PE-67-2026-INIT": {
+   "id": "PE-67-2026-INIT",
+   "code": "PE 67/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "DECISION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Decision (EU) 2015/1814 as regards the invalidation of allowances in the market stability reserve",
+   "url": "https://data.consilium.europa.eu/doc/document/PE-67-2026-INIT/en/pdf",
+   "date": "2026-12-02",
+   "step": null,
+   "refs": [
+    "2026/0085(COD)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2026/0085(COD)": "DECISION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Decision (EU) 2015/1814 as regards the invalidation of allowances in the market stability reserve"
+   }
+  },
+  "PE-71-2026-INIT": {
+   "id": "PE-71-2026-INIT",
+   "code": "PE 71/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulation (EU) 2024/1787 on the reduction of methane emissions in the energy sector as regards the postponement of certain obligations",
+   "url": "https://data.consilium.europa.eu/doc/document/PE-71-2026-INIT/en/pdf",
+   "date": "2026-12-02",
+   "step": null,
+   "refs": [
+    "2026/0325(COD)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2026/0325(COD)": "REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulation (EU) 2024/1787 on the reduction of methane emissions in the energy sector as regards the postponement of certain obligations"
+   }
+  },
+  "WK-10681-2022-INIT": {
+   "id": "WK-10681-2022-INIT",
+   "code": "WK 10681/22",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Industrial Emissions Portal: follow-up to the informal videoconference of the WPE on 22 July 2022 - Commission presentation and call for comments",
+   "url": "https://data.consilium.europa.eu/doc/document/WK-10681-2022-INIT/en/pdf",
+   "date": "2026-12-01",
    "step": null,
    "refs": [],
    "read": true,
@@ -8755,6 +8905,7 @@
   "16362/26": "2026-11-28",
   "15609/26": "2026-12-01",
   "16551/26": "2026-12-01",
-  "16610/26": "2026-12-02"
+  "16610/26": "2026-12-02",
+  "18522/26": "2026-12-03"
  }
 }

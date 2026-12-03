@@ -625,9 +625,26 @@
    "title": "Orden del día (ST 14448/26)",
    "url": "https://data.consilium.europa.eu/doc/document/ST-14448-2026-INIT/en/pdf",
    "source": "council"
+  },
+  {
+   "id": "council-agenda-CM-5255-2026-INIT",
+   "date": "2026-12-11",
+   "body": "Consejo",
+   "title": "Orden del día (CM 5255/26)",
+   "url": "https://data.consilium.europa.eu/doc/document/CM-5255-2026-INIT/en/pdf",
+   "source": "council"
   }
  ],
- "scheduled": [],
+ "scheduled": [
+  {
+   "id": "council-agenda-CM-5255-2026-INIT",
+   "date": "2026-12-11",
+   "body": "Consejo",
+   "title": "Orden del día (CM 5255/26)",
+   "url": "https://data.consilium.europa.eu/doc/document/CM-5255-2026-INIT/en/pdf",
+   "source": "council"
+  }
+ ],
  "council_docs": [
   {
    "id": "ST-12978-2026-INIT",
@@ -903,6 +920,28 @@
    "body": "Consejo",
    "step": "Orientación general o mandato parcial",
    "meeting_date": null
+  },
+  {
+   "id": "CM-5255-2026-INIT",
+   "code": "CM 5255/26",
+   "date": "2026-12-01",
+   "title": "CONSEILLERS/ATTACHES AGRI",
+   "url": "https://data.consilium.europa.eu/doc/document/CM-5255-2026-INIT/en/pdf",
+   "kind": "agenda",
+   "body": "Consejo",
+   "step": null,
+   "meeting_date": "2026-12-11"
+  },
+  {
+   "id": "ST-16610-2026-INIT",
+   "code": "ST 16610/26",
+   "date": "2026-12-02",
+   "title": "Regulation establishing the conditions for the implementation of Union support under the CAP - Presidency suggestions on recitals",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16610-2026-INIT/en/pdf",
+   "kind": "document",
+   "body": "Consejo",
+   "step": "Orientación general o mandato parcial",
+   "meeting_date": null
   }
  ],
  "tags": [
@@ -981,7 +1020,10 @@
   "current_label": "Comisión del PE",
   "hint": "La comisión del PE prepara y vota su informe",
   "next_label": "Posición del PE",
-  "next_date": null
+  "next_date": {
+   "date": "2026-12-11",
+   "body": "Consejo"
+  }
  },
  "followed": true,
  "follow_url": "https://github.com/consuldelmar/eu-agri-tracker/issues/1"

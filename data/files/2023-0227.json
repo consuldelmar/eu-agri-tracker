@@ -458,16 +458,7 @@
    "source": "council"
   }
  ],
- "scheduled": [
-  {
-   "id": "council-agenda-ST-16487-2026-REV-1",
-   "date": "2026-12-02",
-   "body": "Coreper I",
-   "title": "Orden del día (ST 16487/26 REV 1)",
-   "url": "https://data.consilium.europa.eu/doc/document/ST-16487-2026-REV-1/en/pdf",
-   "source": "council"
-  }
- ],
+ "scheduled": [],
  "council_docs": [
   {
    "id": "CM-4504-2026-INIT",
@@ -613,9 +604,6 @@
   "current_label": "Aprobación del PE",
   "hint": "Votación final en el Pleno del PE",
   "next_label": "Adopción del Consejo",
-  "next_date": {
-   "date": "2026-12-02",
-   "body": "Coreper I"
-  }
+  "next_date": null
  }
 }

@@ -500,26 +500,6 @@
   "refs": []
  },
  {
-  "id": "council-wp-agri-mpo_371654",
-  "date": "2026-12-03",
-  "source": "council",
-  "body": "Grupo de trabajo del Consejo",
-  "title": "Grupo de trabajo: Animals And Veterinary Questions (Chief Veterinary Officers)",
-  "description": "",
-  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/12/wp-on-animals-and-veterinary-questions-chief-veterinary-officers-(371654)/",
-  "refs": []
- },
- {
-  "id": "council-wp-agri-mpo_371661",
-  "date": "2026-12-03",
-  "source": "council",
-  "body": "Grupo de trabajo del Consejo",
-  "title": "Grupo de trabajo: Fisheries Policy",
-  "description": "",
-  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/12/wp-on-fisheries-policy-(371661)/",
-  "refs": []
- },
- {
   "id": "council-wp-agri-mpo_372828",
   "date": "2026-12-04",
   "source": "council",
@@ -687,6 +667,86 @@
   "title": "Grupo de trabajo: Animals And Veterinary Questions (Animal Welfare And Husbandry)",
   "description": "",
   "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/2/wp-on-animals-and-veterinary-questions-animal-welfare-and-husbandry-(373344)/",
+  "refs": []
+ },
+ {
+  "id": "council-wp-agri-mpo_373526",
+  "date": "2027-02-08",
+  "source": "council",
+  "body": "Grupo de trabajo del Consejo",
+  "title": "Grupo de trabajo: Plants And Plant Health Questions (Chief Plant Health Officers)",
+  "description": "",
+  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/2/wp-on-plants-and-plant-health-questions-chief-plant-health-officers-(373526)/",
+  "refs": []
+ },
+ {
+  "id": "council-wp-agri-mpo_373551",
+  "date": "2027-02-09",
+  "source": "council",
+  "body": "Grupo de trabajo del Consejo",
+  "title": "Grupo de trabajo: Plants And Plant Health Questions (Chief Plant Health Officers)",
+  "description": "",
+  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/2/wp-on-plants-and-plant-health-questions-chief-plant-health-officers-(373551)/",
+  "refs": []
+ },
+ {
+  "id": "council-wp-agri-mpo_373568",
+  "date": "2027-02-09",
+  "source": "council",
+  "body": "Grupo de trabajo del Consejo",
+  "title": "Att. Grupo de trabajo: Int. Food And Agric. Questions ( Codex Alimentarius) - (Ccrvdf)",
+  "description": "",
+  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/2/informal-vtc-att-wp-on-int-food-and-agric-questions-codex-alimentarius-ccrvdf-(373568)/",
+  "refs": []
+ },
+ {
+  "id": "council-wp-agri-mpo_373580",
+  "date": "2027-02-10",
+  "source": "council",
+  "body": "Grupo de trabajo del Consejo",
+  "title": "Grupo de trabajo: Int. Food And Agric. Questions ( Codex Alimentarius) - General Strategy",
+  "description": "",
+  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/2/wp-on-int-food-and-agric-questions-codex-alimentarius-general-strategy-(373580)/",
+  "refs": []
+ },
+ {
+  "id": "council-wp-agri-mpo_373593",
+  "date": "2027-02-11",
+  "source": "council",
+  "body": "Grupo de trabajo del Consejo",
+  "title": "Grupo de trabajo: Horizontal Agricultural Questions",
+  "description": "",
+  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/2/wp-on-horizontal-agricultural-questions-(373593)/",
+  "refs": []
+ },
+ {
+  "id": "council-wp-agri-mpo_373594",
+  "date": "2027-02-11",
+  "source": "council",
+  "body": "Grupo de trabajo del Consejo",
+  "title": "Grupo de trabajo: Fisheries Policy",
+  "description": "",
+  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/2/wp-on-fisheries-policy-(373594)/",
+  "refs": []
+ },
+ {
+  "id": "council-wp-agri-mpo_371654",
+  "date": "2026-12-03",
+  "source": "council",
+  "body": "Grupo de trabajo del Consejo",
+  "title": "Grupo de trabajo: Animals And Veterinary Questions (Chief Veterinary Officers)",
+  "description": "",
+  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/12/wp-on-animals-and-veterinary-questions-chief-veterinary-officers-(371654)/",
+  "refs": []
+ },
+ {
+  "id": "council-wp-agri-mpo_371661",
+  "date": "2026-12-03",
+  "source": "council",
+  "body": "Grupo de trabajo del Consejo",
+  "title": "Grupo de trabajo: Fisheries Policy",
+  "description": "",
+  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/12/wp-on-fisheries-policy-(371661)/",
   "refs": []
  },
  {
@@ -887,36 +947,6 @@
   "title": "Grupo de trabajo: Int. Food And Agric. Questions ( Codex Alimentarius)",
   "description": "",
   "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/10/wp-on-int-food-and-agric-questions-codex-alimentarius-(370625)/",
-  "refs": []
- },
- {
-  "id": "council-wp-agri-mpo_372143",
-  "date": "2026-10-26",
-  "source": "council",
-  "body": "Grupo de trabajo del Consejo",
-  "title": "Lux. Trilaterals - Agriculture",
-  "description": "",
-  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/10/lux-trilaterals-agriculture-(372143)/",
-  "refs": []
- },
- {
-  "id": "council-wp-agri-mpo_372049",
-  "date": "2026-10-26",
-  "source": "council",
-  "body": "Grupo de trabajo del Consejo",
-  "title": "Lux. Agrifish Presidency Meeting - Signing Of A Items",
-  "description": "",
-  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/10/lux-agrifish-presidency-meeting-signing-of-a-items-(372049)/",
-  "refs": []
- },
- {
-  "id": "council-wp-agri-mpo_372048",
-  "date": "2026-10-26",
-  "source": "council",
-  "body": "Grupo de trabajo del Consejo",
-  "title": "Lux. Agrifish Presidency Meeting",
-  "description": "",
-  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/10/lux-agrifish-presidency-meeting-(372048)/",
   "refs": []
  },
  {
@@ -1733,6 +1763,7 @@
   "url": "https://data.consilium.europa.eu/doc/document/ST-16487-2026-REV-1/en/pdf",
   "refs": [
    "2023/0227(COD)",
+   "2026/0290(COD)",
    "2026/0309(NLE)",
    "2026/0310(NLE)",
    "2026/0311(NLE)"
@@ -1746,19 +1777,31 @@
   "title": "Orden del día (CM 5163/26)",
   "url": "https://data.consilium.europa.eu/doc/document/CM-5163-2026-INIT/en/pdf",
   "refs": [
+   "2025/0417(COD)",
    "2026/0336(COD)"
   ]
  },
  {
-  "id": "council-agenda-CM-5239-2026-INIT",
+  "id": "council-agenda-CM-5239-2026-REV-1",
   "date": "2026-12-03",
   "source": "council",
   "body": "Grupo de trabajo: Fisheries Policy",
-  "title": "Orden del día (CM 5239/26)",
-  "url": "https://data.consilium.europa.eu/doc/document/CM-5239-2026-INIT/en/pdf",
+  "title": "Orden del día (CM 5239/26 REV 1)",
+  "url": "https://data.consilium.europa.eu/doc/document/CM-5239-2026-REV-1/en/pdf",
   "refs": [
    "2026/0269(NLE)",
    "2026/0349(NLE)"
+  ]
+ },
+ {
+  "id": "council-agenda-CM-5255-2026-INIT",
+  "date": "2026-12-11",
+  "source": "council",
+  "body": "Consejo",
+  "title": "Orden del día (CM 5255/26)",
+  "url": "https://data.consilium.europa.eu/doc/document/CM-5255-2026-INIT/en/pdf",
+  "refs": [
+   "2025/0241(COD)"
   ]
  }
 ]
