@@ -2286,5 +2286,60 @@
   "importance": "normal",
   "seen": "2026-12-03",
   "file_id": "2026-2175"
+ },
+ {
+  "id": "cf57c6633955",
+  "date": "2026-12-03",
+  "ref": "2026/0107(NLE)",
+  "kind": "event",
+  "text": "2026-12-03: Informe aprobado en comisión",
+  "url": "",
+  "importance": "high",
+  "seen": "2026-12-03",
+  "file_id": "2026-0107"
+ },
+ {
+  "id": "471f07816ad2",
+  "date": "2026-12-03",
+  "ref": "2026/2117(INI)",
+  "kind": "people",
+  "text": "Ponente alternativo: Afroditi LATINOPOULOU (PfE, REGI)",
+  "url": "",
+  "importance": "normal",
+  "seen": "2026-12-03",
+  "file_id": "2026-2117"
+ },
+ {
+  "id": "bee44d1bb714",
+  "date": "2026-12-03",
+  "ref": "2026/2117(INI)",
+  "kind": "people",
+  "text": "Ya no figura como ponente alternativo: André ROUGÉ (PfE, REGI)",
+  "url": "",
+  "importance": "normal",
+  "seen": "2026-12-03",
+  "file_id": "2026-2117"
+ },
+ {
+  "id": "1196bda51da9",
+  "date": "2026-12-03",
+  "ref": "2026/0111(COD)",
+  "kind": "event",
+  "text": "2026-12-03: Informe aprobado en comisión",
+  "url": "",
+  "importance": "high",
+  "seen": "2026-12-03",
+  "file_id": "2026-0111"
+ },
+ {
+  "id": "6465e382a4d2",
+  "date": "2026-12-03",
+  "ref": "2025/0235(COD)",
+  "kind": "scheduled",
+  "text": "Previsto: Comisión PECH del PE, 2026-12-14 — Orden del día de la reunión",
+  "url": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iCmOj/PECH-OJ-2026-12-14-1/PECH-OJ-2026-12-14-1_en.pdf",
+  "importance": "high",
+  "seen": "2026-12-03",
+  "file_id": "2025-0235"
  }
 ]

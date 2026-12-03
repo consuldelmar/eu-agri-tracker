@@ -4,7 +4,7 @@
  "type": "COD",
  "title": "Incorporación al Derecho de la Unión de las últimas medidas adoptadas por organizaciones regionales de ordenación pesquera",
  "title_en": "Implementation into Union law of the latest measures adopted by regional fisheries management organisations",
- "stage": "Proyecto de informe presentado en comisión",
+ "stage": "Informe aprobado en comisión",
  "ongoing": true,
  "committees": [
   {
@@ -60,7 +60,7 @@
   }
  ],
  "started": "2026-06-15",
- "last_activity": "2026-10-21",
+ "last_activity": "2026-12-03",
  "events": [
   {
    "date": "2026-06-15",
@@ -93,6 +93,12 @@
      "kind": "committee_amendments"
     }
    ]
+  },
+  {
+   "date": "2026-12-03",
+   "type": "COMMITTEE_ADOPTING_REPORT",
+   "title": "Informe aprobado en comisión",
+   "docs": []
   }
  ],
  "docs": [
@@ -143,14 +149,14 @@
    {
     "key": "ep_committee",
     "label": "Comisión del PE",
-    "state": "current",
-    "date": null,
-    "detail": ""
+    "state": "done",
+    "date": "2026-12-03",
+    "detail": "informe aprobado"
    },
    {
     "key": "ep_mandate",
     "label": "Posición del PE",
-    "state": "pending",
+    "state": "current",
     "date": null,
     "detail": ""
    },
@@ -197,12 +203,12 @@
     "detail": ""
    }
   ],
-  "done": 1,
+  "done": 2,
   "total": 9,
-  "current": "ep_committee",
-  "current_label": "Comisión del PE",
-  "hint": "La comisión del PE prepara y vota su informe",
-  "next_label": "Posición del PE",
+  "current": "ep_mandate",
+  "current_label": "Posición del PE",
+  "hint": "El PE fija su posición o el mandato para negociar",
+  "next_label": "Posición del Consejo",
   "next_date": null
  },
  "followed": false,

@@ -4,7 +4,7 @@
  "type": "NLE",
  "title": "Acuerdo de colaboración de pesca sostenible UE-Seychelles (2026-2030): Protocolo de aplicación",
  "title_en": "EU–Seychelles Sustainable Fisheries Partnership Agreement (2026–2030): Implementing Protocol",
- "stage": "Proyecto de informe presentado en comisión",
+ "stage": "Informe aprobado en comisión",
  "ongoing": true,
  "committees": [
   {
@@ -140,7 +140,7 @@
   }
  ],
  "started": "2026-09-17",
- "last_activity": "2026-11-19",
+ "last_activity": "2026-12-03",
  "events": [
   {
    "date": "2026-09-17",
@@ -186,6 +186,12 @@
      "kind": "opinion"
     }
    ]
+  },
+  {
+   "date": "2026-12-03",
+   "type": "COMMITTEE_ADOPTING_REPORT",
+   "title": "Informe aprobado en comisión",
+   "docs": []
   }
  ],
  "docs": [
