@@ -2363,5 +2363,49 @@
   "importance": "low",
   "seen": "2026-12-04",
   "file_id": "2026-0240"
+ },
+ {
+  "id": "4f9f8f6c3e72",
+  "date": "2026-12-04",
+  "ref": "2026/0260(CNS)",
+  "kind": "event",
+  "text": "2026-12-04: Presentado al Pleno",
+  "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0325_EN.html",
+  "importance": "low",
+  "seen": "2026-12-04",
+  "file_id": "2026-0260"
+ },
+ {
+  "id": "757c2c943835",
+  "date": "2026-12-04",
+  "ref": "2026/0260(CNS)",
+  "kind": "doc",
+  "text": "Nuevo documento: Informe A10-0325/2026",
+  "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0325_EN.html",
+  "importance": "low",
+  "seen": "2026-12-04",
+  "file_id": "2026-0260"
+ },
+ {
+  "id": "7920d6ec1b18",
+  "date": "2026-12-04",
+  "ref": "2025/0417(COD)",
+  "kind": "scheduled",
+  "text": "Previsto: Comité Especial de Agricultura (CEA), 2026-12-07 — Orden del día (ST 16704/26 REV 1)",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-16704-2026-REV-1/en/pdf",
+  "importance": "high",
+  "seen": "2026-12-04",
+  "file_id": "2025-0417"
+ },
+ {
+  "id": "9eeb2d44e5d4",
+  "date": "2026-12-04",
+  "ref": "2026/0336(COD)",
+  "kind": "scheduled",
+  "text": "Previsto: Comité Especial de Agricultura (CEA), 2026-12-07 — Orden del día (ST 16704/26 REV 1)",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-16704-2026-REV-1/en/pdf",
+  "importance": "high",
+  "seen": "2026-12-04",
+  "file_id": "2026-0336"
  }
 ]

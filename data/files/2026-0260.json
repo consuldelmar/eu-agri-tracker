@@ -51,7 +51,7 @@
   }
  ],
  "started": "2026-11-11",
- "last_activity": "2026-12-03",
+ "last_activity": "2026-12-04",
  "events": [
   {
    "date": "2026-11-11",
@@ -77,6 +77,19 @@
    "type": "COMMITTEE_ADOPTING_REPORT",
    "title": "Informe aprobado en comisión",
    "docs": []
+  },
+  {
+   "date": "2026-12-04",
+   "type": "TABLING_PLENARY",
+   "title": "Presentado al Pleno",
+   "docs": [
+    {
+     "id": "A-10-2026-0325",
+     "title": "Informe A10-0325/2026",
+     "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0325_EN.html",
+     "kind": "report"
+    }
+   ]
   }
  ],
  "docs": [
@@ -86,6 +99,13 @@
    "url": "https://www.europarl.europa.eu/doceo/document/REGI-AM-797731_EN.pdf",
    "kind": "committee_amendments",
    "date": "2026-11-16"
+  },
+  {
+   "id": "A-10-2026-0325",
+   "title": "Informe A10-0325/2026",
+   "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0325_EN.html",
+   "kind": "report",
+   "date": "2026-12-04"
   }
  ],
  "amendments": {

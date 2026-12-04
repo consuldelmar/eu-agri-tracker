@@ -7535,7 +7535,9 @@
    "url": "https://data.consilium.europa.eu/doc/document/ST-15894-2026-INIT/en/pdf",
    "date": "2026-11-23",
    "step": "Orientación general",
-   "refs": [],
+   "refs": [
+    "2025/0406(COD)"
+   ],
    "read": true,
    "ref_titles": {},
    "meeting_date": "2026-11-25",
@@ -8871,6 +8873,116 @@
    ],
    "read": true,
    "ref_titles": {}
+  },
+  "ST-16704-2026-INIT": {
+   "id": "ST-16704-2026-INIT",
+   "code": "ST 16704/26",
+   "kind": "agenda",
+   "body": "Comité Especial de Agricultura (CEA)",
+   "title": "1786th meeting of the SCA",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16704-2026-INIT/en/pdf",
+   "date": "2026-12-04",
+   "step": "Adopción por el Consejo",
+   "refs": [
+    "2025/0417(COD)",
+    "2026/0336(COD)"
+   ],
+   "read": true,
+   "ref_titles": {},
+   "meeting_date": "2026-12-07",
+   "doc_numbers": [
+    "15079/26",
+    "15096/26",
+    "15884/26",
+    "16264/26",
+    "16362/26",
+    "16704/26",
+    "16740/26"
+   ],
+   "cm_clean": true
+  },
+  "ST-16704-2026-REV-1": {
+   "id": "ST-16704-2026-REV-1",
+   "code": "ST 16704/26 REV 1",
+   "kind": "agenda",
+   "body": "Comité Especial de Agricultura (CEA)",
+   "title": "1786th meeting of the SCA",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16704-2026-REV-1/en/pdf",
+   "date": "2026-12-04",
+   "step": "Adopción por el Consejo",
+   "refs": [
+    "2025/0417(COD)",
+    "2026/0336(COD)"
+   ],
+   "read": true,
+   "ref_titles": {},
+   "meeting_date": "2026-12-07",
+   "doc_numbers": [
+    "15079/26",
+    "15096/26",
+    "15884/26",
+    "16264/26",
+    "16362/26",
+    "16740/26"
+   ],
+   "cm_clean": true
+  },
+  "ST-16487-2026-REV-2": {
+   "id": "ST-16487-2026-REV-2",
+   "code": "ST 16487/26 REV 2",
+   "kind": "agenda",
+   "body": "Coreper I",
+   "title": "PERMANENT REPRESENTATIVES COMMITTEE (Part 1)",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16487-2026-REV-2/en/pdf",
+   "date": "2026-12-04",
+   "step": "Orientación general",
+   "refs": [],
+   "read": true,
+   "ref_titles": {},
+   "meeting_date": "2026-12-11",
+   "doc_numbers": [
+    "16039/26",
+    "16058/26",
+    "16106/26",
+    "16219/26",
+    "16375/26",
+    "2003/87"
+   ],
+   "cm_clean": true
+  },
+  "ST-15373-2026-INIT": {
+   "id": "ST-15373-2026-INIT",
+   "code": "ST 15373/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on establishing a framework of measures for strengthening Union's biotechnology and biomanufacturing sectors particularly in the area of health and amending Regulations (EC) No 178/2002, (EC) No 1394/2007, (EU) No 536/2014, (EU) 2019/6, (EU) 2024/795 and (EU) 2024/1938 (European Biotech Act) - Progress report",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-15373-2026-INIT/en/pdf",
+   "date": "2026-11-20",
+   "step": "Informe de situación",
+   "refs": [
+    "2025/0406(COD)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2025/0406(COD)": "REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on establishing a framework of measures for strengthening Union's biotechnology and biomanufacturing sectors particularly in the area of health and amending Regulations (EC) No 178/2002, (EC) No 1394/2007, (EU) No 536/2014, (EU) 2019/6, (EU) 2024/795 and (EU) 2024/1938 (European Biotech Act)"
+   }
+  },
+  "ST-15375-2026-INIT": {
+   "id": "ST-15375-2026-INIT",
+   "code": "ST 15375/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on establishing a framework of measures for strengthening Union's biotechnology and biomanufacturing sectors particularly in the area of health and amending Regulations (EC) No 178/2002, (EC) No 1394/2007, (EU) No 536/2014, (EU) 2019/6, (EU) 2024/795 and (EU) 2024/1938 (European Biotech Act) - Policy debate",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-15375-2026-INIT/en/pdf",
+   "date": "2026-11-20",
+   "step": null,
+   "refs": [
+    "2025/0406(COD)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2025/0406(COD)": "REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on establishing a framework of measures for strengthening Union's biotechnology and biomanufacturing sectors particularly in the area of health and amending Regulations (EC) No 178/2002, (EC) No 1394/2007, (EU) No 536/2014, (EU) 2019/6, (EU) 2024/795 and (EU) 2024/1938 (European Biotech Act)"
+   }
   }
  },
  "first_run_done": true,
@@ -8983,6 +9095,7 @@
   "15609/26": "2026-12-01",
   "16551/26": "2026-12-01",
   "16610/26": "2026-12-02",
-  "18522/26": "2026-12-03"
+  "18522/26": "2026-12-03",
+  "16740/26": "2026-12-04"
  }
 }

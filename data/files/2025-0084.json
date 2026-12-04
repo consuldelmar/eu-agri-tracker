@@ -871,7 +871,7 @@
    "source": "ep",
    "body": "Pleno del PE",
    "title": "Votación (punto V-55)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2025-09-10_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2025-09-10_ES.html",
    "refs": [
     "2025/0084(COD)"
    ]
@@ -882,7 +882,7 @@
    "source": "ep",
    "body": "Pleno del PE",
    "title": "Debate (punto D-55)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2025-09-09_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2025-09-09_ES.html",
    "refs": [
     "2025/0084(COD)"
    ]
@@ -893,7 +893,7 @@
    "source": "ep",
    "body": "Pleno del PE",
    "title": "Request vote urgency (punto V-115)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2025-05-07_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2025-05-07_ES.html",
    "refs": [
     "2025/0084(COD)"
    ]
@@ -914,7 +914,7 @@
    "date": "2025-05-07",
    "body": "Pleno del PE",
    "title": "Request vote urgency (punto V-115)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2025-05-07_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2025-05-07_ES.html",
    "source": "ep"
   },
   {
@@ -922,7 +922,7 @@
    "date": "2025-09-09",
    "body": "Pleno del PE",
    "title": "Debate (punto D-55)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2025-09-09_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2025-09-09_ES.html",
    "source": "ep"
   },
   {
@@ -930,14 +930,12 @@
    "date": "2025-09-10",
    "body": "Pleno del PE",
    "title": "Votación (punto V-55)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2025-09-10_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2025-09-10_ES.html",
    "source": "ep"
   }
  ],
  "scheduled": [],
  "council_docs": [],
- "followed": false,
- "follow_url": "",
  "tags": [],
  "progress": {
   "stages": [
@@ -1012,5 +1010,7 @@
   "hint": "",
   "next_label": "",
   "next_date": null
- }
+ },
+ "followed": false,
+ "follow_url": ""
 }

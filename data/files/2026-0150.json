@@ -106,7 +106,7 @@
    "source": "ep",
    "body": "Pleno del PE",
    "title": "Request vote urgency (punto V-105)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-06-16_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-06-16_ES.html",
    "refs": [
     "2026/0150(COD)"
    ]
@@ -117,7 +117,7 @@
    "source": "ep",
    "body": "Pleno del PE",
    "title": "Votación (punto V-71)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-07-07_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-07-07_ES.html",
    "refs": [
     "2026/0150(COD)"
    ]
@@ -138,7 +138,7 @@
    "date": "2026-06-16",
    "body": "Pleno del PE",
    "title": "Request vote urgency (punto V-105)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-06-16_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-06-16_ES.html",
    "source": "ep"
   },
   {
@@ -146,14 +146,12 @@
    "date": "2026-07-07",
    "body": "Pleno del PE",
    "title": "Votación (punto V-71)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-07-07_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-07-07_ES.html",
    "source": "ep"
   }
  ],
  "scheduled": [],
  "council_docs": [],
- "followed": false,
- "follow_url": "",
  "tags": [],
  "progress": {
   "stages": [
@@ -228,5 +226,7 @@
   "hint": "",
   "next_label": "",
   "next_date": null
- }
+ },
+ "followed": false,
+ "follow_url": ""
 }

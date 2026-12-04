@@ -653,7 +653,7 @@
    "source": "ep",
    "body": "Pleno del PE",
    "title": "Votación (punto V-29)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-02-10_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-02-10_ES.html",
    "refs": [
     "2025/0524(COD)"
    ]
@@ -664,7 +664,7 @@
    "source": "ep",
    "body": "Pleno del PE",
    "title": "Request vote urgency (punto V-94)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2025-07-09_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2025-07-09_ES.html",
    "refs": [
     "2025/0524(COD)"
    ]
@@ -675,7 +675,7 @@
    "source": "ep",
    "body": "Pleno del PE",
    "title": "Votación (punto V-47)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2025-11-13_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2025-11-13_ES.html",
    "refs": [
     "2025/0524(COD)"
    ]
@@ -686,7 +686,7 @@
    "source": "ep",
    "body": "Pleno del PE",
    "title": "Debate (punto D-47)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2025-11-12_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2025-11-12_ES.html",
    "refs": [
     "2025/0524(COD)"
    ]
@@ -707,7 +707,7 @@
    "date": "2025-07-09",
    "body": "Pleno del PE",
    "title": "Request vote urgency (punto V-94)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2025-07-09_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2025-07-09_ES.html",
    "source": "ep"
   },
   {
@@ -715,7 +715,7 @@
    "date": "2025-11-12",
    "body": "Pleno del PE",
    "title": "Debate (punto D-47)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2025-11-12_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2025-11-12_ES.html",
    "source": "ep"
   },
   {
@@ -723,7 +723,7 @@
    "date": "2025-11-13",
    "body": "Pleno del PE",
    "title": "Votación (punto V-47)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2025-11-13_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2025-11-13_ES.html",
    "source": "ep"
   },
   {
@@ -731,14 +731,12 @@
    "date": "2026-02-10",
    "body": "Pleno del PE",
    "title": "Votación (punto V-29)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-02-10_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-02-10_ES.html",
    "source": "ep"
   }
  ],
  "scheduled": [],
  "council_docs": [],
- "followed": false,
- "follow_url": "",
  "tags": [],
  "progress": {
   "stages": [
@@ -813,5 +811,7 @@
   "hint": "",
   "next_label": "",
   "next_date": null
- }
+ },
+ "followed": false,
+ "follow_url": ""
 }

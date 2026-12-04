@@ -28,21 +28,21 @@
  ],
  "agenda": [
   {
-   "id": "council-agenda-CM-5163-2026-INIT",
+   "id": "council-agenda-ST-16704-2026-REV-1",
    "date": "2026-12-07",
    "body": "Comité Especial de Agricultura (CEA)",
-   "title": "Orden del día (CM 5163/26)",
-   "url": "https://data.consilium.europa.eu/doc/document/CM-5163-2026-INIT/en/pdf",
+   "title": "Orden del día (ST 16704/26 REV 1)",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16704-2026-REV-1/en/pdf",
    "source": "council"
   }
  ],
  "scheduled": [
   {
-   "id": "council-agenda-CM-5163-2026-INIT",
+   "id": "council-agenda-ST-16704-2026-REV-1",
    "date": "2026-12-07",
    "body": "Comité Especial de Agricultura (CEA)",
-   "title": "Orden del día (CM 5163/26)",
-   "url": "https://data.consilium.europa.eu/doc/document/CM-5163-2026-INIT/en/pdf",
+   "title": "Orden del día (ST 16704/26 REV 1)",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16704-2026-REV-1/en/pdf",
    "source": "council"
   }
  ],
@@ -70,11 +70,11 @@
    "meeting_date": null
   },
   {
-   "id": "CM-5163-2026-INIT",
-   "code": "CM 5163/26",
-   "date": "2026-11-27",
+   "id": "ST-16704-2026-REV-1",
+   "code": "ST 16704/26 REV 1",
+   "date": "2026-12-04",
    "title": "1786th meeting of the SCA",
-   "url": "https://data.consilium.europa.eu/doc/document/CM-5163-2026-INIT/en/pdf",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16704-2026-REV-1/en/pdf",
    "kind": "agenda",
    "body": "Comité Especial de Agricultura (CEA)",
    "step": "Adopción por el Consejo",

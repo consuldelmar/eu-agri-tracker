@@ -739,7 +739,7 @@
    "source": "ep",
    "body": "Pleno del PE",
    "title": "Votación (punto V-43)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-03-26_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-03-26_ES.html",
    "refs": [
     "2025/0261(COD)"
    ]
@@ -750,7 +750,7 @@
    "source": "ep",
    "body": "Pleno del PE",
    "title": "Votación (punto V-52)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-06-16_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-06-16_ES.html",
    "refs": [
     "2025/0261(COD)"
    ]
@@ -761,7 +761,7 @@
    "source": "ep",
    "body": "Pleno del PE",
    "title": "Debate (punto D-103)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-06-15_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-06-15_ES.html",
    "refs": [
     "2025/0261(COD)"
    ]
@@ -772,7 +772,7 @@
    "source": "ep",
    "body": "Pleno del PE",
    "title": "Debate (punto D-59)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-03-26_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-03-26_ES.html",
    "refs": [
     "2025/0261(COD)"
    ]
@@ -793,7 +793,7 @@
    "date": "2026-03-26",
    "body": "Pleno del PE",
    "title": "Votación (punto V-43)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-03-26_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-03-26_ES.html",
    "source": "ep"
   },
   {
@@ -801,7 +801,7 @@
    "date": "2026-03-26",
    "body": "Pleno del PE",
    "title": "Debate (punto D-59)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-03-26_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-03-26_ES.html",
    "source": "ep"
   },
   {
@@ -809,7 +809,7 @@
    "date": "2026-06-15",
    "body": "Pleno del PE",
    "title": "Debate (punto D-103)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-06-15_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-06-15_ES.html",
    "source": "ep"
   },
   {
@@ -817,14 +817,12 @@
    "date": "2026-06-16",
    "body": "Pleno del PE",
    "title": "Votación (punto V-52)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-06-16_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-06-16_ES.html",
    "source": "ep"
   }
  ],
  "scheduled": [],
  "council_docs": [],
- "followed": false,
- "follow_url": "",
  "tags": [
   "Comercio"
  ],
@@ -901,5 +899,7 @@
   "hint": "",
   "next_label": "",
   "next_date": null
- }
+ },
+ "followed": false,
+ "follow_url": ""
 }

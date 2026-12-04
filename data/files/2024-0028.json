@@ -365,7 +365,7 @@
    "source": "ep",
    "body": "Pleno del PE",
    "title": "Votación (punto V-129)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2024-03-13_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-9-2024-03-13_ES.html",
    "refs": [
     "2024/0028(COD)"
    ]
@@ -376,7 +376,7 @@
    "source": "ep",
    "body": "Pleno del PE",
    "title": "Votación (punto V-152)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2024-04-23_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-9-2024-04-23_ES.html",
    "refs": [
     "2024/0028(COD)"
    ]
@@ -397,7 +397,7 @@
    "date": "2024-03-13",
    "body": "Pleno del PE",
    "title": "Votación (punto V-129)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2024-03-13_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-9-2024-03-13_ES.html",
    "source": "ep"
   },
   {
@@ -405,14 +405,12 @@
    "date": "2024-04-23",
    "body": "Pleno del PE",
    "title": "Votación (punto V-152)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2024-04-23_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-9-2024-04-23_ES.html",
    "source": "ep"
   }
  ],
  "scheduled": [],
  "council_docs": [],
- "followed": false,
- "follow_url": "",
  "tags": [],
  "progress": {
   "stages": [
@@ -487,5 +485,7 @@
   "hint": "",
   "next_label": "",
   "next_date": null
- }
+ },
+ "followed": false,
+ "follow_url": ""
 }

@@ -1020,16 +1020,6 @@
   "refs": []
  },
  {
-  "id": "council-coreper-mpo_363136",
-  "date": "2026-12-21",
-  "source": "council",
-  "body": "Coreper II",
-  "title": "Coreper 2 - Permanent Representatives Committee (posible)",
-  "description": "",
-  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/12/poss-coreper-2-permanent-representatives-committee-(363136)/",
-  "refs": []
- },
- {
   "id": "council-coreper-mpo_363137",
   "date": "2026-12-21",
   "source": "council",
@@ -1430,6 +1420,16 @@
   "refs": []
  },
  {
+  "id": "council-coreper-mpo_368650",
+  "date": "2027-04-09",
+  "source": "council",
+  "body": "Coreper I",
+  "title": "Coreper 1 - Permanent Representatives Committee",
+  "description": "",
+  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/4/coreper-1-permanent-representatives-committee-(368650)/",
+  "refs": []
+ },
+ {
   "id": "council-agenda-ST-14710-2026-INIT",
   "date": "2026-10-26",
   "source": "council",
@@ -1739,6 +1739,7 @@
   "title": "Orden del día (ST 15894/26 COR 1)",
   "url": "https://data.consilium.europa.eu/doc/document/ST-15894-2026-COR-1/en/pdf",
   "refs": [
+   "2025/0406(COD)",
    "2026/0240(NLE)"
   ]
  },
@@ -1770,12 +1771,12 @@
   ]
  },
  {
-  "id": "council-agenda-CM-5163-2026-INIT",
+  "id": "council-agenda-ST-16704-2026-REV-1",
   "date": "2026-12-07",
   "source": "council",
   "body": "Comité Especial de Agricultura (CEA)",
-  "title": "Orden del día (CM 5163/26)",
-  "url": "https://data.consilium.europa.eu/doc/document/CM-5163-2026-INIT/en/pdf",
+  "title": "Orden del día (ST 16704/26 REV 1)",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-16704-2026-REV-1/en/pdf",
   "refs": [
    "2025/0417(COD)",
    "2026/0336(COD)"
