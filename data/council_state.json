@@ -8794,6 +8794,83 @@
    "refs": [],
    "read": true,
    "ref_titles": {}
+  },
+  "ST-16362-2026-INIT": {
+   "id": "ST-16362-2026-INIT",
+   "code": "ST 16362/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Building a culture of farm safety - policy insights from the SafeHabitus project - Exchange of views",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16362-2026-INIT/en/pdf",
+   "date": "2026-12-03",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
+  },
+  "WK-16154-2026-INIT": {
+   "id": "WK-16154-2026-INIT",
+   "code": "WK 16154/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Biotech Act Regulation\n- Comments from the delegations",
+   "url": "https://data.consilium.europa.eu/doc/document/WK-16154-2026-INIT/en/pdf",
+   "date": "2026-10-19",
+   "step": null,
+   "refs": [
+    "2025/0406(COD)"
+   ],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-16223-2026-INIT": {
+   "id": "ST-16223-2026-INIT",
+   "code": "ST 16223/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Council Regulation (EU) 2026/249 of 26 January 2026 fixing for 2026, 2027 and 2028 the fishing opportunities for certain fish stocks, applicable in Union waters and, for Union fishing vessels, in certain non-Union waters, and amending Regulation (EU) 2025/202",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16223-2026-INIT/en/pdf",
+   "date": "2026-12-03",
+   "step": null,
+   "refs": [
+    "2025/0338(NLE)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2025/0338(NLE)": "Council Regulation (EU) 2026/249 of 26 January 2026 fixing for 2026, 2027 and 2028 the fishing opportunities for certain fish stocks, applicable in Union waters and, for Union fishing vessels, in certain non-Union waters, and amending Regulation (EU) 2025/202 (Official Journal of the European Union L, 2026/249, 30 January 2026)"
+   }
+  },
+  "ST-16815-2026-INIT": {
+   "id": "ST-16815-2026-INIT",
+   "code": "ST 16815/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Council Regulation fixing the fishing opportunities for certain fish stocks and groups of fish stocks applicable in the Baltic Sea for 2027 and amending Regulation (EU) 2026/249 as regards certain fishing opportunities in other waters",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16815-2026-INIT/en/pdf",
+   "date": "2026-12-03",
+   "step": null,
+   "refs": [
+    "2026/0240(NLE)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2026/0240(NLE)": "Council Regulation fixing the fishing opportunities for certain fish stocks and groups of fish stocks applicable in the Baltic Sea for 2027 and amending Regulation (EU) 2026/249 as regards certain fishing opportunities in other waters (ST 14998/26 INIT, 23 November 2026)"
+   }
+  },
+  "WK-15948-2026-INIT": {
+   "id": "WK-15948-2026-INIT",
+   "code": "WK 15948/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Permitting Directive \n- Presidency non-paper",
+   "url": "https://data.consilium.europa.eu/doc/document/WK-15948-2026-INIT/en/pdf",
+   "date": "2026-10-16",
+   "step": null,
+   "refs": [
+    "2025/0400(COD)"
+   ],
+   "read": true,
+   "ref_titles": {}
   }
  },
  "first_run_done": true,

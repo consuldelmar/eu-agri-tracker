@@ -574,9 +574,9 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-03",
+   "fetched": "2026-12-04",
    "place": "Bruselas",
-   "final": false
+   "final": true
   },
   "2026-11-23": {
    "date": "2026-11-23",
@@ -705,7 +705,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-03",
+   "fetched": "2026-12-04",
    "place": "Estrasburgo",
    "final": false
   },
@@ -1121,7 +1121,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-03",
+   "fetched": "2026-12-04",
    "place": "Estrasburgo",
    "final": false
   },
@@ -1991,7 +1991,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-03",
+   "fetched": "2026-12-04",
    "place": "Estrasburgo",
    "final": false
   },
@@ -2221,7 +2221,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-03",
+   "fetched": "2026-12-04",
    "place": "Estrasburgo",
    "final": false
   },
@@ -2271,7 +2271,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-03",
+   "fetched": "2026-12-04",
    "place": "Estrasburgo",
    "final": false
   },
@@ -2720,7 +2720,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-03",
+   "fetched": "2026-12-04",
    "place": "Estrasburgo",
    "final": false
   },
@@ -3000,7 +3000,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-03",
+   "fetched": "2026-12-04",
    "place": "Estrasburgo",
    "final": false
   },
@@ -3182,7 +3182,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-03",
+   "fetched": "2026-12-04",
    "place": "Estrasburgo",
    "final": false
   },

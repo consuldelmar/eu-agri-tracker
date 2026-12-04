@@ -2341,5 +2341,27 @@
   "importance": "high",
   "seen": "2026-12-03",
   "file_id": "2025-0235"
+ },
+ {
+  "id": "4d01f3a2d8c8",
+  "date": "2026-12-04",
+  "ref": "2025/0338(NLE)",
+  "kind": "new",
+  "text": "Nuevo expediente en seguimiento: Council Regulation (EU) 2026/249 of 26 January 2026 fixing for 2026, 2027 and 2028 the fishing opportunities for certain fish stocks, applicable in Union waters and, for Union fishing vessels, in certain non-Union waters, and amending Regulation (EU) 2025/202 (Official Journal of the European Union L, 2026/249, 30 January 2026)",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0338(NLE)",
+  "importance": "normal",
+  "seen": "2026-12-04",
+  "file_id": "2025-0338"
+ },
+ {
+  "id": "bcd0a61c942e",
+  "date": "2026-12-03",
+  "ref": "2026/0240(NLE)",
+  "kind": "council_doc",
+  "text": "Documento del Consejo: Council Regulation fixing the fishing opportunities for certain fish stocks and groups of fish stocks applicable in the Baltic Sea for 2027  — ST 16815/26",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-16815-2026-INIT/en/pdf",
+  "importance": "low",
+  "seen": "2026-12-04",
+  "file_id": "2026-0240"
  }
 ]

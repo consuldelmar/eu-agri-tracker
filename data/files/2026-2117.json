@@ -146,16 +146,7 @@
    "source": "ep"
   }
  ],
- "scheduled": [
-  {
-   "id": "ep-com-REGI-2026-12-03",
-   "date": "2026-12-03",
-   "body": "Comisión REGI del PE",
-   "title": "Orden del día de la reunión",
-   "url": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iCmOj/REGI-OJ-2026-12-03-1/REGI-OJ-2026-12-03-1_en.pdf",
-   "source": "ep"
-  }
- ],
+ "scheduled": [],
  "council_docs": [],
  "tags": [
   "Cohesión"
@@ -190,10 +181,7 @@
   "current_label": "Comisión del PE",
   "hint": "La comisión del PE prepara y vota su informe",
   "next_label": "Pleno del PE",
-  "next_date": {
-   "date": "2026-12-03",
-   "body": "Comisión REGI del PE"
-  }
+  "next_date": null
  },
  "followed": false,
  "follow_url": ""
