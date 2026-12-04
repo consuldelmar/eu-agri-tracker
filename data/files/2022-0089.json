@@ -420,7 +420,7 @@
    "source": "ep",
    "body": "Pleno del PE",
    "title": "Votación (punto V-48)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2024-02-28_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-9-2024-02-28_ES.html",
    "refs": [
     "2022/0089(COD)"
    ]
@@ -431,7 +431,7 @@
    "source": "ep",
    "body": "Pleno del PE",
    "title": "Debate (punto D-48)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2024-02-27_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-9-2024-02-27_ES.html",
    "refs": [
     "2022/0089(COD)"
    ]
@@ -452,7 +452,7 @@
    "date": "2024-02-27",
    "body": "Pleno del PE",
    "title": "Debate (punto D-48)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2024-02-27_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-9-2024-02-27_ES.html",
    "source": "ep"
   },
   {
@@ -460,14 +460,12 @@
    "date": "2024-02-28",
    "body": "Pleno del PE",
    "title": "Votación (punto V-48)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2024-02-28_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-9-2024-02-28_ES.html",
    "source": "ep"
   }
  ],
  "scheduled": [],
  "council_docs": [],
- "followed": false,
- "follow_url": "",
  "tags": [
   "PAC"
  ],
@@ -544,5 +542,7 @@
   "hint": "",
   "next_label": "",
   "next_date": null
- }
+ },
+ "followed": false,
+ "follow_url": ""
 }

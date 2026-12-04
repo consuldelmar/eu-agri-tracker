@@ -482,7 +482,7 @@
    "source": "ep",
    "body": "Pleno del PE",
    "title": "Votación (punto V-88)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2024-04-24_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-9-2024-04-24_ES.html",
    "refs": [
     "2022/0396(COD)"
    ]
@@ -503,7 +503,7 @@
    "date": "2024-04-24",
    "body": "Pleno del PE",
    "title": "Votación (punto V-88)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2024-04-24_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-9-2024-04-24_ES.html",
    "source": "ep"
   }
  ],
@@ -521,8 +521,6 @@
    "meeting_date": null
   }
  ],
- "followed": false,
- "follow_url": "",
  "tags": [],
  "progress": {
   "stages": [
@@ -597,5 +595,7 @@
   "hint": "",
   "next_label": "",
   "next_date": null
- }
+ },
+ "followed": false,
+ "follow_url": ""
 }
