@@ -940,16 +940,6 @@
   "refs": []
  },
  {
-  "id": "council-wp-agri-mpo_370625",
-  "date": "2026-10-28",
-  "source": "council",
-  "body": "Grupo de trabajo del Consejo",
-  "title": "Grupo de trabajo: Int. Food And Agric. Questions ( Codex Alimentarius)",
-  "description": "",
-  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/10/wp-on-int-food-and-agric-questions-codex-alimentarius-(370625)/",
-  "refs": []
- },
- {
   "id": "council-coreper-mpo_373479",
   "date": "2026-12-07",
   "source": "council",
@@ -957,6 +947,16 @@
   "title": "Coreper 2 - Permanent Representatives Committee",
   "description": "",
   "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/12/coreper-2-permanent-representatives-committee-(373479)/",
+  "refs": []
+ },
+ {
+  "id": "council-coreper-mpo_373970",
+  "date": "2026-12-08",
+  "source": "council",
+  "body": "Coreper I",
+  "title": "Coreper 1 - Permanent Representatives Committee",
+  "description": "",
+  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/12/coreper-1-permanent-representatives-committee-(373970)/",
   "refs": []
  },
  {
@@ -1803,6 +1803,30 @@
   "url": "https://data.consilium.europa.eu/doc/document/CM-5255-2026-INIT/en/pdf",
   "refs": [
    "2025/0241(COD)"
+  ]
+ },
+ {
+  "id": "council-agenda-CM-5301-2026-INIT",
+  "date": "2026-12-08",
+  "source": "council",
+  "body": "Coreper I",
+  "title": "Orden del día (CM 5301/26)",
+  "url": "https://data.consilium.europa.eu/doc/document/CM-5301-2026-INIT/en/pdf",
+  "refs": [
+   "2026/0085(COD)",
+   "2026/0325(COD)"
+  ]
+ },
+ {
+  "id": "council-agenda-CM-5292-2026-REV-1",
+  "date": "2026-12-07",
+  "source": "council",
+  "body": "Grupo de trabajo: Fisheries Policy",
+  "title": "Orden del día (CM 5292/26 REV 1)",
+  "url": "https://data.consilium.europa.eu/doc/document/CM-5292-2026-REV-1/en/pdf",
+  "refs": [
+   "2026/0269(NLE)",
+   "2026/0349(NLE)"
   ]
  }
 ]

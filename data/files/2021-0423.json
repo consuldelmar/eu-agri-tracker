@@ -387,7 +387,7 @@
    "source": "ep",
    "body": "Pleno del PE",
    "title": "Votación (punto V-84)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2024-04-10_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-9-2024-04-10_ES.html",
    "refs": [
     "2021/0423(COD)"
    ]
@@ -408,14 +408,12 @@
    "date": "2024-04-10",
    "body": "Pleno del PE",
    "title": "Votación (punto V-84)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2024-04-10_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-9-2024-04-10_ES.html",
    "source": "ep"
   }
  ],
  "scheduled": [],
  "council_docs": [],
- "followed": false,
- "follow_url": "",
  "tags": [],
  "progress": {
   "stages": [
@@ -490,5 +488,7 @@
   "hint": "",
   "next_label": "",
   "next_date": null
- }
+ },
+ "followed": false,
+ "follow_url": ""
 }

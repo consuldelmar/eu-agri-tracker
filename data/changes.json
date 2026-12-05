@@ -2418,5 +2418,38 @@
   "importance": "normal",
   "seen": "2026-12-04",
   "file_id": "2022-0111"
+ },
+ {
+  "id": "ced399215e21",
+  "date": "2026-12-02",
+  "ref": "2025/0417(COD)",
+  "kind": "council_doc",
+  "text": "Consejo: Adopción por el Consejo — ST 16264/26 ADD 1",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-16264-2026-ADD-1/en/pdf",
+  "importance": "high",
+  "seen": "2026-12-05",
+  "file_id": "2025-0417"
+ },
+ {
+  "id": "adaf1891876b",
+  "date": "2026-12-05",
+  "ref": "2026/0269(NLE)",
+  "kind": "scheduled",
+  "text": "Previsto: Grupo de trabajo: Fisheries Policy, 2026-12-07 — Orden del día (CM 5292/26 REV 1)",
+  "url": "https://data.consilium.europa.eu/doc/document/CM-5292-2026-REV-1/en/pdf",
+  "importance": "high",
+  "seen": "2026-12-05",
+  "file_id": "2026-0269"
+ },
+ {
+  "id": "5c20c5a76b0d",
+  "date": "2026-12-05",
+  "ref": "2026/0349(NLE)",
+  "kind": "scheduled",
+  "text": "Previsto: Grupo de trabajo: Fisheries Policy, 2026-12-07 — Orden del día (CM 5292/26 REV 1)",
+  "url": "https://data.consilium.europa.eu/doc/document/CM-5292-2026-REV-1/en/pdf",
+  "importance": "high",
+  "seen": "2026-12-05",
+  "file_id": "2026-0349"
  }
 ]

@@ -8993,7 +8993,10 @@
    "url": "https://data.consilium.europa.eu/doc/document/CM-5301-2026-INIT/en/pdf",
    "date": "2026-12-04",
    "step": "Orientación general",
-   "refs": [],
+   "refs": [
+    "2026/0085(COD)",
+    "2026/0325(COD)"
+   ],
    "read": true,
    "ref_titles": {},
    "meeting_date": "2026-12-08",
@@ -9043,6 +9046,193 @@
     "2003/87"
    ],
    "cm_clean": true
+  },
+  "ST-16740-2026-INIT": {
+   "id": "ST-16740-2026-INIT",
+   "code": "ST 16740/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "AOB item for the meeting of the Special Committee on Agriculture on 7 December 2026: 60th Conference of Directors of EU Paying Agencies (Kildare, 24-25 November 2026) - Information from the Presidency",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16740-2026-INIT/en/pdf",
+   "date": "2026-12-04",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
+  },
+  "CM-5240-2026-INIT": {
+   "id": "CM-5240-2026-INIT",
+   "code": "CM 5240/26",
+   "kind": "agenda",
+   "body": "Grupo de trabajo: Animals and Veterinary Questions (Potsdam Group)",
+   "title": "Working Party on Animals and Veterinary Questions (Potsdam Group)",
+   "url": "https://data.consilium.europa.eu/doc/document/CM-5240-2026-INIT/en/pdf",
+   "date": "2026-12-04",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {},
+   "meeting_date": "2026-12-16",
+   "doc_numbers": [],
+   "cm_clean": true
+  },
+  "ST-16264-2026-ADD-1": {
+   "id": "ST-16264-2026-ADD-1",
+   "code": "ST 16264/26 ADD 1",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Draft REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulation (EU) 2018/848 as regards certain production, labelling and certification rules and certain rules on trade with third countries (first reading) - Adoption of the legislative act = Statements",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16264-2026-ADD-1/en/pdf",
+   "date": "2026-12-02",
+   "step": "Adopción por el Consejo",
+   "refs": [
+    "2025/0417(COD)"
+   ],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-16881-2026-ADD-1": {
+   "id": "ST-16881-2026-ADD-1",
+   "code": "ST 16881/26 ADD 1",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "ANNEX to the COMMISSION REGULATION (EU) .../... of XXX amending Regulation (EC) No 2073/2005 as regards the cereulide toxin in infant formulae, follow-on formulae and foods for special medical purposes intended for infants",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16881-2026-ADD-1/en/pdf",
+   "date": "2026-12-04",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-16881-2026-INIT": {
+   "id": "ST-16881-2026-INIT",
+   "code": "ST 16881/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "COMMISSION REGULATION (EU) .../... of XXX amending Regulation (EC) No 2073/2005 as regards the cereulide toxin in infant formulae, follow-on formulae and foods for special medical purposes intended for infants",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16881-2026-INIT/en/pdf",
+   "date": "2026-12-04",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
+  },
+  "CM-5292-2026-INIT": {
+   "id": "CM-5292-2026-INIT",
+   "code": "CM 5292/26",
+   "kind": "agenda",
+   "body": "Grupo de trabajo: Fisheries Policy",
+   "title": "Working Party on Fisheries Policy",
+   "url": "https://data.consilium.europa.eu/doc/document/CM-5292-2026-INIT/en/pdf",
+   "date": "2026-12-03",
+   "step": "Texto de compromiso de la Presidencia",
+   "refs": [
+    "2026/0269(NLE)",
+    "2026/0349(NLE)"
+   ],
+   "read": true,
+   "ref_titles": {},
+   "meeting_date": "2026-12-07",
+   "doc_numbers": [
+    "13338/26",
+    "15162/26",
+    "15993/26",
+    "16571/26"
+   ],
+   "cm_clean": true
+  },
+  "CM-5292-2026-REV-1": {
+   "id": "CM-5292-2026-REV-1",
+   "code": "CM 5292/26 REV 1",
+   "kind": "agenda",
+   "body": "Grupo de trabajo: Fisheries Policy",
+   "title": "Working Party on Fisheries Policy",
+   "url": "https://data.consilium.europa.eu/doc/document/CM-5292-2026-REV-1/en/pdf",
+   "date": "2026-12-04",
+   "step": "Texto de compromiso de la Presidencia",
+   "refs": [
+    "2026/0269(NLE)",
+    "2026/0349(NLE)"
+   ],
+   "read": true,
+   "ref_titles": {},
+   "meeting_date": "2026-12-07",
+   "doc_numbers": [
+    "13338/26",
+    "15162/26",
+    "15993/26",
+    "16571/26",
+    "16888/26"
+   ],
+   "cm_clean": true
+  },
+  "ST-16265-2026-INIT": {
+   "id": "ST-16265-2026-INIT",
+   "code": "ST 16265/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Regulation (EU) 2021/1060 of the European Parliament and of the Council of 24 June 2021 laying down common provisions on the European Regional Development Fund, the European Social Fund Plus, the Cohesion Fund, the Just Transition Fund and the European Maritime, Fisheries and Aquaculture Fund and financial rules for those and for the Asylum, Migration and Integration Fund, the Internal Security Fund and the Instrument for Financial Support for Border Management and Visa Policy",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16265-2026-INIT/en/pdf",
+   "date": "2026-12-04",
+   "step": null,
+   "refs": [
+    "2018/0196(COD)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2018/0196(COD)": "Regulation (EU) 2021/1060 of the European Parliament and of the Council of 24 June 2021 laying down common provisions on the European Regional Development Fund, the European Social Fund Plus, the Cohesion Fund, the Just Transition Fund and the European Maritime, Fisheries and Aquaculture Fund and financial rules for those and for the Asylum, Migration and Integration Fund, the Internal Security Fu"
+   }
+  },
+  "CM-5050-2026-INIT": {
+   "id": "CM-5050-2026-INIT",
+   "code": "CM 5050/26",
+   "kind": "agenda",
+   "body": "Grupo de trabajo: Intellectual Property",
+   "title": "Working Party on Intellectual Property",
+   "url": "https://data.consilium.europa.eu/doc/document/CM-5050-2026-INIT/en/pdf",
+   "date": "2026-12-04",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {},
+   "meeting_date": "2026-12-11",
+   "doc_numbers": [
+    "8851/23",
+    "8869/23",
+    "8887/23",
+    "8894/23"
+   ],
+   "cm_clean": true
+  },
+  "ST-16688-2026-INIT": {
+   "id": "ST-16688-2026-INIT",
+   "code": "ST 16688/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Draft REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulation (EU) 2024/1787 on the reduction of methane emissions in the energy sector as regards the postponement of certain obligations (first reading) - Adoption of the legislative act - Decision to derogate from the eight-week period provided for in Article 4 of Protocol 1 on the role of national Parliaments in the EU",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16688-2026-INIT/en/pdf",
+   "date": "2026-12-04",
+   "step": "Adopción por el Consejo",
+   "refs": [
+    "2026/0325(COD)"
+   ],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-16689-2026-INIT": {
+   "id": "ST-16689-2026-INIT",
+   "code": "ST 16689/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Draft DECISION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Decision (EU) 2015/1814 as regards the invalidation of allowances in the market stability reserve (first reading) - Adoption of the legislative act",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16689-2026-INIT/en/pdf",
+   "date": "2026-12-04",
+   "step": "Adopción por el Consejo",
+   "refs": [
+    "2026/0085(COD)"
+   ],
+   "read": true,
+   "ref_titles": {}
   }
  },
  "first_run_done": true,
@@ -9156,6 +9346,8 @@
   "16551/26": "2026-12-01",
   "16610/26": "2026-12-02",
   "18522/26": "2026-12-03",
-  "16740/26": "2026-12-04"
+  "16740/26": "2026-12-04",
+  "16571/26": "2026-12-05",
+  "16888/26": "2026-12-05"
  }
 }

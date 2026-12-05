@@ -367,7 +367,7 @@
    "source": "ep",
    "body": "Pleno del PE",
    "title": "Debate (punto D-22)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2024-04-11_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-9-2024-04-11_ES.html",
    "refs": [
     "2021/0425(COD)"
    ]
@@ -378,7 +378,7 @@
    "source": "ep",
    "body": "Pleno del PE",
    "title": "Votación (punto V-22)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2024-04-11_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-9-2024-04-11_ES.html",
    "refs": [
     "2021/0425(COD)"
    ]
@@ -399,7 +399,7 @@
    "date": "2024-04-11",
    "body": "Pleno del PE",
    "title": "Debate (punto D-22)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2024-04-11_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-9-2024-04-11_ES.html",
    "source": "ep"
   },
   {
@@ -407,14 +407,12 @@
    "date": "2024-04-11",
    "body": "Pleno del PE",
    "title": "Votación (punto V-22)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2024-04-11_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-9-2024-04-11_ES.html",
    "source": "ep"
   }
  ],
  "scheduled": [],
  "council_docs": [],
- "followed": false,
- "follow_url": "",
  "tags": [],
  "progress": {
   "stages": [
@@ -489,5 +487,7 @@
   "hint": "",
   "next_label": "",
   "next_date": null
- }
+ },
+ "followed": false,
+ "follow_url": ""
 }
