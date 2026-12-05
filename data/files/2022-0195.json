@@ -191,16 +191,16 @@
    "title": "Debate en el Pleno",
    "docs": [
     {
-     "id": "C-9-2022-0208",
-     "title": "Propuesta o documento recibido C9-0208/2022",
-     "url": "",
-     "kind": "proposal"
-    },
-    {
      "id": "A-9-2023-0220",
      "title": "Informe A9-0220/2023",
      "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0220_EN.html",
      "kind": "report"
+    },
+    {
+     "id": "C-9-2022-0208",
+     "title": "Propuesta o documento recibido C9-0208/2022",
+     "url": "",
+     "kind": "proposal"
     }
    ]
   },

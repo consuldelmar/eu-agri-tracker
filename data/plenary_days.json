@@ -705,7 +705,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "place": "Estrasburgo",
    "final": false
   },
@@ -1121,7 +1121,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "place": "Estrasburgo",
    "final": false
   },
@@ -1991,7 +1991,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "place": "Estrasburgo",
    "final": false
   },
@@ -2221,7 +2221,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "place": "Estrasburgo",
    "final": false
   },
@@ -2251,13 +2251,15 @@
      "refs": [
       "2025/2130(INL)"
      ],
+     "docs": [
+      "A10-0292/2026"
+     ],
      "orgs": [
       "SANT"
      ],
      "people": [
       "Nicolás González Casares"
-     ],
-     "docs": []
+     ]
     },
     {
      "id": "D-2",
@@ -2271,7 +2273,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "place": "Estrasburgo",
    "final": false
   },
@@ -2301,13 +2303,15 @@
      "refs": [
       "2023/0209(COD)"
      ],
+     "docs": [
+      "A10-0323/2026"
+     ],
      "orgs": [
       "ECON"
      ],
      "people": [
       "Morten Løkkegaard"
-     ],
-     "docs": []
+     ]
     },
     {
      "id": "V-66",
@@ -2322,13 +2326,15 @@
      "refs": [
       "2023/0210(COD)"
      ],
+     "docs": [
+      "A10-0322/2026"
+     ],
      "orgs": [
       "ECON"
      ],
      "people": [
       "René Repasi"
-     ],
-     "docs": []
+     ]
     },
     {
      "id": "V-42",
@@ -2699,9 +2705,9 @@
      "docs": []
     },
     {
-     "id": "D-8",
+     "id": "D-7",
      "kind": "debate",
-     "title": "Explicaciones de voto",
+     "title": "Turno de preguntas a la VP/AR",
      "order": 27.0,
      "time": "15:00",
      "end": "20:00",
@@ -2709,9 +2715,9 @@
      "docs": []
     },
     {
-     "id": "D-7",
+     "id": "D-8",
      "kind": "debate",
-     "title": "Turno de preguntas a la VP/AR",
+     "title": "Explicaciones de voto",
      "order": 28.0,
      "time": "15:00",
      "end": "20:00",
@@ -2720,7 +2726,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "place": "Estrasburgo",
    "final": false
   },
@@ -2802,13 +2808,15 @@
       "2026/0260(CNS)"
      ],
      "com": "COM(2026)0662",
+     "docs": [
+      "A10-0325/2026"
+     ],
      "orgs": [
       "REGI"
      ],
      "people": [
       "Gabriella Gerzsenyi"
-     ],
-     "docs": []
+     ]
     },
     {
      "id": "V-40",
@@ -2846,6 +2854,9 @@
       "2026/0058(NLE)"
      ],
      "com": "COM(2026)0092",
+     "docs": [
+      "A10-0320/2026"
+     ],
      "orgs": [
       "AFET",
       "INTA"
@@ -2853,8 +2864,7 @@
      "people": [
       "Thijs Reuten",
       "Nina Carberry"
-     ],
-     "docs": []
+     ]
     },
     {
      "id": "V-76",
@@ -2911,13 +2921,15 @@
      "refs": [
       "2026/2040(INI)"
      ],
+     "docs": [
+      "A10-0318/2026"
+     ],
      "orgs": [
       "TRAN"
      ],
      "people": [
       "Jan-Christoph Oetjen"
-     ],
-     "docs": []
+     ]
     },
     {
      "id": "V-87",
@@ -3000,7 +3012,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "place": "Estrasburgo",
    "final": false
   },
@@ -3019,13 +3031,15 @@
      "refs": [
       "2026/0182R(NLE)"
      ],
+     "docs": [
+      "A10-0321/2026"
+     ],
      "orgs": [
       "INTA"
      ],
      "people": [
       "Iuliu Winkler"
-     ],
-     "docs": []
+     ]
     },
     {
      "id": "D-34",
@@ -3085,13 +3099,15 @@
       "2025/0273(NLE)"
      ],
      "com": "COM(2025)0479",
+     "docs": [
+      "A10-0319/2026"
+     ],
      "orgs": [
       "INTA"
      ],
      "people": [
       "Lina Gálvez"
-     ],
-     "docs": []
+     ]
     },
     {
      "id": "V-74",
@@ -3105,13 +3121,15 @@
      "refs": [
       "2025/0273M(NLE)"
      ],
+     "docs": [
+      "A10-0324/2026"
+     ],
      "orgs": [
       "INTA"
      ],
      "people": [
       "Lina Gálvez"
-     ],
-     "docs": []
+     ]
     },
     {
      "id": "V-44",
@@ -3182,7 +3200,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "place": "Estrasburgo",
    "final": false
   },
