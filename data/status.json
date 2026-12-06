@@ -1,15 +1,15 @@
 {
- "started": "2026-12-05T18:23:04+00:00",
+ "started": "2026-12-06T18:11:29+00:00",
  "parliament": {
-  "changed_in_feed": 104,
-  "files_read": 104,
+  "changed_in_feed": 377,
+  "files_read": 115,
   "queue_left": 0,
   "tracked": 387,
   "failed": 0,
   "throttled": 1
  },
  "plenary": {
-  "read": 0,
+  "read": 8,
   "left": 2,
   "days": 132
  },
@@ -20,17 +20,17 @@
   "AGNDCSA": "500 documents in feed",
   "AGNDCRP1": "500 documents in feed",
   "THMAF": "500 documents in feed",
-  "cited_documents": "2 read (0 with a file number), 0 left",
-  "pdfs": "13 read, 0 left for the next run",
+  "cited_documents": "0 read (0 with a file number), 0 left",
+  "pdfs": "0 read, 0 left for the next run",
   "press": "0 relevant press releases"
  },
  "council_cited": {
   "from_parliament": 0,
   "council_only": 13
  },
- "changes": 3,
- "finished": "2026-12-05T18:27:22+00:00",
- "requests": 179,
+ "changes": 0,
+ "finished": "2026-12-06T18:16:14+00:00",
+ "requests": 193,
  "request_errors": 0,
  "files": 387,
  "problems": []
