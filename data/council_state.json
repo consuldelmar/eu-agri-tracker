@@ -9246,6 +9246,48 @@
    "refs": [],
    "read": true,
    "ref_titles": {}
+  },
+  "CM-5301-2026-COR-1": {
+   "id": "CM-5301-2026-COR-1",
+   "code": "CM 5301/26 COR 1",
+   "kind": "agenda",
+   "body": "Coreper I",
+   "title": "PERMANENT REPRESENTATIVES COMMITTEE (Part 1)",
+   "url": "https://data.consilium.europa.eu/doc/document/CM-5301-2026-COR-1/en/pdf",
+   "date": "2026-12-07",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {},
+   "meeting_date": "2026-12-08",
+   "doc_numbers": [
+    "16767/26"
+   ],
+   "cm_clean": true
+  },
+  "ST-16879-2026-INIT": {
+   "id": "ST-16879-2026-INIT",
+   "code": "ST 16879/26",
+   "kind": "agenda",
+   "body": "Coreper I",
+   "title": "PERMANENT REPRESENTATIVES COMMITTEE (Part 1)",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16879-2026-INIT/en/pdf",
+   "date": "2026-12-07",
+   "step": "Orientación general",
+   "refs": [],
+   "read": true,
+   "ref_titles": {},
+   "meeting_date": "2026-12-08",
+   "doc_numbers": [
+    "15531/26",
+    "16319/26",
+    "16321/26",
+    "16694/26",
+    "16819/26",
+    "16879/26",
+    "2003/87"
+   ],
+   "cm_clean": true
   }
  },
  "first_run_done": true,
