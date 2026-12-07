@@ -176,7 +176,7 @@
   }
  ],
  "started": "2026-02-09",
- "last_activity": "2026-12-01",
+ "last_activity": "2026-12-06",
  "events": [
   {
    "date": "2026-02-09",
@@ -254,6 +254,19 @@
    "type": "COMMITTEE_ADOPTING_REPORT",
    "title": "Informe aprobado en comisión",
    "docs": []
+  },
+  {
+   "date": "2026-12-06",
+   "type": "TABLING_PLENARY",
+   "title": "Presentado al Pleno",
+   "docs": [
+    {
+     "id": "A-10-2026-0329",
+     "title": "Informe A10-0329/2026",
+     "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329_EN.html",
+     "kind": "report"
+    }
+   ]
   }
  ],
  "docs": [
@@ -291,6 +304,13 @@
    "url": "https://www.europarl.europa.eu/doceo/document/AGRI-AD-787938_EN.pdf",
    "kind": "opinion",
    "date": "2026-09-02"
+  },
+  {
+   "id": "A-10-2026-0329",
+   "title": "Informe A10-0329/2026",
+   "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329_EN.html",
+   "kind": "report",
+   "date": "2026-12-06"
   }
  ],
  "amendments": {

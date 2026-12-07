@@ -9233,6 +9233,19 @@
    ],
    "read": true,
    "ref_titles": {}
+  },
+  "ST-15059-2026-REV-1": {
+   "id": "ST-15059-2026-REV-1",
+   "code": "ST 15059/26 REV 1",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "COUNCIL OF THE EUROPEAN UNION (Agriculture and Fisheries)",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-15059-2026-REV-1/en/pdf",
+   "date": "2026-12-01",
+   "step": "Posición del Consejo",
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
   }
  },
  "first_run_done": true,

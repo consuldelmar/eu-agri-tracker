@@ -500,16 +500,6 @@
   "refs": []
  },
  {
-  "id": "council-wp-agri-mpo_371871",
-  "date": "2026-12-07",
-  "source": "council",
-  "body": "Grupo de trabajo del Consejo",
-  "title": "Grupo de trabajo: Fisheries Policy",
-  "description": "",
-  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/12/wp-on-fisheries-policy-(371871)/",
-  "refs": []
- },
- {
   "id": "council-wp-agri-mpo_371918",
   "date": "2026-12-10",
   "source": "council",
@@ -717,6 +707,16 @@
   "title": "Grupo de trabajo: Fisheries Policy",
   "description": "",
   "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/2/wp-on-fisheries-policy-(373594)/",
+  "refs": []
+ },
+ {
+  "id": "council-wp-agri-mpo_371871",
+  "date": "2026-12-07",
+  "source": "council",
+  "body": "Grupo de trabajo del Consejo",
+  "title": "Grupo de trabajo: Fisheries Policy",
+  "description": "",
+  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/12/wp-on-fisheries-policy-(371871)/",
   "refs": []
  },
  {
@@ -937,16 +937,6 @@
   "title": "Grupo de trabajo: Int. Food And Agric. Questions ( Codex Alimentarius) (Ccfics)",
   "description": "",
   "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/10/informal-vtc-wp-on-int-food-and-agric-questions-codex-alimentarius-ccfics-(371810)/",
-  "refs": []
- },
- {
-  "id": "council-coreper-mpo_373479",
-  "date": "2026-12-07",
-  "source": "council",
-  "body": "Coreper II",
-  "title": "Coreper 2 - Permanent Representatives Committee",
-  "description": "",
-  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/12/coreper-2-permanent-representatives-committee-(373479)/",
   "refs": []
  },
  {
@@ -1427,6 +1417,16 @@
   "title": "Coreper 1 - Permanent Representatives Committee",
   "description": "",
   "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/4/coreper-1-permanent-representatives-committee-(368650)/",
+  "refs": []
+ },
+ {
+  "id": "council-coreper-mpo_368656",
+  "date": "2027-04-14",
+  "source": "council",
+  "body": "Coreper II",
+  "title": "Coreper 2 - Permanent Representatives Committee",
+  "description": "",
+  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/4/coreper-2-permanent-representatives-committee-(368656)/",
   "refs": []
  },
  {

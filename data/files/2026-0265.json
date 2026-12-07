@@ -97,7 +97,7 @@
    "country": "IT",
    "role": "opinion_shadow",
    "committee": "EMPL",
-   "since": "2026-10-20"
+   "since": "2026-12-02"
   },
   {
    "id": "124700",
@@ -109,13 +109,13 @@
    "since": "2026-10-21"
   },
   {
-   "id": "208722",
-   "name": "Sara MATTHIEU",
+   "id": "197870",
+   "name": "Kim VAN SPARRENTAK",
    "group": "Verts/ALE",
-   "country": "BE",
+   "country": "NL",
    "role": "opinion_rapporteur",
    "committee": "EMPL",
-   "since": "2026-11-04"
+   "since": "2026-12-07"
   },
   {
    "id": "257023",
@@ -215,6 +215,51 @@
    "role": "shadow",
    "committee": "IMCO",
    "since": "2026-09-25"
+  },
+  {
+   "id": "257028",
+   "name": "Henrik DAHL",
+   "group": "PPE",
+   "country": "DK",
+   "role": "opinion_shadow",
+   "committee": "JURI",
+   "since": "2026-11-26"
+  },
+  {
+   "id": "256981",
+   "name": "Ton DIEPEVEEN",
+   "group": "PfE",
+   "country": "NL",
+   "role": "opinion_shadow",
+   "committee": "JURI",
+   "since": "2026-12-01"
+  },
+  {
+   "id": "257115",
+   "name": "Gheorghe PIPEREA",
+   "group": "ECR",
+   "country": "RO",
+   "role": "opinion_rapporteur",
+   "committee": "JURI",
+   "since": "2026-10-08"
+  },
+  {
+   "id": "256807",
+   "name": "Dainius ŽALIMAS",
+   "group": "Renew",
+   "country": "LT",
+   "role": "opinion_shadow",
+   "committee": "JURI",
+   "since": "2026-11-23"
+  },
+  {
+   "id": "197460",
+   "name": "Sergey LAGODINSKY",
+   "group": "Verts/ALE",
+   "country": "DE",
+   "role": "opinion_shadow",
+   "committee": "JURI",
+   "since": "2026-11-23"
   }
  ],
  "started": "2026-11-11",

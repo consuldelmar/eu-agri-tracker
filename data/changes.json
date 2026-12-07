@@ -2451,5 +2451,71 @@
   "importance": "high",
   "seen": "2026-12-05",
   "file_id": "2026-0349"
+ },
+ {
+  "id": "3491717b6713",
+  "date": "2026-12-06",
+  "ref": "2025/0394(COD)",
+  "kind": "event",
+  "text": "2026-12-06: Presentado al Pleno",
+  "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329_EN.html",
+  "importance": "low",
+  "seen": "2026-12-07",
+  "file_id": "2025-0394"
+ },
+ {
+  "id": "7441fcfcb801",
+  "date": "2026-12-06",
+  "ref": "2025/0394(COD)",
+  "kind": "doc",
+  "text": "Nuevo documento: Informe A10-0329/2026",
+  "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329_EN.html",
+  "importance": "low",
+  "seen": "2026-12-07",
+  "file_id": "2025-0394"
+ },
+ {
+  "id": "072427b64727",
+  "date": "2026-12-07",
+  "ref": "2026/0265(COD)",
+  "kind": "people",
+  "text": "Ponente de opinión: Gheorghe PIPEREA (ECR, JURI)",
+  "url": "",
+  "importance": "normal",
+  "seen": "2026-12-07",
+  "file_id": "2026-0265"
+ },
+ {
+  "id": "9f1331f42da9",
+  "date": "2026-12-07",
+  "ref": "2026/0265(COD)",
+  "kind": "people",
+  "text": "Ponente de opinión: Kim VAN SPARRENTAK (Verts/ALE, EMPL)",
+  "url": "",
+  "importance": "normal",
+  "seen": "2026-12-07",
+  "file_id": "2026-0265"
+ },
+ {
+  "id": "753ae9b425e6",
+  "date": "2026-12-07",
+  "ref": "2026/0265(COD)",
+  "kind": "people",
+  "text": "Ya no figura como ponente de opinión: Sara MATTHIEU (Verts/ALE, EMPL)",
+  "url": "",
+  "importance": "normal",
+  "seen": "2026-12-07",
+  "file_id": "2026-0265"
+ },
+ {
+  "id": "12f5757cecc4",
+  "date": "2026-12-07",
+  "ref": "2025/0238(COD)",
+  "kind": "scheduled",
+  "text": "Previsto: Comisión REGI del PE, 2026-12-17 — Orden del día de la reunión",
+  "url": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iCmOj/REGI-OJ-2026-12-17-1/REGI-OJ-2026-12-17-1_en.pdf",
+  "importance": "high",
+  "seen": "2026-12-07",
+  "file_id": "2025-0238"
  }
 ]
