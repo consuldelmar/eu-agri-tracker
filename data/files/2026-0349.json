@@ -109,16 +109,7 @@
    "source": "council"
   }
  ],
- "scheduled": [
-  {
-   "id": "council-agenda-CM-5292-2026-REV-1",
-   "date": "2026-12-07",
-   "body": "Grupo de trabajo: Fisheries Policy",
-   "title": "Orden del día (CM 5292/26 REV 1)",
-   "url": "https://data.consilium.europa.eu/doc/document/CM-5292-2026-REV-1/en/pdf",
-   "source": "council"
-  }
- ],
+ "scheduled": [],
  "council_docs": [
   {
    "id": "CM-4809-2026-REV-1",
@@ -291,10 +282,7 @@
   "current_label": "Grupo de trabajo del Consejo",
   "hint": "Se negocia en el grupo de trabajo del Consejo",
   "next_label": "Acuerdo en el Consejo",
-  "next_date": {
-   "date": "2026-12-07",
-   "body": "Grupo de trabajo: Fisheries Policy"
-  }
+  "next_date": null
  },
  "followed": false,
  "follow_url": ""

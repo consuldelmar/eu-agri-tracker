@@ -9288,6 +9288,53 @@
     "2003/87"
    ],
    "cm_clean": true
+  },
+  "ST-16371-2026-INIT": {
+   "id": "ST-16371-2026-INIT",
+   "code": "ST 16371/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Simplification a) 2026 Annual Overview Report b) Annual Progress Reports - Presentation by the Commission - Exchange of views",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16371-2026-INIT/en/pdf",
+   "date": "2026-12-07",
+   "step": "Informe de situación",
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-16619-2026-INIT": {
+   "id": "ST-16619-2026-INIT",
+   "code": "ST 16619/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Proposal for a DIRECTIVE OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Directives 2001/18/EC and 2010/53/EU as regards the placing on the market of genetically modified micro-organisms and the processing of organs - Four-column table",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16619-2026-INIT/en/pdf",
+   "date": "2026-12-07",
+   "step": "Orientación general",
+   "refs": [
+    "2025/0405(COD)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2025/0405(COD)": "DIRECTIVE OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Directives 2001/18/EC and 2010/53/EU as regards the placing on the market of genetically modified micro- organisms and the processing of organs"
+   }
+  },
+  "ST-15731-2026-INIT": {
+   "id": "ST-15731-2026-INIT",
+   "code": "ST 15731/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Directive (EU) 2024/3017 of the European Parliament and of the Council of 27 November 2024 amending Directive 2009/18/EC of the European Parliament and of the Council establishing the fundamental principles governing the investigation of accidents in the maritime transport sector and repealing Commission Regulation (EU) No 1286/2011",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-15731-2026-INIT/en/pdf",
+   "date": "2026-12-07",
+   "step": null,
+   "refs": [
+    "2023/0164(COD)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2023/0164(COD)": "Directive (EU) 2024/3017 of the European Parliament and of the Council of 27 November 2024 amending Directive 2009/18/EC of the European Parliament and of the Council establishing the fundamental principles governing the investigation of accidents in the maritime transport sector and repealing Commission Regulation (EU) No 1286/2011 (Official Journal of the European Union L, 2024/3017, 6 December "
+   }
   }
  },
  "first_run_done": true,

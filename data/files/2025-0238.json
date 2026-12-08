@@ -468,14 +468,6 @@
  ],
  "scheduled": [
   {
-   "id": "ep-com-REGI-2026-12-07",
-   "date": "2026-12-07",
-   "body": "Comisión REGI del PE",
-   "title": "Orden del día de la reunión",
-   "url": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iCmOj/REGI-OJ-2026-12-07-1/REGI-OJ-2026-12-07-1_en.pdf",
-   "source": "ep"
-  },
-  {
    "id": "ep-com-REGI-2026-12-17",
    "date": "2026-12-17",
    "body": "Comisión REGI del PE",
@@ -562,7 +554,7 @@
   "hint": "La comisión del PE prepara y vota su informe",
   "next_label": "Posición del PE",
   "next_date": {
-   "date": "2026-12-07",
+   "date": "2026-12-17",
    "body": "Comisión REGI del PE"
   }
  },

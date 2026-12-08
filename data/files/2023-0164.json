@@ -306,7 +306,19 @@
   }
  ],
  "scheduled": [],
- "council_docs": [],
+ "council_docs": [
+  {
+   "id": "ST-15731-2026-INIT",
+   "code": "ST 15731/26",
+   "date": "2026-12-07",
+   "title": "Directive (EU) 2024/3017 of the European Parliament and of the Council of 27 November 2024 amending Directive 2009/18/EC of the European Parliament and of the Council establishing the fundamental principles governing the investigation of accidents in the maritime transport sector and repealing Commission Regulation (EU) No 1286/2011",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-15731-2026-INIT/en/pdf",
+   "kind": "document",
+   "body": "Consejo",
+   "step": null,
+   "meeting_date": null
+  }
+ ],
  "followed": false,
  "follow_url": "",
  "tags": [],

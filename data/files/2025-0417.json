@@ -359,16 +359,7 @@
    "source": "council"
   }
  ],
- "scheduled": [
-  {
-   "id": "council-agenda-ST-16704-2026-REV-1",
-   "date": "2026-12-07",
-   "body": "Comité Especial de Agricultura (CEA)",
-   "title": "Orden del día (ST 16704/26 REV 1)",
-   "url": "https://data.consilium.europa.eu/doc/document/ST-16704-2026-REV-1/en/pdf",
-   "source": "council"
-  }
- ],
+ "scheduled": [],
  "council_docs": [
   {
    "id": "ST-14207-2026-INIT",
@@ -587,10 +578,7 @@
   "current_label": "Diario Oficial",
   "hint": "Publicación en el Diario Oficial",
   "next_label": "",
-  "next_date": {
-   "date": "2026-12-07",
-   "body": "Comité Especial de Agricultura (CEA)"
-  }
+  "next_date": null
  },
  "followed": false,
  "follow_url": ""
