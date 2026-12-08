@@ -9335,6 +9335,28 @@
    "ref_titles": {
     "2023/0164(COD)": "Directive (EU) 2024/3017 of the European Parliament and of the Council of 27 November 2024 amending Directive 2009/18/EC of the European Parliament and of the Council establishing the fundamental principles governing the investigation of accidents in the maritime transport sector and repealing Commission Regulation (EU) No 1286/2011 (Official Journal of the European Union L, 2024/3017, 6 December "
    }
+  },
+  "ST-16879-2026-REV-1": {
+   "id": "ST-16879-2026-REV-1",
+   "code": "ST 16879/26 REV 1",
+   "kind": "agenda",
+   "body": "Coreper I",
+   "title": "PERMANENT REPRESENTATIVES COMMITTEE (Part 1)",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16879-2026-REV-1/en/pdf",
+   "date": "2026-12-08",
+   "step": "Orientación general",
+   "refs": [],
+   "read": true,
+   "ref_titles": {},
+   "meeting_date": "2026-12-09",
+   "doc_numbers": [
+    "15531/26",
+    "16319/26",
+    "16694/26",
+    "16819/26",
+    "2003/87"
+   ],
+   "cm_clean": true
   }
  },
  "first_run_done": true,

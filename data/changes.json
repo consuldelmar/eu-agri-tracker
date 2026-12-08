@@ -2528,5 +2528,82 @@
   "importance": "low",
   "seen": "2026-12-08",
   "file_id": "2023-0164"
+ },
+ {
+  "id": "cfe951303f03",
+  "date": "2026-12-07",
+  "ref": "2026/0111(COD)",
+  "kind": "event",
+  "text": "2026-12-07: Presentado al Pleno",
+  "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0332_EN.html",
+  "importance": "low",
+  "seen": "2026-12-08",
+  "file_id": "2026-0111"
+ },
+ {
+  "id": "d91d9ab142fc",
+  "date": "2026-12-07",
+  "ref": "2026/0111(COD)",
+  "kind": "doc",
+  "text": "Nuevo documento: Informe A10-0332/2026",
+  "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0332_EN.html",
+  "importance": "low",
+  "seen": "2026-12-08",
+  "file_id": "2026-0111"
+ },
+ {
+  "id": "e45e7b10a9e6",
+  "date": "2026-12-08",
+  "ref": "2026/0277(NLE)",
+  "kind": "people",
+  "text": "Ponente de opinión: Tomáš KUBÍN (PfE, AGRI)",
+  "url": "",
+  "importance": "normal",
+  "seen": "2026-12-08",
+  "file_id": "2026-0277"
+ },
+ {
+  "id": "e24645589a62",
+  "date": "2026-12-08",
+  "ref": "2026/2175(INI)",
+  "kind": "people",
+  "text": "Ponente de opinión: Paulo DO NASCIMENTO CABRAL (PPE, AGRI)",
+  "url": "",
+  "importance": "normal",
+  "seen": "2026-12-08",
+  "file_id": "2026-2175"
+ },
+ {
+  "id": "d7aa752edcc1",
+  "date": "2026-12-08",
+  "ref": "2026/0265(COD)",
+  "kind": "people",
+  "text": "Ponente de opinión: Claire FITA (S&D, AGRI)",
+  "url": "",
+  "importance": "normal",
+  "seen": "2026-12-08",
+  "file_id": "2026-0265"
+ },
+ {
+  "id": "b653d169e762",
+  "date": "2026-12-08",
+  "ref": "2026/0265(COD)",
+  "kind": "people",
+  "text": "Ponente de opinión: Sara MATTHIEU (Verts/ALE, EMPL)",
+  "url": "",
+  "importance": "normal",
+  "seen": "2026-12-08",
+  "file_id": "2026-0265"
+ },
+ {
+  "id": "1b5d9115e0ba",
+  "date": "2026-12-08",
+  "ref": "2026/0265(COD)",
+  "kind": "people",
+  "text": "Ya no figura como ponente de opinión: Kim VAN SPARRENTAK (Verts/ALE, EMPL)",
+  "url": "",
+  "importance": "normal",
+  "seen": "2026-12-08",
+  "file_id": "2026-0265"
  }
 ]

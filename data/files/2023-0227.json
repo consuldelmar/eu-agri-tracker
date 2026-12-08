@@ -398,7 +398,7 @@
    "source": "ep",
    "body": "Pleno del PE",
    "title": "Votación (punto V-36)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2024-04-24_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-9-2024-04-24_ES.html",
    "refs": [
     "2023/0227(COD)"
    ]
@@ -409,7 +409,7 @@
    "source": "ep",
    "body": "Pleno del PE",
    "title": "Debate (punto D-36)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2024-04-23_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-9-2024-04-23_ES.html",
    "refs": [
     "2023/0227(COD)"
    ]
@@ -430,7 +430,7 @@
    "date": "2024-04-23",
    "body": "Pleno del PE",
    "title": "Debate (punto D-36)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2024-04-23_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-9-2024-04-23_ES.html",
    "source": "ep"
   },
   {
@@ -438,7 +438,7 @@
    "date": "2024-04-24",
    "body": "Pleno del PE",
    "title": "Votación (punto V-36)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2024-04-24_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-9-2024-04-24_ES.html",
    "source": "ep"
   },
   {
@@ -527,8 +527,6 @@
    "meeting_date": "2026-12-02"
   }
  ],
- "followed": false,
- "follow_url": "",
  "tags": [
   "Sanidad animal y vegetal"
  ],
@@ -605,5 +603,7 @@
   "hint": "Votación final en el Pleno del PE",
   "next_label": "Adopción del Consejo",
   "next_date": null
- }
+ },
+ "followed": false,
+ "follow_url": ""
 }

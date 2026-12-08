@@ -47,6 +47,15 @@
    "role": "shadow",
    "committee": "REGI",
    "since": "2026-11-18"
+  },
+  {
+   "id": "257048",
+   "name": "Paulo DO NASCIMENTO CABRAL",
+   "group": "PPE",
+   "country": "PT",
+   "role": "opinion_rapporteur",
+   "committee": "AGRI",
+   "since": "2026-11-25"
   }
  ],
  "started": "2026-11-26",
