@@ -9357,6 +9357,118 @@
     "2003/87"
    ],
    "cm_clean": true
+  },
+  "ST-14392-2026-INIT": {
+   "id": "ST-14392-2026-INIT",
+   "code": "ST 14392/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Trade-related agricultural issues - Information from the Commission - Exchange of views",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-14392-2026-INIT/en/pdf",
+   "date": "2026-10-21",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-11693-2026-REV-2": {
+   "id": "ST-11693-2026-REV-2",
+   "code": "ST 11693/26 REV 2",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Position of the Council at first reading with a view to the adoption of a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on the production and marketing of plant reproductive material in the Union, amending Regulations (EU) 2016/2031 and (EU) 2017/625 of the European Parliament and of the Council, and repealing Council Directives 66/401/EEC, 66/402/EEC, 68/193/EEC, 2002/53/EC, 2002/54/EC, 2002/55/EC, 2002/56/EC, 2002/57/EC, 2008/72/EC and 2008/90/EC and Council Decisions 2003/17/EC and 2005/834/EC (PRM Regulation) – Adopted by the Council on 7 December 2026",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-11693-2026-REV-2/en/pdf",
+   "date": "2026-12-08",
+   "step": "Posición del Consejo",
+   "refs": [
+    "2023/0227(COD)"
+   ],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-11693-2026-REV-2-ADD-1": {
+   "id": "ST-11693-2026-REV-2-ADD-1",
+   "code": "ST 11693/26 REV 2 ADD 1",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Position of the Council at first reading with a view to the adoption of a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on the production and marketing of plant reproductive material in the Union, amending Regulations (EU) 2016/2031 and (EU) 2017/625 of the European Parliament and of the Council, and repealing Council Directives 66/401/EEC, 66/402/EEC, 68/193/EEC, 2002/53/EC, 2002/54/EC, 2002/55/EC, 2002/56/EC, 2002/57/EC, 2008/72/EC and 2008/90/EC and Council Decisions 2003/17/EC and 2005/834/EC (PRM Regulation) – Statement of the Council's reasons – Adopted by the Council on 7 December 2026",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-11693-2026-REV-2-ADD-1/en/pdf",
+   "date": "2026-12-08",
+   "step": "Posición del Consejo",
+   "refs": [
+    "2023/0227(COD)"
+   ],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-16753-2026-INIT": {
+   "id": "ST-16753-2026-INIT",
+   "code": "ST 16753/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "AOB item for the meeting of the “Agriculture and Fisheries” Council on 14-15 December 2026: Difficulties in the EU pigmeat sector and the need for exceptional support - Information from Slovakia, supported by Austria, Belgium, Bulgaria, Czechia, Croatia, Estonia, Hungary, Latvia, Poland, Romania and Slovenia",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16753-2026-INIT/en/pdf",
+   "date": "2026-12-08",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
+  },
+  "CM-5160-2026-REV-3": {
+   "id": "CM-5160-2026-REV-3",
+   "code": "CM 5160/26 REV 3",
+   "kind": "agenda",
+   "body": "Grupo de trabajo: Statistics (full day)",
+   "title": "Working Party on Statistics (full day)",
+   "url": "https://data.consilium.europa.eu/doc/document/CM-5160-2026-REV-3/en/pdf",
+   "date": "2026-12-08",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {},
+   "meeting_date": "2026-12-09",
+   "doc_numbers": [
+    "16224/26"
+   ],
+   "cm_clean": true
+  },
+  "CM-5333-2026-INIT": {
+   "id": "CM-5333-2026-INIT",
+   "code": "CM 5333/26",
+   "kind": "agenda",
+   "body": "Grupo de trabajo: Fisheries Policy",
+   "title": "Working Party on Fisheries Policy",
+   "url": "https://data.consilium.europa.eu/doc/document/CM-5333-2026-INIT/en/pdf",
+   "date": "2026-12-08",
+   "step": "Texto de compromiso de la Presidencia",
+   "refs": [
+    "2026/0349(NLE)"
+   ],
+   "read": true,
+   "ref_titles": {},
+   "meeting_date": "2026-12-10",
+   "doc_numbers": [
+    "15162/26",
+    "16949/26",
+    "16965/26",
+    "16966/26",
+    "16981/26",
+    "16982/26"
+   ],
+   "cm_clean": true
+  },
+  "ST-17000-2026-INIT": {
+   "id": "ST-17000-2026-INIT",
+   "code": "ST 17000/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "REPORT FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT, THE COUNCIL, THE EUROPEAN ECONOMIC AND SOCIAL COMMITTEE AND THE COMMITTEE OF THE REGIONS The Fifth Clean Air Outlook",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17000-2026-INIT/en/pdf",
+   "date": "2026-12-08",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
   }
  },
  "first_run_done": true,
@@ -9472,6 +9584,11 @@
   "18522/26": "2026-12-03",
   "16740/26": "2026-12-04",
   "16571/26": "2026-12-05",
-  "16888/26": "2026-12-05"
+  "16888/26": "2026-12-05",
+  "16949/26": "2026-12-09",
+  "16965/26": "2026-12-09",
+  "16966/26": "2026-12-09",
+  "16981/26": "2026-12-09",
+  "16982/26": "2026-12-09"
  }
 }

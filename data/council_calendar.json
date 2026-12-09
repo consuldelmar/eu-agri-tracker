@@ -930,16 +930,6 @@
   "refs": []
  },
  {
-  "id": "council-wp-agri-mpo_371810",
-  "date": "2026-10-29",
-  "source": "council",
-  "body": "Grupo de trabajo del Consejo",
-  "title": "Grupo de trabajo: Int. Food And Agric. Questions ( Codex Alimentarius) (Ccfics)",
-  "description": "",
-  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/10/informal-vtc-wp-on-int-food-and-agric-questions-codex-alimentarius-ccfics-(371810)/",
-  "refs": []
- },
- {
   "id": "council-coreper-mpo_373909",
   "date": "2026-12-11",
   "source": "council",
@@ -997,16 +987,6 @@
   "title": "Coreper 2 - Permanent Representatives Committee",
   "description": "",
   "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/1/coreper-2-permanent-representatives-committee-(368521)/",
-  "refs": []
- },
- {
-  "id": "council-coreper-mpo_368522",
-  "date": "2027-01-08",
-  "source": "council",
-  "body": "Coreper I",
-  "title": "Coreper 1 - Permanent Representatives Committee (posible)",
-  "description": "",
-  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/1/poss-coreper-1-permanent-representatives-committee-(368522)/",
   "refs": []
  },
  {
@@ -1440,6 +1420,16 @@
   "refs": []
  },
  {
+  "id": "council-coreper-mpo_368664",
+  "date": "2027-04-21",
+  "source": "council",
+  "body": "Coreper I",
+  "title": "Coreper 1 - Permanent Representatives Committee",
+  "description": "",
+  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/4/coreper-1-permanent-representatives-committee-(368664)/",
+  "refs": []
+ },
+ {
   "id": "council-agenda-ST-14710-2026-INIT",
   "date": "2026-10-26",
   "source": "council",
@@ -1836,6 +1826,17 @@
   "url": "https://data.consilium.europa.eu/doc/document/CM-5292-2026-REV-1/en/pdf",
   "refs": [
    "2026/0269(NLE)",
+   "2026/0349(NLE)"
+  ]
+ },
+ {
+  "id": "council-agenda-CM-5333-2026-INIT",
+  "date": "2026-12-10",
+  "source": "council",
+  "body": "Grupo de trabajo: Fisheries Policy",
+  "title": "Orden del día (CM 5333/26)",
+  "url": "https://data.consilium.europa.eu/doc/document/CM-5333-2026-INIT/en/pdf",
+  "refs": [
    "2026/0349(NLE)"
   ]
  }

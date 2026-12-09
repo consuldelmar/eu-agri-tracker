@@ -2605,5 +2605,38 @@
   "importance": "normal",
   "seen": "2026-12-08",
   "file_id": "2026-0265"
+ },
+ {
+  "id": "64e8407c1abc",
+  "date": "2026-12-08",
+  "ref": "2023/0227(COD)",
+  "kind": "council_doc",
+  "text": "Consejo: Posición del Consejo — ST 11693/26 REV 2",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-11693-2026-REV-2/en/pdf",
+  "importance": "high",
+  "seen": "2026-12-09",
+  "file_id": "2023-0227"
+ },
+ {
+  "id": "b1ab36eace44",
+  "date": "2026-12-08",
+  "ref": "2023/0227(COD)",
+  "kind": "council_doc",
+  "text": "Consejo: Posición del Consejo — ST 11693/26 REV 2 ADD 1",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-11693-2026-REV-2-ADD-1/en/pdf",
+  "importance": "high",
+  "seen": "2026-12-09",
+  "file_id": "2023-0227"
+ },
+ {
+  "id": "5f780898bb85",
+  "date": "2026-12-09",
+  "ref": "2026/0349(NLE)",
+  "kind": "scheduled",
+  "text": "Previsto: Grupo de trabajo: Fisheries Policy, 2026-12-10 — Orden del día (CM 5333/26)",
+  "url": "https://data.consilium.europa.eu/doc/document/CM-5333-2026-INIT/en/pdf",
+  "importance": "high",
+  "seen": "2026-12-09",
+  "file_id": "2026-0349"
  }
 ]
