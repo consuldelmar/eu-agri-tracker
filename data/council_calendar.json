@@ -940,26 +940,6 @@
   "refs": []
  },
  {
-  "id": "council-coreper-mpo_363124",
-  "date": "2026-12-09",
-  "source": "council",
-  "body": "Coreper I",
-  "title": "Coreper 1 - Permanent Representatives Committee",
-  "description": "",
-  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/12/coreper-1-permanent-representatives-committee-(363124)/",
-  "refs": []
- },
- {
-  "id": "council-coreper-mpo_363123",
-  "date": "2026-12-09",
-  "source": "council",
-  "body": "Coreper II",
-  "title": "Coreper 2 - Permanent Representatives Committee",
-  "description": "",
-  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/12/coreper-2-permanent-representatives-committee-(363123)/",
-  "refs": []
- },
- {
   "id": "council-coreper-mpo_373909",
   "date": "2026-12-11",
   "source": "council",
@@ -1427,6 +1407,36 @@
   "title": "Coreper 1 - Permanent Representatives Committee",
   "description": "",
   "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/4/coreper-1-permanent-representatives-committee-(368654)/",
+  "refs": []
+ },
+ {
+  "id": "council-coreper-mpo_368660",
+  "date": "2027-04-16",
+  "source": "council",
+  "body": "Coreper II",
+  "title": "Coreper 2 - Permanent Representatives Committee (posible)",
+  "description": "",
+  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/4/poss-coreper-2-permanent-representatives-committee-(368660)/",
+  "refs": []
+ },
+ {
+  "id": "council-coreper-mpo_368658",
+  "date": "2027-04-16",
+  "source": "council",
+  "body": "Coreper I",
+  "title": "Coreper 1 - Permanent Representatives Committee",
+  "description": "",
+  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/4/coreper-1-permanent-representatives-committee-(368658)/",
+  "refs": []
+ },
+ {
+  "id": "council-coreper-mpo_368662",
+  "date": "2027-04-21",
+  "source": "council",
+  "body": "Coreper II",
+  "title": "Coreper 2 - Permanent Representatives Committee",
+  "description": "",
+  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/4/coreper-2-permanent-representatives-committee-(368662)/",
   "refs": []
  },
  {
