@@ -2704,5 +2704,126 @@
   "importance": "normal",
   "seen": "2026-12-10",
   "file_id": "2025-0241"
+ },
+ {
+  "id": "890d95043c6c",
+  "date": "2026-12-08",
+  "ref": "2025/0394(COD)",
+  "kind": "event",
+  "text": "2026-12-08: Presentado al Pleno (5 documentos)",
+  "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-113-113_EN.pdf",
+  "importance": "low",
+  "seen": "2026-12-10",
+  "file_id": "2025-0394"
+ },
+ {
+  "id": "50e81efb576a",
+  "date": "2026-12-08",
+  "ref": "2025/0394(COD)",
+  "kind": "doc",
+  "text": "Nuevo documento: Enmiendas al Pleno 113-113 (informe A10-0329/2026)",
+  "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-113-113_EN.pdf",
+  "importance": "low",
+  "seen": "2026-12-10",
+  "file_id": "2025-0394"
+ },
+ {
+  "id": "87bdb0dc8d8d",
+  "date": "2026-12-08",
+  "ref": "2025/0394(COD)",
+  "kind": "doc",
+  "text": "Nuevo documento: Enmiendas al Pleno 112-112 (informe A10-0329/2026)",
+  "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-112-112_EN.pdf",
+  "importance": "low",
+  "seen": "2026-12-10",
+  "file_id": "2025-0394"
+ },
+ {
+  "id": "b85e7c982ef0",
+  "date": "2026-12-08",
+  "ref": "2025/0394(COD)",
+  "kind": "doc",
+  "text": "Nuevo documento: Enmiendas al Pleno 95-97 (informe A10-0329/2026)",
+  "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-095-097_EN.pdf",
+  "importance": "low",
+  "seen": "2026-12-10",
+  "file_id": "2025-0394"
+ },
+ {
+  "id": "ba0e2cddf743",
+  "date": "2026-12-08",
+  "ref": "2025/0394(COD)",
+  "kind": "doc",
+  "text": "Nuevo documento: Enmiendas al Pleno 99-108 (informe A10-0329/2026)",
+  "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-099-108_EN.pdf",
+  "importance": "low",
+  "seen": "2026-12-10",
+  "file_id": "2025-0394"
+ },
+ {
+  "id": "0b547d6b603d",
+  "date": "2026-12-08",
+  "ref": "2025/0394(COD)",
+  "kind": "doc",
+  "text": "Nuevo documento: Enmiendas al Pleno 92-94 (informe A10-0329/2026)",
+  "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-092-094_EN.pdf",
+  "importance": "low",
+  "seen": "2026-12-10",
+  "file_id": "2025-0394"
+ },
+ {
+  "id": "aa772e676696",
+  "date": "2026-12-10",
+  "ref": "2026/2061(INI)",
+  "kind": "people",
+  "text": "Ya no figura como ponente de opinión: Maria NOICHL (S&D, AGRI)",
+  "url": "",
+  "importance": "normal",
+  "seen": "2026-12-10",
+  "file_id": "2026-2061"
+ },
+ {
+  "id": "b72cef7cebf8",
+  "date": "2026-12-10",
+  "ref": "2026/2074(INI)",
+  "kind": "people",
+  "text": "Ponente alternativo: Sebastian EVERDING (?, PECH)",
+  "url": "",
+  "importance": "normal",
+  "seen": "2026-12-10",
+  "file_id": "2026-2074"
+ },
+ {
+  "id": "5ad1d10e79de",
+  "date": "2026-12-10",
+  "ref": "2026/2074(INI)",
+  "kind": "people",
+  "text": "Ya no figura como ponente alternativo: Sebastian EVERDING (The Left, PECH)",
+  "url": "",
+  "importance": "normal",
+  "seen": "2026-12-10",
+  "file_id": "2026-2074"
+ },
+ {
+  "id": "63d49b2b725a",
+  "date": "2026-12-10",
+  "ref": "2025/0241(COD)",
+  "kind": "people",
+  "text": "Ponente alternativo: Carlo FIDANZA (ECR, AGRI)",
+  "url": "",
+  "importance": "normal",
+  "seen": "2026-12-10",
+  "file_id": "2025-0241"
+ },
+ {
+  "id": "d9a418244240",
+  "date": "2026-12-10",
+  "ref": "2025/0241(COD)",
+  "kind": "people",
+  "text": "Ya no figura como ponente alternativo: Carlo FIDANZA (?, AGRI)",
+  "url": "",
+  "importance": "normal",
+  "seen": "2026-12-10",
+  "file_id": "2025-0241"
  }
 ]

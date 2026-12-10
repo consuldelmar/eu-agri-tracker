@@ -500,16 +500,6 @@
   "refs": []
  },
  {
-  "id": "council-wp-agri-mpo_373216",
-  "date": "2026-12-11",
-  "source": "council",
-  "body": "Grupo de trabajo del Consejo",
-  "title": "Grupo de trabajo: Fisheries Policy",
-  "description": "",
-  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/12/att-wp-on-fisheries-policy-(373216)/",
-  "refs": []
- },
- {
   "id": "council-wp-agri-mpo_372122",
   "date": "2026-12-16",
   "source": "council",
@@ -697,6 +687,36 @@
   "title": "Grupo de trabajo: Fisheries Policy",
   "description": "",
   "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/2/wp-on-fisheries-policy-(373594)/",
+  "refs": []
+ },
+ {
+  "id": "council-wp-agri-mpo_374085",
+  "date": "2027-02-17",
+  "source": "council",
+  "body": "Grupo de trabajo del Consejo",
+  "title": "Inf Vtc On Int. Food And Agric. Questions (Organ. For Economic Co-Operation And Development (Oecd))",
+  "description": "",
+  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/2/inf-vtc-on-int-food-and-agric-questions-organ-for-economic-co-operation-and-development-oecd-(374085)/",
+  "refs": []
+ },
+ {
+  "id": "council-wp-agri-mpo_374094",
+  "date": "2027-02-17",
+  "source": "council",
+  "body": "Grupo de trabajo del Consejo",
+  "title": "Grupo de trabajo: Int. Food And Agric. Questions ( Codex Alimentarius)",
+  "description": "",
+  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/2/wp-on-int-food-and-agric-questions-codex-alimentarius-(374094)/",
+  "refs": []
+ },
+ {
+  "id": "council-wp-agri-mpo_374106",
+  "date": "2027-02-18",
+  "source": "council",
+  "body": "Grupo de trabajo del Consejo",
+  "title": "Grupo de trabajo: Fisheries Policy",
+  "description": "",
+  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/2/wp-on-fisheries-policy-(374106)/",
   "refs": []
  },
  {
@@ -907,26 +927,6 @@
   "title": "Grupo de trabajo: Fisheries Policy",
   "description": "",
   "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/11/wp-on-fisheries-policy-(370770)/",
-  "refs": []
- },
- {
-  "id": "council-wp-agri-mpo_372059",
-  "date": "2026-11-05",
-  "source": "council",
-  "body": "Grupo de trabajo del Consejo",
-  "title": "Grupo de trabajo: Int. Food And Agric. Questions ( Codex Alimentarius)",
-  "description": "",
-  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/11/informal-vtc-wp-on-int-food-and-agric-questions-codex-alimentarius-(372059)/",
-  "refs": []
- },
- {
-  "id": "council-wp-agri-mpo_372161",
-  "date": "2026-11-04",
-  "source": "council",
-  "body": "Grupo de trabajo del Consejo",
-  "title": "Grupo de trabajo: Int. Food And Agric. Questions - Codex Alimentarius Ccmmp",
-  "description": "",
-  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/11/informal-vtc-wp-on-int-food-and-agric-questions-codex-alimentarius-ccmmp-(372161)/",
   "refs": []
  },
  {
@@ -1160,16 +1160,6 @@
   "refs": []
  },
  {
-  "id": "council-coreper-mpo_368609",
-  "date": "2027-02-17",
-  "source": "council",
-  "body": "Coreper II",
-  "title": "Coreper 2 - Permanent Representatives Committee (posible)",
-  "description": "",
-  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/2/poss-coreper-2-permanent-representatives-committee-(368609)/",
-  "refs": []
- },
- {
   "id": "council-coreper-mpo_368608",
   "date": "2027-02-17",
   "source": "council",
@@ -1180,13 +1170,13 @@
   "refs": []
  },
  {
-  "id": "council-coreper-mpo_368612",
-  "date": "2027-02-19",
+  "id": "council-coreper-mpo_368609",
+  "date": "2027-02-17",
   "source": "council",
   "body": "Coreper II",
   "title": "Coreper 2 - Permanent Representatives Committee (posible)",
   "description": "",
-  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/2/poss-coreper-2-permanent-representatives-committee-(368612)/",
+  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/2/poss-coreper-2-permanent-representatives-committee-(368609)/",
   "refs": []
  },
  {
@@ -1197,6 +1187,16 @@
   "title": "Coreper 1 - Permanent Representatives Committee (posible)",
   "description": "",
   "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/2/poss-coreper-1-permanent-representatives-committee-(368611)/",
+  "refs": []
+ },
+ {
+  "id": "council-coreper-mpo_368612",
+  "date": "2027-02-19",
+  "source": "council",
+  "body": "Coreper II",
+  "title": "Coreper 2 - Permanent Representatives Committee (posible)",
+  "description": "",
+  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/2/poss-coreper-2-permanent-representatives-committee-(368612)/",
   "refs": []
  },
  {

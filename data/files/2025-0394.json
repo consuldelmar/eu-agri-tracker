@@ -176,7 +176,7 @@
   }
  ],
  "started": "2026-02-09",
- "last_activity": "2026-12-06",
+ "last_activity": "2026-12-08",
  "events": [
   {
    "date": "2026-02-09",
@@ -267,6 +267,48 @@
      "kind": "report"
     }
    ]
+  },
+  {
+   "date": "2026-12-08",
+   "type": "TABLING_PLENARY",
+   "title": "Presentado al Pleno (5 documentos)",
+   "docs": [
+    {
+     "id": "A-10-2026-0329-AM-113-113",
+     "title": "Enmiendas al Pleno 113-113 (informe A10-0329/2026)",
+     "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-113-113_EN.pdf",
+     "kind": "plenary_amendments",
+     "amendments": 1
+    },
+    {
+     "id": "A-10-2026-0329-AM-112-112",
+     "title": "Enmiendas al Pleno 112-112 (informe A10-0329/2026)",
+     "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-112-112_EN.pdf",
+     "kind": "plenary_amendments",
+     "amendments": 1
+    },
+    {
+     "id": "A-10-2026-0329-AM-095-097",
+     "title": "Enmiendas al Pleno 95-97 (informe A10-0329/2026)",
+     "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-095-097_EN.pdf",
+     "kind": "plenary_amendments",
+     "amendments": 3
+    },
+    {
+     "id": "A-10-2026-0329-AM-099-108",
+     "title": "Enmiendas al Pleno 99-108 (informe A10-0329/2026)",
+     "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-099-108_EN.pdf",
+     "kind": "plenary_amendments",
+     "amendments": 10
+    },
+    {
+     "id": "A-10-2026-0329-AM-092-094",
+     "title": "Enmiendas al Pleno 92-94 (informe A10-0329/2026)",
+     "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-092-094_EN.pdf",
+     "kind": "plenary_amendments",
+     "amendments": 3
+    }
+   ]
   }
  ],
  "docs": [
@@ -311,10 +353,50 @@
    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329_EN.html",
    "kind": "report",
    "date": "2026-12-06"
+  },
+  {
+   "id": "A-10-2026-0329-AM-113-113",
+   "title": "Enmiendas al Pleno 113-113 (informe A10-0329/2026)",
+   "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-113-113_EN.pdf",
+   "kind": "plenary_amendments",
+   "amendments": 1,
+   "date": "2026-12-08"
+  },
+  {
+   "id": "A-10-2026-0329-AM-112-112",
+   "title": "Enmiendas al Pleno 112-112 (informe A10-0329/2026)",
+   "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-112-112_EN.pdf",
+   "kind": "plenary_amendments",
+   "amendments": 1,
+   "date": "2026-12-08"
+  },
+  {
+   "id": "A-10-2026-0329-AM-095-097",
+   "title": "Enmiendas al Pleno 95-97 (informe A10-0329/2026)",
+   "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-095-097_EN.pdf",
+   "kind": "plenary_amendments",
+   "amendments": 3,
+   "date": "2026-12-08"
+  },
+  {
+   "id": "A-10-2026-0329-AM-099-108",
+   "title": "Enmiendas al Pleno 99-108 (informe A10-0329/2026)",
+   "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-099-108_EN.pdf",
+   "kind": "plenary_amendments",
+   "amendments": 10,
+   "date": "2026-12-08"
+  },
+  {
+   "id": "A-10-2026-0329-AM-092-094",
+   "title": "Enmiendas al Pleno 92-94 (informe A10-0329/2026)",
+   "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-092-094_EN.pdf",
+   "kind": "plenary_amendments",
+   "amendments": 3,
+   "date": "2026-12-08"
   }
  ],
  "amendments": {
-  "plenary": 0,
+  "plenary": 18,
   "committee_documents": 2
  },
  "ep_scheduled": [
