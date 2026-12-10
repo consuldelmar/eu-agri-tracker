@@ -4,7 +4,7 @@ Seguimiento automático de los expedientes legislativos de la UE en los que inte
 **AGRI, PECH y REGI** del Parlamento Europeo (como responsables o con opinión), con sus pasos en el Consejo.
 Se actualiza solo en GitHub, sin servidor y sin coste.
 
-**Web:** `https://<tu-usuario>.github.io/eu-agri-tracker/`
+**Web:** `https://consuldelmar.github.io/eu-agri-tracker/`
 
 ## Qué hace cada día
 
