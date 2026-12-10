@@ -500,16 +500,6 @@
   "refs": []
  },
  {
-  "id": "council-wp-agri-mpo_371918",
-  "date": "2026-12-10",
-  "source": "council",
-  "body": "Grupo de trabajo del Consejo",
-  "title": "Grupo de trabajo: Fisheries Policy",
-  "description": "",
-  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/12/wp-on-fisheries-policy-(371918)/",
-  "refs": []
- },
- {
   "id": "council-wp-agri-mpo_373216",
   "date": "2026-12-11",
   "source": "council",
@@ -707,6 +697,16 @@
   "title": "Grupo de trabajo: Fisheries Policy",
   "description": "",
   "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/2/wp-on-fisheries-policy-(373594)/",
+  "refs": []
+ },
+ {
+  "id": "council-wp-agri-mpo_371918",
+  "date": "2026-12-10",
+  "source": "council",
+  "body": "Grupo de trabajo del Consejo",
+  "title": "Grupo de trabajo: Fisheries Policy",
+  "description": "",
+  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/12/wp-on-fisheries-policy-(371918)/",
   "refs": []
  },
  {
