@@ -2682,5 +2682,27 @@
   "importance": "high",
   "seen": "2026-12-10",
   "file_id": "2026-0289"
+ },
+ {
+  "id": "a23920f98fe0",
+  "date": "2026-12-10",
+  "ref": "2025/0241(COD)",
+  "kind": "people",
+  "text": "Ponente alternativo: Carlo FIDANZA (?, AGRI)",
+  "url": "",
+  "importance": "normal",
+  "seen": "2026-12-10",
+  "file_id": "2025-0241"
+ },
+ {
+  "id": "97de9826e941",
+  "date": "2026-12-10",
+  "ref": "2025/0241(COD)",
+  "kind": "people",
+  "text": "Ya no figura como ponente alternativo: Carlo FIDANZA (ECR, AGRI)",
+  "url": "",
+  "importance": "normal",
+  "seen": "2026-12-10",
+  "file_id": "2025-0241"
  }
 ]
