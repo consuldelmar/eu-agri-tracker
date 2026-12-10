@@ -8995,6 +8995,7 @@
    "step": "Orientación general",
    "refs": [
     "2026/0085(COD)",
+    "2026/0302(COD)",
     "2026/0325(COD)"
    ],
    "read": true,
@@ -9465,6 +9466,128 @@
    "title": "REPORT FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT, THE COUNCIL, THE EUROPEAN ECONOMIC AND SOCIAL COMMITTEE AND THE COMMITTEE OF THE REGIONS The Fifth Clean Air Outlook",
    "url": "https://data.consilium.europa.eu/doc/document/ST-17000-2026-INIT/en/pdf",
    "date": "2026-12-08",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-17023-2026-INIT": {
+   "id": "ST-17023-2026-INIT",
+   "code": "ST 17023/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "COMMUNICATION FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT pursuant to Article 294(6) of the Treaty on the Functioning of the European Union concerning the position of the Council on the adoption of a Regulation of the European Parliament and of the Council on the production and marketing of plant reproductive material in the Union, amending Regulations (EU) 2016/2031, 2017/625 and 2018/848 of the European Parliament and of the Council, and repealing Council Directives 66/401/EEC, 66/402/EEC, 68/193/EEC, 2002/53/EC, 2002/54/EC, 2002/55/EC, 2002/56/EC, 2002/57/EC, 2008/72/EC and 2008/90/EC (Regulation on plant reproductive material)",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17023-2026-INIT/en/pdf",
+   "date": "2026-12-09",
+   "step": null,
+   "refs": [
+    "2023/0227(COD)"
+   ],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-15611-2026-INIT": {
+   "id": "ST-15611-2026-INIT",
+   "code": "ST 15611/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Working Party on Plants and Plant Health Questions (Chief Plant Health Officers) on 15 and 16 September 2026",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-15611-2026-INIT/en/pdf",
+   "date": "2026-11-11",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-16560-2026-INIT": {
+   "id": "ST-16560-2026-INIT",
+   "code": "ST 16560/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Proposal for a Regulation of the European Parliament and of the Council laying down management, conservation and control measures applicable in the Area of Application of the Southern Indian Ocean Fisheries Agreement (SIOFA) - Opinion of the European Data Protection Supervisor",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16560-2026-INIT/en/pdf",
+   "date": "2026-12-02",
+   "step": null,
+   "refs": [
+    "2026/0302(COD)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2026/0302(COD)": "Regulation of the European Parliament and of the Council laying down management, conservation and control measures applicable in the Area of Application of the Southern Indian Ocean Fisheries Agreement (SIOFA)"
+   }
+  },
+  "ST-16668-2026-INIT": {
+   "id": "ST-16668-2026-INIT",
+   "code": "ST 16668/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL laying down management, conservation and control measures applicable in the Area of Application of the Southern Indian Ocean Fisheries Agreement (SIOFA) - Mandate for negotiations with the European Parliament",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16668-2026-INIT/en/pdf",
+   "date": "2026-12-02",
+   "step": "Mandato de negociación con el PE",
+   "refs": [
+    "2026/0302(COD)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2026/0302(COD)": "REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL laying down management, conservation and control measures applicable in the Area of Application of the Southern Indian Ocean Fisheries Agreement (SIOFA)"
+   }
+  },
+  "ST-17059-2026-INIT": {
+   "id": "ST-17059-2026-INIT",
+   "code": "ST 17059/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Proposal for a Regulation of the European Parliament and of the Council amending the EMFAF Regulation (EU) 2021/1139 as regards simplification and the transposition of the WTO Agreement on Fisheries Subsidies - Mandate for negotiations with the European Parliament",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17059-2026-INIT/en/pdf",
+   "date": "2026-12-09",
+   "step": "Mandato de negociación con el PE",
+   "refs": [
+    "2026/0289(COD)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2026/0289(COD)": "Regulation of the European Parliament and of the Council amending the EMFAF Regulation (EU) 2021/1139 as regards simplification and the transposition of the WTO Agreement on Fisheries Subsidies"
+   }
+  },
+  "ST-16688-2026-REV-1": {
+   "id": "ST-16688-2026-REV-1",
+   "code": "ST 16688/26 REV 1",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Draft REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulation (EU) 2024/1787 on the reduction of methane emissions in the energy sector as regards the postponement of certain obligations (first reading) - Adoption of the legislative act - Decision to derogate from the eight-week period provided for in Article 4 of Protocol 1 on the role of national Parliaments in the EU",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16688-2026-REV-1/en/pdf",
+   "date": "2026-12-09",
+   "step": "Adopción por el Consejo",
+   "refs": [
+    "2026/0325(COD)"
+   ],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-16688-2026-REV-1-ADD-1": {
+   "id": "ST-16688-2026-REV-1-ADD-1",
+   "code": "ST 16688/26 REV 1 ADD 1",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Draft REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulation (EU) 2024/1787 on the reduction of methane emissions in the energy sector as regards the postponement of certain obligations (first reading) - Adoption of the legislative act - Decision to derogate from the eight-week period provided for in Article 4 of Protocol 1 on the role of national Parliaments in the EU = Statement",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16688-2026-REV-1-ADD-1/en/pdf",
+   "date": "2026-12-09",
+   "step": "Adopción por el Consejo",
+   "refs": [
+    "2026/0325(COD)"
+   ],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-17053-2026-INIT": {
+   "id": "ST-17053-2026-INIT",
+   "code": "ST 17053/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "AOB for the meeting of the Council (Environment) on 11 December 2026 To take action on the PFAS restriction - Information from Denmark, France, Luxembourg, the Netherlands and Sweden",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17053-2026-INIT/en/pdf",
+   "date": "2026-12-09",
    "step": null,
    "refs": [],
    "read": true,

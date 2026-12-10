@@ -2638,5 +2638,49 @@
   "importance": "high",
   "seen": "2026-12-09",
   "file_id": "2026-0349"
+ },
+ {
+  "id": "19d3cf7c2ae9",
+  "date": "2026-12-09",
+  "ref": "2023/0227(COD)",
+  "kind": "council_doc",
+  "text": "Documento del Consejo: COMMUNICATION FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT pursuant to Article 294(6) of the Treaty on the Functioning of the European Uni — ST 17023/26",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-17023-2026-INIT/en/pdf",
+  "importance": "low",
+  "seen": "2026-12-10",
+  "file_id": "2023-0227"
+ },
+ {
+  "id": "843a3c50e61d",
+  "date": "2026-12-02",
+  "ref": "2026/0302(COD)",
+  "kind": "council_doc",
+  "text": "Documento del Consejo: Proposal for a Regulation of the European Parliament and of the Council laying down management, conservation and control measures applicable — ST 16560/26",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-16560-2026-INIT/en/pdf",
+  "importance": "low",
+  "seen": "2026-12-10",
+  "file_id": "2026-0302"
+ },
+ {
+  "id": "0496d6c545c5",
+  "date": "2026-12-02",
+  "ref": "2026/0302(COD)",
+  "kind": "council_doc",
+  "text": "Consejo: Mandato de negociación con el PE — ST 16668/26",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-16668-2026-INIT/en/pdf",
+  "importance": "high",
+  "seen": "2026-12-10",
+  "file_id": "2026-0302"
+ },
+ {
+  "id": "9d25ffb7c115",
+  "date": "2026-12-09",
+  "ref": "2026/0289(COD)",
+  "kind": "council_doc",
+  "text": "Consejo: Mandato de negociación con el PE — ST 17059/26",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-17059-2026-INIT/en/pdf",
+  "importance": "high",
+  "seen": "2026-12-10",
+  "file_id": "2026-0289"
  }
 ]
