@@ -2825,5 +2825,82 @@
   "importance": "normal",
   "seen": "2026-12-10",
   "file_id": "2025-0241"
+ },
+ {
+  "id": "d5c64898a89e",
+  "date": "2026-12-08",
+  "ref": "2025/0394(COD)",
+  "kind": "event",
+  "text": "2026-12-08: Presentado al Pleno (7 documentos)",
+  "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-113-113_EN.pdf",
+  "importance": "low",
+  "seen": "2026-12-11",
+  "file_id": "2025-0394"
+ },
+ {
+  "id": "45b80468bbe8",
+  "date": "2026-12-08",
+  "ref": "2025/0394(COD)",
+  "kind": "doc",
+  "text": "Nuevo documento: Enmiendas al Pleno 86-86 (informe A10-0329/2026)",
+  "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-086-086_EN.pdf",
+  "importance": "low",
+  "seen": "2026-12-11",
+  "file_id": "2025-0394"
+ },
+ {
+  "id": "84f6cbe4e713",
+  "date": "2026-12-08",
+  "ref": "2025/0394(COD)",
+  "kind": "doc",
+  "text": "Nuevo documento: Enmiendas al Pleno 90-90 (informe A10-0329/2026)",
+  "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-090-090_EN.pdf",
+  "importance": "low",
+  "seen": "2026-12-11",
+  "file_id": "2025-0394"
+ },
+ {
+  "id": "d5cbe051b5d2",
+  "date": "2026-11-30",
+  "ref": "2026/0310(NLE)",
+  "kind": "council_doc",
+  "text": "Documento del Consejo: Protocol on the implementation of the Sustainable Fisheries Partnership Agreement between the European Union and the Republic of Mauritius ( — ST 14623/26",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-14623-2026-INIT/en/pdf",
+  "importance": "low",
+  "seen": "2026-12-11",
+  "file_id": "2026-0310"
+ },
+ {
+  "id": "9c8bbb0262eb",
+  "date": "2026-12-11",
+  "ref": "2026/0392(COD)",
+  "kind": "new",
+  "text": "Nuevo expediente en seguimiento: Protection of chickens kept for farming purposes",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0392(COD)",
+  "importance": "normal",
+  "seen": "2026-12-11",
+  "file_id": "2026-0392"
+ },
+ {
+  "id": "c7a636857099",
+  "date": "2026-11-30",
+  "ref": "2026/0309(NLE)",
+  "kind": "council_doc",
+  "text": "Documento del Consejo: COUNCIL DECISION on the signing and provisional application of the Sustainable Fisheries Partnership Agreement between the European Union an — ST 14505/26",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-14505-2026-INIT/en/pdf",
+  "importance": "low",
+  "seen": "2026-12-11",
+  "file_id": "2026-0309"
+ },
+ {
+  "id": "696ad92bf0df",
+  "date": "2026-11-30",
+  "ref": "2026/0309(NLE)",
+  "kind": "council_doc",
+  "text": "Documento del Consejo: Sustainable Fisheries Partnership Agreement between the European Union and the Republic of Mauritius — ST 14682/26",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-14682-2026-INIT/en/pdf",
+  "importance": "low",
+  "seen": "2026-12-11",
+  "file_id": "2026-0309"
  }
 ]

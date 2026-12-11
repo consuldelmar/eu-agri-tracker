@@ -138,6 +138,28 @@
    "meeting_date": null
   },
   {
+   "id": "ST-14505-2026-INIT",
+   "code": "ST 14505/26",
+   "date": "2026-11-30",
+   "title": "COUNCIL DECISION on the signing and provisional application of the Sustainable Fisheries Partnership Agreement between the European Union and the Republic of Mauritius and its implementing protocol (2026-2030)",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-14505-2026-INIT/en/pdf",
+   "kind": "document",
+   "body": "Consejo",
+   "step": null,
+   "meeting_date": null
+  },
+  {
+   "id": "ST-14682-2026-INIT",
+   "code": "ST 14682/26",
+   "date": "2026-11-30",
+   "title": "Sustainable Fisheries Partnership Agreement between the European Union and the Republic of Mauritius",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-14682-2026-INIT/en/pdf",
+   "kind": "document",
+   "body": "Consejo",
+   "step": null,
+   "meeting_date": null
+  },
+  {
    "id": "ST-14582-2026-ADD-1",
    "code": "ST 14582/26 ADD 1",
    "date": "2026-12-01",

@@ -9592,6 +9592,269 @@
    "refs": [],
    "read": true,
    "ref_titles": {}
+  },
+  "ST-14866-2026-INIT": {
+   "id": "ST-14866-2026-INIT",
+   "code": "ST 14866/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on establishing a framework of measures for strengthening Union's biotechnology and biomanufacturing sectors particularly in the area of health and amending Regulations (EC) No 178/2002, (EC) No 1394/2007, (EU) No 536/2014, (EU) 2019/6, (EU) 2024/795 and (EU) 2024/1938 (European Biotech Act) - Second presidency compromise text",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-14866-2026-INIT/en/pdf",
+   "date": "2026-10-28",
+   "step": "Texto de compromiso de la Presidencia",
+   "refs": [
+    "2025/0406(COD)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2025/0406(COD)": "REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on establishing a framework of measures for strengthening Union's biotechnology and biomanufacturing sectors particularly in the area of health and amending Regulations (EC) No 178/2002, (EC) No 1394/2007, (EU) No 536/2014, (EU) 2019/6, (EU) 2024/795 and (EU) 2024/1938 (European Biotech Act)"
+   }
+  },
+  "WK-16154-2026-ADD-1": {
+   "id": "WK-16154-2026-ADD-1",
+   "code": "WK 16154/26 ADD 1",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Biotech Act Regulation\n- Comments from the delegations",
+   "url": "https://data.consilium.europa.eu/doc/document/WK-16154-2026-ADD-1/en/pdf",
+   "date": "2026-10-21",
+   "step": null,
+   "refs": [
+    "2025/0406(COD)"
+   ],
+   "read": true,
+   "ref_titles": {}
+  },
+  "WK-16154-2026-ADD-2": {
+   "id": "WK-16154-2026-ADD-2",
+   "code": "WK 16154/26 ADD 2",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Biotech Act Regulation\n- Comments from the delegations",
+   "url": "https://data.consilium.europa.eu/doc/document/WK-16154-2026-ADD-2/en/pdf",
+   "date": "2026-10-23",
+   "step": null,
+   "refs": [
+    "2025/0406(COD)"
+   ],
+   "read": true,
+   "ref_titles": {}
+  },
+  "WK-16154-2026-ADD-3": {
+   "id": "WK-16154-2026-ADD-3",
+   "code": "WK 16154/26 ADD 3",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Biotech Act Regulation\n- Comments from the Swedish delegation",
+   "url": "https://data.consilium.europa.eu/doc/document/WK-16154-2026-ADD-3/en/pdf",
+   "date": "2026-10-29",
+   "step": null,
+   "refs": [
+    "2025/0406(COD)"
+   ],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-17116-2026-ADD-1": {
+   "id": "ST-17116-2026-ADD-1",
+   "code": "ST 17116/26 ADD 1",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "ANNEXES to the Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on the protection of poultry of the species Gallus gallus repealing Council Directives 1999/74/EC and 2007/43/EC",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17116-2026-ADD-1/en/pdf",
+   "date": "2026-12-10",
+   "step": null,
+   "refs": [
+    "2026/0392(COD)"
+   ],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-17116-2026-ADD-2": {
+   "id": "ST-17116-2026-ADD-2",
+   "code": "ST 17116/26 ADD 2",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Regulatory Scrutiny Board Opinion Impact assessment / Modernisation of the EU legislation for onfarm animal welfare for certain animals (laying hens, broilers and pigs)",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17116-2026-ADD-2/en/pdf",
+   "date": "2026-12-10",
+   "step": null,
+   "refs": [
+    "2026/0392(COD)"
+   ],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-17116-2026-ADD-3": {
+   "id": "ST-17116-2026-ADD-3",
+   "code": "ST 17116/26 ADD 3",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "COMMISSION STAFF WORKING DOCUMENT Subsidiarity Grid Accompanying the document Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on the protection of poultry of the species Gallus gallus repealing Council Directives 1999/74/EC and 2007/43/EC",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17116-2026-ADD-3/en/pdf",
+   "date": "2026-12-10",
+   "step": null,
+   "refs": [
+    "2026/0392(COD)"
+   ],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-17116-2026-ADD-4": {
+   "id": "ST-17116-2026-ADD-4",
+   "code": "ST 17116/26 ADD 4",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "PART 1/4 COMMISSION STAFF WORKING DOCUMENT IMPACT ASSESSMENT REPORT on the welfare standards of laying hens, broilers and pigs MAIN REPORT Accompanying the document Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on the protection of poultry of the species Gallus gallus, repealing Council Directives 1999/74/EC and 2007/43/EC",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17116-2026-ADD-4/en/pdf",
+   "date": "2026-12-10",
+   "step": null,
+   "refs": [
+    "2026/0392(COD)"
+   ],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-17116-2026-ADD-5": {
+   "id": "ST-17116-2026-ADD-5",
+   "code": "ST 17116/26 ADD 5",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "PART 2/4 COMMISSION STAFF WORKING DOCUMENT IMPACT ASSESSMENT REPORT on the welfare standards of laying hens, broilers and pigs MAIN REPORT Accompanying the document Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on the protection of poultry of the species Gallus gallus, repealing Council Directives 1999/74/EC and 2007/43/EC",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17116-2026-ADD-5/en/pdf",
+   "date": "2026-12-10",
+   "step": null,
+   "refs": [
+    "2026/0392(COD)"
+   ],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-17116-2026-ADD-6": {
+   "id": "ST-17116-2026-ADD-6",
+   "code": "ST 17116/26 ADD 6",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "PART 3/4 COMMISSION STAFF WORKING DOCUMENT IMPACT ASSESSMENT REPORT on the welfare standards of laying hens, broilers and pigs MAIN REPORT Accompanying the document Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on the protection of poultry of the species Gallus gallus, repealing Council Directives 1999/74/EC and 2007/43/EC",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17116-2026-ADD-6/en/pdf",
+   "date": "2026-12-10",
+   "step": null,
+   "refs": [
+    "2026/0392(COD)"
+   ],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-17116-2026-ADD-7": {
+   "id": "ST-17116-2026-ADD-7",
+   "code": "ST 17116/26 ADD 7",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "PART 4/4 COMMISSION STAFF WORKING DOCUMENT IMPACT ASSESSMENT REPORT on the welfare standards of laying hens, broilers and pigs MAIN REPORT Accompanying the document Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on the protection of poultry of the species Gallus gallus, repealing Council Directives 1999/74/EC and 2007/43/EC",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17116-2026-ADD-7/en/pdf",
+   "date": "2026-12-10",
+   "step": null,
+   "refs": [
+    "2026/0392(COD)"
+   ],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-17116-2026-ADD-8": {
+   "id": "ST-17116-2026-ADD-8",
+   "code": "ST 17116/26 ADD 8",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "COMMISSION STAFF WORKING DOCUMENT EXECUTIVE SUMMARY OF THE IMPACT ASSESSMENT REPORT on the welfare standards of laying hens, broilers and pigs Accompanying the document Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on the protection of poultry of the species Gallus gallus, repealing Council Directives 1999/74/EC and 2007/43/EC",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17116-2026-ADD-8/en/pdf",
+   "date": "2026-12-10",
+   "step": null,
+   "refs": [
+    "2026/0392(COD)"
+   ],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-17116-2026-INIT": {
+   "id": "ST-17116-2026-INIT",
+   "code": "ST 17116/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on the protection of poultry of the species Gallus gallus repealing Council Directives 1999/74/EC and 2007/43/EC",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17116-2026-INIT/en/pdf",
+   "date": "2026-12-10",
+   "step": null,
+   "refs": [
+    "2026/0392(COD)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2026/0392(COD)": "REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on the protection of poultry of the species Gallus gallus repealing Council Directives 1999/74/EC and 2007/43/EC"
+   }
+  },
+  "ST-14505-2026-INIT": {
+   "id": "ST-14505-2026-INIT",
+   "code": "ST 14505/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "COUNCIL DECISION on the signing and provisional application of the Sustainable Fisheries Partnership Agreement between the European Union and the Republic of Mauritius and its implementing protocol (2026-2030)",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-14505-2026-INIT/en/pdf",
+   "date": "2026-11-30",
+   "step": null,
+   "refs": [
+    "2026/0309(NLE)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2026/0309(NLE)": "COUNCIL DECISION on the signing and provisional application of the Sustainable Fisheries Partnership Agreement between the European Union and the Republic of Mauritius and its implementing protocol (2026- 2030)"
+   }
+  },
+  "ST-14623-2026-INIT": {
+   "id": "ST-14623-2026-INIT",
+   "code": "ST 14623/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Protocol on the implementation of the Sustainable Fisheries Partnership Agreement between the European Union and the Republic of Mauritius (2026‐2030)",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-14623-2026-INIT/en/pdf",
+   "date": "2026-11-30",
+   "step": null,
+   "refs": [
+    "2026/0310(NLE)"
+   ],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-14682-2026-INIT": {
+   "id": "ST-14682-2026-INIT",
+   "code": "ST 14682/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Sustainable Fisheries Partnership Agreement between the European Union and the Republic of Mauritius",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-14682-2026-INIT/en/pdf",
+   "date": "2026-11-30",
+   "step": null,
+   "refs": [
+    "2026/0309(NLE)"
+   ],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-16707-2026-INIT": {
+   "id": "ST-16707-2026-INIT",
+   "code": "ST 16707/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Proposal for a DIRECTIVE OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Directives (EU) 2018/2001, (EU) 2019/944, (EU) 2024/1788 as regards acceleration of permit-granting procedures - Letter to the European Parliament Committee on Industry, Research and Energy (ITRE)",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16707-2026-INIT/en/pdf",
+   "date": "2026-12-10",
+   "step": "Texto final de compromiso (acuerdo con el PE)",
+   "refs": [
+    "2025/0400(COD)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2025/0400(COD)": "DIRECTIVE OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Directives (EU) 2018/2001, (EU) 2019/944, (EU) 2024/1788 as regards acceleration of permit-granting procedures"
+   }
   }
  },
  "first_run_done": true,

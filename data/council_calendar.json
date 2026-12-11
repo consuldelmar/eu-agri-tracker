@@ -930,16 +930,6 @@
   "refs": []
  },
  {
-  "id": "council-coreper-mpo_373909",
-  "date": "2026-12-11",
-  "source": "council",
-  "body": "Coreper II",
-  "title": "Coreper 2 - Permanent Representatives Committee",
-  "description": "",
-  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/12/coreper-2-permanent-representatives-committee-(373909)/",
-  "refs": []
- },
- {
   "id": "council-coreper-mpo_373910",
   "date": "2026-12-12",
   "source": "council",
@@ -1427,6 +1417,16 @@
   "title": "Coreper 1 - Permanent Representatives Committee",
   "description": "",
   "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/4/coreper-1-permanent-representatives-committee-(368664)/",
+  "refs": []
+ },
+ {
+  "id": "council-coreper-mpo_368666",
+  "date": "2027-04-23",
+  "source": "council",
+  "body": "Coreper II",
+  "title": "Coreper 2 - Permanent Representatives Committee (posible)",
+  "description": "",
+  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/4/poss-coreper-2-permanent-representatives-committee-(368666)/",
   "refs": []
  },
  {
