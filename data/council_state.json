@@ -9855,6 +9855,82 @@
    "ref_titles": {
     "2025/0400(COD)": "DIRECTIVE OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Directives (EU) 2018/2001, (EU) 2019/944, (EU) 2024/1788 as regards acceleration of permit-granting procedures"
    }
+  },
+  "CM-5437-2026-INIT": {
+   "id": "CM-5437-2026-INIT",
+   "code": "CM 5437/26",
+   "kind": "agenda",
+   "body": "Coreper I",
+   "title": "PERMANENT REPRESENTATIVES COMMITTEE (Part 1)",
+   "url": "https://data.consilium.europa.eu/doc/document/CM-5437-2026-INIT/en/pdf",
+   "date": "2026-12-11",
+   "step": "Mandato de negociación con el PE",
+   "refs": [],
+   "read": true,
+   "ref_titles": {},
+   "meeting_date": "2026-12-16",
+   "doc_numbers": [
+    "14361/26",
+    "16094/26",
+    "16124/26",
+    "16225/26",
+    "16244/26",
+    "16248/26",
+    "16314/26",
+    "16452/26",
+    "16767/26",
+    "16809/26",
+    "16811/26",
+    "16813/26",
+    "16816/26",
+    "16839/26",
+    "16868/26",
+    "16900/26",
+    "16950/26",
+    "16984/26",
+    "16986/26",
+    "16989/26",
+    "16992/26",
+    "16999/26",
+    "17003/26",
+    "17011/26",
+    "17028/26",
+    "17030/26",
+    "17040/26",
+    "17060/26",
+    "17079/26",
+    "17096/26",
+    "17099/26",
+    "17118/26",
+    "17140/26",
+    "17160/26",
+    "2014/45",
+    "2014/47"
+   ],
+   "cm_clean": true
+  },
+  "ST-16659-2026-INIT": {
+   "id": "ST-16659-2026-INIT",
+   "code": "ST 16659/26",
+   "kind": "agenda",
+   "body": "Consejo",
+   "title": "COUNCIL OF THE EUROPEAN UNION (Agriculture and Fisheries)",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16659-2026-INIT/en/pdf",
+   "date": "2026-12-11",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {},
+   "meeting_date": "2026-12-14",
+   "doc_numbers": [
+    "16126/26",
+    "16319/26",
+    "16362/26",
+    "16659/26",
+    "16753/26",
+    "17013/26"
+   ],
+   "cm_clean": true
   }
  },
  "first_run_done": true,
@@ -9975,6 +10051,8 @@
   "16965/26": "2026-12-09",
   "16966/26": "2026-12-09",
   "16981/26": "2026-12-09",
-  "16982/26": "2026-12-09"
+  "16982/26": "2026-12-09",
+  "16319/26": "2026-12-11",
+  "17013/26": "2026-12-11"
  }
 }

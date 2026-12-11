@@ -176,7 +176,7 @@
   }
  ],
  "started": "2026-02-09",
- "last_activity": "2026-12-08",
+ "last_activity": "2026-12-11",
  "events": [
   {
    "date": "2026-02-09",
@@ -271,7 +271,7 @@
   {
    "date": "2026-12-08",
    "type": "TABLING_PLENARY",
-   "title": "Presentado al Pleno (7 documentos)",
+   "title": "Presentado al Pleno (8 documentos)",
    "docs": [
     {
      "id": "A-10-2026-0329-AM-113-113",
@@ -316,11 +316,32 @@
      "amendments": 1
     },
     {
+     "id": "A-10-2026-0329-AM-109-111",
+     "title": "Enmiendas al Pleno 109-111 (informe A10-0329/2026)",
+     "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-109-111_EN.pdf",
+     "kind": "plenary_amendments",
+     "amendments": 3
+    },
+    {
      "id": "A-10-2026-0329-AM-090-090",
      "title": "Enmiendas al Pleno 90-90 (informe A10-0329/2026)",
      "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-090-090_EN.pdf",
      "kind": "plenary_amendments",
      "amendments": 1
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "type": "TABLING_PLENARY",
+   "title": "Presentado al Pleno",
+   "docs": [
+    {
+     "id": "A-10-2026-0329-AM-001-085",
+     "title": "Enmiendas al Pleno 1-85 (informe A10-0329/2026)",
+     "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-001-085_EN.pdf",
+     "kind": "plenary_amendments",
+     "amendments": 85
     }
    ]
   }
@@ -417,16 +438,32 @@
    "date": "2026-12-08"
   },
   {
+   "id": "A-10-2026-0329-AM-109-111",
+   "title": "Enmiendas al Pleno 109-111 (informe A10-0329/2026)",
+   "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-109-111_EN.pdf",
+   "kind": "plenary_amendments",
+   "amendments": 3,
+   "date": "2026-12-08"
+  },
+  {
    "id": "A-10-2026-0329-AM-090-090",
    "title": "Enmiendas al Pleno 90-90 (informe A10-0329/2026)",
    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-090-090_EN.pdf",
    "kind": "plenary_amendments",
    "amendments": 1,
    "date": "2026-12-08"
+  },
+  {
+   "id": "A-10-2026-0329-AM-001-085",
+   "title": "Enmiendas al Pleno 1-85 (informe A10-0329/2026)",
+   "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-001-085_EN.pdf",
+   "kind": "plenary_amendments",
+   "amendments": 85,
+   "date": "2026-12-11"
   }
  ],
  "amendments": {
-  "plenary": 20,
+  "plenary": 108,
   "committee_documents": 2
  },
  "ep_scheduled": [

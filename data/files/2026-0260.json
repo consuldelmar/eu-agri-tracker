@@ -51,7 +51,7 @@
   }
  ],
  "started": "2026-11-11",
- "last_activity": "2026-12-04",
+ "last_activity": "2026-12-08",
  "events": [
   {
    "date": "2026-11-11",
@@ -90,6 +90,20 @@
      "kind": "report"
     }
    ]
+  },
+  {
+   "date": "2026-12-08",
+   "type": "TABLING_PLENARY",
+   "title": "Presentado al Pleno",
+   "docs": [
+    {
+     "id": "A-10-2026-0325-AM-001-009",
+     "title": "Enmiendas al Pleno 1-9 (informe A10-0325/2026)",
+     "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0325-AM-001-009_EN.pdf",
+     "kind": "plenary_amendments",
+     "amendments": 9
+    }
+   ]
   }
  ],
  "docs": [
@@ -106,10 +120,18 @@
    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0325_EN.html",
    "kind": "report",
    "date": "2026-12-04"
+  },
+  {
+   "id": "A-10-2026-0325-AM-001-009",
+   "title": "Enmiendas al Pleno 1-9 (informe A10-0325/2026)",
+   "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0325-AM-001-009_EN.pdf",
+   "kind": "plenary_amendments",
+   "amendments": 9,
+   "date": "2026-12-08"
   }
  ],
  "amendments": {
-  "plenary": 0,
+  "plenary": 9,
   "committee_documents": 1
  },
  "ep_scheduled": [

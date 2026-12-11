@@ -214,8 +214,6 @@
  "agenda": [],
  "scheduled": [],
  "council_docs": [],
- "followed": false,
- "follow_url": "",
  "tags": [
   "Pesca"
  ],
@@ -292,5 +290,7 @@
   "hint": "El Consejo fija su orientación general o mandato",
   "next_label": "Acuerdo provisional",
   "next_date": null
- }
+ },
+ "followed": false,
+ "follow_url": ""
 }

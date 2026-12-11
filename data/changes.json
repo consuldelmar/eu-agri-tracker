@@ -2902,5 +2902,71 @@
   "importance": "low",
   "seen": "2026-12-11",
   "file_id": "2026-0309"
+ },
+ {
+  "id": "99f80f27dcad",
+  "date": "2026-12-08",
+  "ref": "2025/0394(COD)",
+  "kind": "event",
+  "text": "2026-12-08: Presentado al Pleno (8 documentos)",
+  "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-113-113_EN.pdf",
+  "importance": "low",
+  "seen": "2026-12-11",
+  "file_id": "2025-0394"
+ },
+ {
+  "id": "8538c3a07cc9",
+  "date": "2026-12-11",
+  "ref": "2025/0394(COD)",
+  "kind": "event",
+  "text": "2026-12-11: Presentado al Pleno",
+  "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-001-085_EN.pdf",
+  "importance": "low",
+  "seen": "2026-12-11",
+  "file_id": "2025-0394"
+ },
+ {
+  "id": "d98018a4f8f1",
+  "date": "2026-12-08",
+  "ref": "2025/0394(COD)",
+  "kind": "doc",
+  "text": "Nuevo documento: Enmiendas al Pleno 109-111 (informe A10-0329/2026)",
+  "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-109-111_EN.pdf",
+  "importance": "low",
+  "seen": "2026-12-11",
+  "file_id": "2025-0394"
+ },
+ {
+  "id": "b8101ef02fb7",
+  "date": "2026-12-11",
+  "ref": "2025/0394(COD)",
+  "kind": "doc",
+  "text": "Nuevo documento: Enmiendas al Pleno 1-85 (informe A10-0329/2026)",
+  "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-001-085_EN.pdf",
+  "importance": "low",
+  "seen": "2026-12-11",
+  "file_id": "2025-0394"
+ },
+ {
+  "id": "cc6db11c3f50",
+  "date": "2026-12-08",
+  "ref": "2026/0260(CNS)",
+  "kind": "event",
+  "text": "2026-12-08: Presentado al Pleno",
+  "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0325-AM-001-009_EN.pdf",
+  "importance": "low",
+  "seen": "2026-12-11",
+  "file_id": "2026-0260"
+ },
+ {
+  "id": "9454a7ea4f50",
+  "date": "2026-12-08",
+  "ref": "2026/0260(CNS)",
+  "kind": "doc",
+  "text": "Nuevo documento: Enmiendas al Pleno 1-9 (informe A10-0325/2026)",
+  "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0325-AM-001-009_EN.pdf",
+  "importance": "low",
+  "seen": "2026-12-11",
+  "file_id": "2026-0260"
  }
 ]
