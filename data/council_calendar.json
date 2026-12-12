@@ -1467,6 +1467,17 @@
   ]
  },
  {
+  "id": "council-agenda-ST-15727-2026-REV-2",
+  "date": "2026-11-20",
+  "source": "council",
+  "body": "Coreper I",
+  "title": "Orden del día (ST 15727/26 REV 2)",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-15727-2026-REV-2/en/pdf",
+  "refs": [
+   "2026/0325(COD)"
+  ]
+ },
+ {
   "id": "council-agenda-CM-4911-2026-REV-1",
   "date": "2026-11-18",
   "source": "council",
@@ -1474,7 +1485,8 @@
   "title": "Orden del día (CM 4911/26 REV 1)",
   "url": "https://data.consilium.europa.eu/doc/document/CM-4911-2026-REV-1/en/pdf",
   "refs": [
-   "2025/0406(COD)"
+   "2025/0406(COD)",
+   "2026/0325(COD)"
   ]
  },
  {

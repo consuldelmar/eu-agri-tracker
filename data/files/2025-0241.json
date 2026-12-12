@@ -635,16 +635,7 @@
    "source": "council"
   }
  ],
- "scheduled": [
-  {
-   "id": "council-agenda-CM-5255-2026-INIT",
-   "date": "2026-12-11",
-   "body": "Consejo",
-   "title": "Orden del día (CM 5255/26)",
-   "url": "https://data.consilium.europa.eu/doc/document/CM-5255-2026-INIT/en/pdf",
-   "source": "council"
-  }
- ],
+ "scheduled": [],
  "council_docs": [
   {
    "id": "ST-12978-2026-INIT",
@@ -1020,10 +1011,7 @@
   "current_label": "Comisión del PE",
   "hint": "La comisión del PE prepara y vota su informe",
   "next_label": "Posición del PE",
-  "next_date": {
-   "date": "2026-12-11",
-   "body": "Consejo"
-  }
+  "next_date": null
  },
  "followed": true,
  "follow_url": "https://github.com/consuldelmar/eu-agri-tracker/issues/1"

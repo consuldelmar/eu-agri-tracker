@@ -705,7 +705,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "place": "Estrasburgo",
    "final": false
   },
@@ -1119,7 +1119,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "place": "Estrasburgo",
    "final": false
   },
@@ -1989,7 +1989,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "place": "Estrasburgo",
    "final": false
   },
@@ -2219,7 +2219,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "place": "Estrasburgo",
    "final": false
   },
@@ -2310,7 +2310,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "place": "Estrasburgo",
    "final": false
   },
@@ -2912,7 +2912,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "place": "Estrasburgo",
    "final": false
   },
@@ -2923,7 +2923,7 @@
      "id": "D-79",
      "kind": "debate",
      "title": "Preparación de la reunión del Consejo Europeo de los días 17 y 18 de diciembre de 2026",
-     "order": 29.0,
+     "order": 34.0,
      "time": "09:00",
      "end": "11:50",
      "slot": "DEBATE PRIORITARIO",
@@ -2934,60 +2934,145 @@
      "docs": []
     },
     {
-     "id": "V-83",
-     "kind": "vote",
-     "title": "Suspensión de la aplicación de las normas relativas a la responsabilidad ampliada del productor en relación con las pilas y baterías y sus residuos y los envases y residuos de envases (Ómnibus VIII sobre legislación medioambiental)",
-     "order": 30.0,
-     "time": "12:00",
-     "end": "13:00",
-     "slot": "TURNO DE VOTACIONES",
-     "long": "Informe sobre la propuesta de Reglamento del Parlamento Europeo y del Consejo por el que se suspende la aplicación de las normas relativas a la designación de un representante autorizado a efectos de la responsabilidad ampliada del productor en relación con las pilas y baterías y sus residuos y los envases y residuos de envases",
-     "type": "Informe",
-     "symbol": "***I",
+     "id": "D-93",
+     "kind": "debate",
+     "title": "Necesidad urgente de una eliminación progresiva de las importaciones de petróleo ruso",
+     "order": 35.0,
+     "time": "10:45",
+     "end": "11:50",
+     "slot": "DEBATE PRIORITARIO",
+     "type": "Declaración de la Comisión",
      "refs": [
-      "2025/0395(COD)"
+      "2026/3024(RSP)"
      ],
-     "com": "COM(2025)0982",
-     "docs": [
-      "A10-0266/2026"
-     ],
-     "orgs": [
-      "ENVI"
-     ],
-     "people": [
-      "Ingeborg Ter Laak"
-     ]
+     "docs": []
     },
     {
      "id": "V-41",
      "kind": "vote",
      "title": "Simplificación y reducción de la carga de las normas sobre los productos sanitarios y los productos sanitarios para diagnóstico in vitro",
-     "order": 31.0,
+     "order": 36.0,
      "time": "12:00",
      "end": "13:00",
      "slot": "TURNO DE VOTACIONES",
+     "long": "Informe sobre la propuesta de Reglamento del Parlamento Europeo y del Consejo por el que se modifican los Reglamentos (UE) 2017/745 y (UE) 2017/746 en lo que respecta a la simplificación y reducción de la carga de las normas sobre los productos sanitarios y los productos sanitarios para diagnóstico in vitro, y se modifican el Reglamento (UE) 2022/123 en lo que respecta al apoyo de la Agencia Europea de Medicamentos a los paneles de expertos en el ámbito de los productos sanitarios y el Reglamento (UE) 2024/1689 en lo que respecta a la lista de actos legislativos de armonización de la Unión mencionada en su anexo I",
      "type": "Informe",
      "symbol": "***I",
      "refs": [
       "2025/0404(COD)"
      ],
      "com": "COM(2025)1023",
+     "docs": [
+      "A10-0326/2026"
+     ],
      "orgs": [
       "SANT"
      ],
      "people": [
       "Oliver Schenk"
+     ]
+    },
+    {
+     "id": "V-65",
+     "kind": "vote",
+     "title": "Acuerdo de Asociación Económica Global entre la Unión Europea e Indonesia (informe provisional)",
+     "order": 37.0,
+     "time": "12:00",
+     "end": "13:00",
+     "slot": "TURNO DE VOTACIONES",
+     "long": "Informe provisional sobre la propuesta de Decisión del Consejo relativa a la celebración del Acuerdo de Asociación Económica Global entre la Unión Europea e Indonesia",
+     "type": "Informe",
+     "refs": [
+      "2026/0182R(NLE)"
+     ],
+     "docs": [
+      "A10-0321/2026"
+     ],
+     "orgs": [
+      "INTA"
+     ],
+     "people": [
+      "Iuliu Winkler"
+     ]
+    },
+    {
+     "id": "V-34",
+     "kind": "vote",
+     "title": "Acuerdo de Asociación Económica Global entre la Unión Europea e Indonesia",
+     "order": 38.0,
+     "time": "12:00",
+     "end": "13:00",
+     "slot": "TURNO DE VOTACIONES",
+     "type": "Recomendación",
+     "symbol": "***",
+     "refs": [
+      "2026/0182(NLE)"
+     ],
+     "com": "COM(2026)0340",
+     "orgs": [
+      "INTA"
+     ],
+     "people": [
+      "Iuliu Winkler"
      ],
      "docs": []
+    },
+    {
+     "id": "V-33",
+     "kind": "vote",
+     "title": "Acuerdo de Protección de las Inversiones entre la Unión Europea e Indonesia",
+     "order": 39.0,
+     "time": "12:00",
+     "end": "13:00",
+     "slot": "TURNO DE VOTACIONES",
+     "type": "Recomendación",
+     "symbol": "***",
+     "refs": [
+      "2026/0185(NLE)"
+     ],
+     "com": "COM(2026)0343",
+     "orgs": [
+      "INTA"
+     ],
+     "people": [
+      "Iuliu Winkler"
+     ],
+     "docs": []
+    },
+    {
+     "id": "V-40",
+     "kind": "vote",
+     "title": "Convenio de La Haya del año 2000 sobre la protección internacional de los adultos: autorización a determinados Estados miembros a convertirse en parte",
+     "order": 40.0,
+     "time": "12:00",
+     "end": "13:00",
+     "slot": "TURNO DE VOTACIONES",
+     "long": "Recomendación sobre el proyecto de Decisión del Consejo por la que se autoriza a determinados Estados miembros a hacerse Partes, en interés de la Unión Europea, en el Convenio de La Haya, de 13 de enero de 2000, sobre Protección Internacional de los Adultos",
+     "type": "Recomendación",
+     "symbol": "***",
+     "refs": [
+      "2023/0170(NLE)"
+     ],
+     "com": "COM(2023)0281",
+     "docs": [
+      "A10-0333/2026"
+     ],
+     "orgs": [
+      "JURI"
+     ],
+     "people": [
+      "Jana Toom"
+     ]
     },
     {
      "id": "V-64",
      "kind": "vote",
      "title": "Régimen del arbitrio de los departamentos franceses de ultramar en las regiones ultraperiféricas francesas",
-     "order": 32.0,
+     "order": 41.0,
      "time": "12:00",
      "end": "13:00",
      "slot": "TURNO DE VOTACIONES",
+     "long": "Informe sobre la propuesta de Decisión del Consejo por la que se modifica la Decisión (UE) 2021/991, relativa al régimen del arbitrio de los departamentos franceses de ultramar en las regiones ultraperiféricas francesas",
      "type": "Informe",
      "symbol": "*",
      "refs": [
@@ -3005,78 +3090,33 @@
      ]
     },
     {
-     "id": "V-40",
-     "kind": "vote",
-     "title": "Convenio de La Haya del año 2000 sobre la protección internacional de los adultos: autorización a determinados Estados miembros a convertirse en parte",
-     "order": 33.0,
-     "time": "12:00",
-     "end": "13:00",
-     "slot": "TURNO DE VOTACIONES",
-     "type": "Recomendación",
-     "symbol": "***",
-     "refs": [
-      "2023/0170(NLE)"
-     ],
-     "com": "COM(2023)0281",
-     "orgs": [
-      "JURI"
-     ],
-     "people": [
-      "Jana Toom"
-     ],
-     "docs": []
-    },
-    {
-     "id": "V-27",
-     "kind": "vote",
-     "title": "Acuerdo UE-Reino Unido con respecto a Gibraltar",
-     "order": 34.0,
-     "time": "12:00",
-     "end": "13:00",
-     "slot": "TURNO DE VOTACIONES",
-     "type": "Recomendación",
-     "symbol": "***",
-     "refs": [
-      "2026/0058(NLE)"
-     ],
-     "com": "COM(2026)0092",
-     "docs": [
-      "A10-0320/2026"
-     ],
-     "orgs": [
-      "AFET",
-      "INTA"
-     ],
-     "people": [
-      "Thijs Reuten",
-      "Nina Carberry"
-     ]
-    },
-    {
      "id": "V-76",
      "kind": "vote",
      "title": "Recomendación al Consejo sobre las prioridades de la Unión para el septuagésimo primer período de sesiones de la Comisión de la Condición Jurídica y Social de la Mujer de las Naciones Unidas",
-     "order": 35.0,
+     "order": 42.0,
      "time": "12:00",
      "end": "13:00",
      "slot": "TURNO DE VOTACIONES",
+     "long": "Informe sobre la Recomendación del Parlamento Europeo al Consejo sobre las prioridades de la Unión para el septuagésimo primer período de sesiones de la Comisión de la Condición Jurídica y Social de la Mujer de las Naciones Unidas",
      "type": "Informe",
      "refs": [
       "2026/2124(INI)"
+     ],
+     "docs": [
+      "A10-0330/2026"
      ],
      "orgs": [
       "FEMM"
      ],
      "people": [
       "Giusi Princi"
-     ],
-     "docs": []
+     ]
     },
     {
      "id": "V-46",
      "kind": "vote",
      "title": "Evaluación de los logros alcanzados y las enseñanzas extraídas de las ampliaciones de la Unión desde 2004 por lo que respecta a la ejecución del presupuesto de la Unión",
-     "order": 36.0,
+     "order": 43.0,
      "time": "12:00",
      "end": "13:00",
      "slot": "TURNO DE VOTACIONES",
@@ -3099,10 +3139,11 @@
      "id": "V-32",
      "kind": "vote",
      "title": "Introducción de un mecanismo de registro y solicitud para la aviación",
-     "order": 37.0,
+     "order": 44.0,
      "time": "12:00",
      "end": "13:00",
      "slot": "TURNO DE VOTACIONES",
+     "long": "Informe sobre la introducción de un mecanismo de registro y solicitud para la aviación",
      "type": "Informe",
      "refs": [
       "2026/2040(INI)"
@@ -3121,7 +3162,7 @@
      "id": "V-87",
      "kind": "vote",
      "title": "Sentencia de la Corte Internacional de Justicia sobre Myanmar/Birmania",
-     "order": 38.0,
+     "order": 45.0,
      "time": "12:00",
      "end": "13:00",
      "slot": "TURNO DE VOTACIONES",
@@ -3129,25 +3170,17 @@
      "refs": [
       "2026/3002(RSP)"
      ],
-     "docs": []
-    },
-    {
-     "id": "V-9",
-     "kind": "vote",
-     "title": "Textos cuyo debate haya concluido",
-     "order": 39.0,
-     "time": "12:00",
-     "end": "13:00",
-     "slot": "TURNO DE VOTACIONES",
-     "docs": []
+     "docs": [
+      "RC-B10-0553/2026"
+     ]
     },
     {
      "id": "D-10",
      "kind": "debate",
-     "title": "Debate de actualidad solicitado por un grupo político (S&D) (artículo 169 del Reglamento interno)",
-     "order": 40.0,
+     "title": "Debate de actualidad solicitado por un grupo político (S&D) (artículo 169 del Reglamento interno) - No debe haber beneficio sin respeto: exigir cuentas a las grandes tecnológicas en relación con las personas, los empleos y el planeta",
+     "order": 46.0,
      "time": "13:00",
-     "end": "20:00",
+     "end": "13:45",
      "slot": "Debates (o al final del turno de votaciones)",
      "docs": []
     },
@@ -3155,10 +3188,10 @@
      "id": "D-60",
      "kind": "debate",
      "title": "Futura revisión del Reglamento sobre la Fiscalía Europea",
-     "order": 41.0,
-     "time": "13:00",
-     "end": "20:00",
-     "slot": "Debates (o al final del turno de votaciones)",
+     "order": 47.0,
+     "time": "13:45",
+     "end": "15:00",
+     "slot": "Debate",
      "long": "Informe con recomendaciones destinadas a la Comisión sobre la futura revisión del Reglamento (UE) 2017/1939 del Consejo, de 12 de octubre de 2017, por el que se establece una cooperación reforzada para la creación de la Fiscalía Europea",
      "type": "Informe",
      "refs": [
@@ -3177,28 +3210,115 @@
      ]
     },
     {
-     "id": "D-11",
+     "id": "D-95",
      "kind": "debate",
-     "title": "Debates sobre casos de violaciones de los derechos humanos, de la democracia y del Estado de Derecho (artículo 150 del Reglamento interno)",
-     "order": 42.0,
-     "time": "13:00",
+     "title": "Reglamento Espacial de la UE",
+     "order": 48.0,
+     "time": "15:00",
+     "end": "16:00",
+     "slot": "Debate",
+     "type": "Declaraciones del Consejo y de la Comisión",
+     "refs": [
+      "2026/3026(RSP)"
+     ],
+     "docs": []
+    },
+    {
+     "id": "D-59",
+     "kind": "debate",
+     "title": "Robótica en Europa: de la investigación y la innovación a la implantación industrial",
+     "order": 49.0,
+     "time": "16:00",
+     "end": "16:45",
+     "slot": "Debate",
+     "type": "Declaración de la Comisión",
+     "refs": [
+      "2026/2911(RSP)"
+     ],
+     "docs": [
+      "B10-0548/2026"
+     ]
+    },
+    {
+     "id": "D-106",
+     "kind": "debate",
+     "title": "Salvaguardia de la Garantía Infantil Europea en el próximo MFP",
+     "order": 50.0,
+     "time": "16:45",
+     "end": "18:00",
+     "slot": "Debate",
+     "type": "Declaraciones del Consejo y de la Comisión",
+     "refs": [
+      "2026/2929(RSP)"
+     ],
+     "docs": []
+    },
+    {
+     "id": "D-101",
+     "kind": "debate",
+     "title": "Represión de la libertad de prensa y la libertad de expresión en Túnez, en particular los casos de Sonia Dahmani, Zied el-Heni, Mourad Zghidi, Borhen Bsaies y Mohamed Yousfi",
+     "order": 51.0,
+     "time": "18:00",
+     "end": "19:15",
+     "slot": "Debates",
+     "refs": [
+      "2026/3030(RSP)"
+     ],
+     "docs": []
+    },
+    {
+     "id": "D-100",
+     "kind": "debate",
+     "title": "Ataques contra iglesias en Cisjordania y violaciones de la libertad de religión por parte de colonos israelíes",
+     "order": 52.0,
+     "time": "18:00",
+     "end": "19:15",
+     "slot": "Debates",
+     "refs": [
+      "2026/3031(RSP)"
+     ],
+     "docs": []
+    },
+    {
+     "id": "D-102",
+     "kind": "debate",
+     "title": "Persistencia de la restricción de los derechos de las mujeres e institucionalización del matrimonio infantil en Afganistán mediante la aplicación del Decreto n.º 18",
+     "order": 53.0,
+     "time": "18:00",
+     "end": "19:15",
+     "slot": "Debates",
+     "refs": [
+      "2026/3032(RSP)"
+     ],
+     "docs": []
+    },
+    {
+     "id": "D-107",
+     "kind": "debate",
+     "title": "Aplicación del Reglamento de la UE sobre deforestación (EUDR)",
+     "order": 54.0,
+     "time": "19:15",
      "end": "20:00",
-     "slot": "Debates (o al final del turno de votaciones)",
+     "slot": "Debate",
+     "type": "Declaraciones del Consejo y de la Comisión",
+     "refs": [
+      "2026/3033(RSP)"
+     ],
      "docs": []
     },
     {
      "id": "D-12",
      "kind": "debate",
      "title": "Explicaciones de voto",
-     "order": 43.0,
-     "time": "13:00",
+     "order": 55.0,
+     "time": "19:15",
      "end": "20:00",
-     "slot": "Debates (o al final del turno de votaciones)",
+     "slot": "Debate",
      "docs": []
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "place": "Estrasburgo",
    "final": false
   },
@@ -3206,68 +3326,81 @@
    "date": "2026-12-17",
    "items": [
     {
-     "id": "D-65",
+     "id": "D-108",
      "kind": "debate",
-     "title": "Acuerdo de Asociación Económica Global entre la Unión Europea e Indonesia (informe provisional)",
-     "order": 44.0,
+     "title": "Revelaciones recientes sobre el uso hostil de la publicidad digital para instalar programas espía de «cero clics»",
+     "order": 56.0,
      "time": "09:00",
      "end": "11:50",
      "slot": "Debate",
-     "type": "Informe",
+     "type": "Declaración de la Comisión",
      "refs": [
-      "2026/0182R(NLE)"
-     ],
-     "docs": [
-      "A10-0321/2026"
-     ],
-     "orgs": [
-      "INTA"
-     ],
-     "people": [
-      "Iuliu Winkler"
-     ]
-    },
-    {
-     "id": "D-34",
-     "kind": "debate",
-     "title": "Acuerdo de Asociación Económica Global entre la Unión Europea e Indonesia",
-     "order": 45.0,
-     "time": "09:00",
-     "end": "11:50",
-     "slot": "Debate",
-     "type": "Recomendación",
-     "symbol": "***",
-     "refs": [
-      "2026/0182(NLE)"
-     ],
-     "com": "COM(2026)0340",
-     "orgs": [
-      "INTA"
-     ],
-     "people": [
-      "Iuliu Winkler"
+      "2026/3034(RSP)"
      ],
      "docs": []
     },
     {
-     "id": "D-33",
+     "id": "D-47",
      "kind": "debate",
-     "title": "Acuerdo de Protección de las Inversiones entre la Unión Europea e Indonesia",
-     "order": 46.0,
-     "time": "09:00",
+     "title": "Deliberaciones de la Comisión de Peticiones durante el año 2025",
+     "order": 57.0,
+     "time": "10:15",
      "end": "11:50",
      "slot": "Debate",
-     "type": "Recomendación",
-     "symbol": "***",
+     "long": "Informe sobre el resultado de las deliberaciones de la Comisión de Peticiones durante el año 2025",
+     "type": "Informe",
      "refs": [
-      "2026/0185(NLE)"
+      "2026/2072(INI)"
      ],
-     "com": "COM(2026)0343",
+     "docs": [
+      "A10-0328/2026"
+     ],
      "orgs": [
-      "INTA"
+      "PETI"
      ],
      "people": [
-      "Iuliu Winkler"
+      "Nils Ušakovs"
+     ]
+    },
+    {
+     "id": "V-101",
+     "kind": "vote",
+     "title": "Represión de la libertad de prensa y la libertad de expresión en Túnez, en particular los casos de Sonia Dahmani, Zied el-Heni, Mourad Zghidi, Borhen Bsaies y Mohamed Yousfi",
+     "order": 58.0,
+     "time": "12:00",
+     "end": "14:00",
+     "slot": "TURNO DE VOTACIONES",
+     "type": "Propuestas de Resolución",
+     "refs": [
+      "2026/3030(RSP)"
+     ],
+     "docs": []
+    },
+    {
+     "id": "V-100",
+     "kind": "vote",
+     "title": "Ataques contra iglesias en Cisjordania y violaciones de la libertad de religión por parte de colonos israelíes",
+     "order": 59.0,
+     "time": "12:00",
+     "end": "14:00",
+     "slot": "TURNO DE VOTACIONES",
+     "type": "Propuestas de Resolución",
+     "refs": [
+      "2026/3031(RSP)"
+     ],
+     "docs": []
+    },
+    {
+     "id": "V-102",
+     "kind": "vote",
+     "title": "Persistencia de la restricción de los derechos de las mujeres e institucionalización del matrimonio infantil en Afganistán mediante la aplicación del Decreto n.º 18",
+     "order": 60.0,
+     "time": "12:00",
+     "end": "14:00",
+     "slot": "TURNO DE VOTACIONES",
+     "type": "Propuestas de Resolución",
+     "refs": [
+      "2026/3032(RSP)"
      ],
      "docs": []
     },
@@ -3275,10 +3408,11 @@
      "id": "V-35",
      "kind": "vote",
      "title": "Acuerdo sobre Comercio Digital entre la Unión Europea y la República de Corea",
-     "order": 47.0,
+     "order": 61.0,
      "time": "12:00",
      "end": "14:00",
      "slot": "TURNO DE VOTACIONES",
+     "long": "Recomendación sobre el proyecto de Decisión del Consejo relativa a la celebración del Acuerdo sobre Comercio Digital entre la Unión Europea y la República de Corea",
      "type": "Recomendación",
      "symbol": "***",
      "refs": [
@@ -3299,10 +3433,11 @@
      "id": "V-74",
      "kind": "vote",
      "title": "Acuerdo sobre Comercio Digital entre la Unión Europea y la República de Corea (Resolución)",
-     "order": 48.0,
+     "order": 62.0,
      "time": "12:00",
      "end": "14:00",
      "slot": "TURNO DE VOTACIONES",
+     "long": "Informe que contiene una propuesta de Resolución no legislativa sobre el proyecto de Decisión del Consejo relativa a la celebración del Acuerdo sobre Comercio Digital entre la Unión Europea y la República de Corea",
      "type": "Informe",
      "refs": [
       "2025/0273M(NLE)"
@@ -3318,24 +3453,58 @@
      ]
     },
     {
-     "id": "V-44",
+     "id": "V-60",
      "kind": "vote",
-     "title": "Necesidad de reforzar la posición de las personas mayores en la Unión Europea haciendo frente a los retos a los que se enfrentan a la hora de acceder a las prestaciones relacionadas con la edad en todos los Estados miembros",
-     "order": 49.0,
+     "title": "Futura revisión del Reglamento sobre la Fiscalía Europea",
+     "order": 63.0,
      "time": "12:00",
      "end": "14:00",
      "slot": "TURNO DE VOTACIONES",
-     "type": "Propuestas de Resolución",
+     "long": "Informe con recomendaciones destinadas a la Comisión sobre la futura revisión del Reglamento (UE) 2017/1939 del Consejo, de 12 de octubre de 2017, por el que se establece una cooperación reforzada para la creación de la Fiscalía Europea",
+     "type": "Informe",
      "refs": [
-      "2026/2788(RSP)"
+      "2026/2125(INL)"
      ],
-     "docs": []
+     "docs": [
+      "A10-0317/2026"
+     ],
+     "orgs": [
+      "CONT",
+      "LIBE"
+     ],
+     "people": [
+      "Gilles Boyer",
+      "Raquel García Hermida-Van Der Walle"
+     ]
+    },
+    {
+     "id": "V-47",
+     "kind": "vote",
+     "title": "Deliberaciones de la Comisión de Peticiones durante el año 2025",
+     "order": 64.0,
+     "time": "12:00",
+     "end": "14:00",
+     "slot": "TURNO DE VOTACIONES",
+     "long": "Informe sobre el resultado de las deliberaciones de la Comisión de Peticiones durante el año 2025",
+     "type": "Informe",
+     "refs": [
+      "2026/2072(INI)"
+     ],
+     "docs": [
+      "A10-0328/2026"
+     ],
+     "orgs": [
+      "PETI"
+     ],
+     "people": [
+      "Nils Ušakovs"
+     ]
     },
     {
      "id": "V-24",
      "kind": "vote",
      "title": "Relaciones políticas estratégicas con Australia: potencial para unos vínculos más estrechos ante un orden internacional volátil",
-     "order": 50.0,
+     "order": 65.0,
      "time": "12:00",
      "end": "14:00",
      "slot": "TURNO DE VOTACIONES",
@@ -3355,38 +3524,64 @@
      ]
     },
     {
-     "id": "V-13",
+     "id": "V-59",
      "kind": "vote",
-     "title": "Textos cuyo debate haya concluido",
-     "order": 51.0,
+     "title": "Robótica en Europa: de la investigación y la innovación a la implantación industrial",
+     "order": 66.0,
      "time": "12:00",
      "end": "14:00",
      "slot": "TURNO DE VOTACIONES",
-     "docs": []
+     "type": "Propuestas de Resolución",
+     "refs": [
+      "2026/2911(RSP)"
+     ],
+     "docs": [
+      "B10-0548/2026"
+     ]
     },
     {
-     "id": "D-14",
+     "id": "V-44",
+     "kind": "vote",
+     "title": "Necesidad de reforzar la posición de las personas mayores en la Unión Europea haciendo frente a los retos a los que se enfrentan a la hora de acceder a las prestaciones relacionadas con la edad en todos los Estados miembros",
+     "order": 67.0,
+     "time": "12:00",
+     "end": "14:00",
+     "slot": "TURNO DE VOTACIONES",
+     "type": "Propuestas de Resolución",
+     "refs": [
+      "2026/2788(RSP)"
+     ],
+     "docs": [
+      "B10-0549/2026"
+     ]
+    },
+    {
+     "id": "D-97",
      "kind": "debate",
-     "title": "Interpelaciones mayores (artículo 145 del Reglamento interno)",
-     "order": 52.0,
+     "title": "Respuesta de la Unión al VIH/sida: hacia un nuevo plan de acción de la UE",
+     "order": 68.0,
      "time": "15:00",
      "end": "16:00",
-     "slot": "Debates",
+     "slot": "Debate",
+     "type": "Declaración de la Comisión",
+     "refs": [
+      "2026/3027(RSP)"
+     ],
      "docs": []
     },
     {
      "id": "D-15",
      "kind": "debate",
      "title": "Explicaciones de voto",
-     "order": 53.0,
+     "order": 69.0,
      "time": "15:00",
      "end": "16:00",
-     "slot": "Debates",
+     "slot": "Debate",
      "docs": []
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "place": "Estrasburgo",
    "final": false
   },

@@ -672,7 +672,19 @@
   }
  ],
  "scheduled": [],
- "council_docs": [],
+ "council_docs": [
+  {
+   "id": "ST-16770-2026-INIT",
+   "code": "ST 16770/26",
+   "date": "2026-12-11",
+   "title": "Regulation (EU) 2026/1818 of the European Parliament and of the Council of 17 June 2026 on the welfare of dogs and cats and their traceability",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16770-2026-INIT/en/pdf",
+   "kind": "document",
+   "body": "Consejo",
+   "step": null,
+   "meeting_date": null
+  }
+ ],
  "followed": false,
  "follow_url": "",
  "tags": [],

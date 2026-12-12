@@ -530,6 +530,17 @@
    "body": "Consejo",
    "step": null,
    "meeting_date": null
+  },
+  {
+   "id": "ST-16354-2026-INIT",
+   "code": "ST 16354/26",
+   "date": "2026-12-11",
+   "title": "AOB item for the meeting of the General Affairs Council on 15 December 2026 Omnibus simplification packages: progress report - Information from the Presidency",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16354-2026-INIT/en/pdf",
+   "kind": "document",
+   "body": "Consejo",
+   "step": "Informe de situación",
+   "meeting_date": null
   }
  ],
  "tags": [],

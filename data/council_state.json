@@ -212,7 +212,9 @@
    "url": "https://data.consilium.europa.eu/doc/document/ST-15727-2026-REV-2/en/pdf",
    "date": "2026-11-19",
    "step": "Orientación general",
-   "refs": [],
+   "refs": [
+    "2026/0325(COD)"
+   ],
    "read": true,
    "meeting_date": "2026-11-20",
    "doc_numbers": [
@@ -247,7 +249,9 @@
    "url": "https://data.consilium.europa.eu/doc/document/CM-4911-2026-REV-1/en/pdf",
    "date": "2026-11-16",
    "step": "Orientación general",
-   "refs": [],
+   "refs": [
+    "2026/0325(COD)"
+   ],
    "read": true,
    "meeting_date": "2026-11-18",
    "doc_numbers": [
@@ -284,7 +288,8 @@
    "date": "2026-11-16",
    "step": "Orientación general",
    "refs": [
-    "2025/0406(COD)"
+    "2025/0406(COD)",
+    "2026/0325(COD)"
    ],
    "read": true,
    "meeting_date": "2026-11-18",
@@ -322,7 +327,9 @@
    "url": "https://data.consilium.europa.eu/doc/document/ST-15727-2026-REV-1/en/pdf",
    "date": "2026-11-16",
    "step": "Orientación general",
-   "refs": [],
+   "refs": [
+    "2026/0325(COD)"
+   ],
    "read": true,
    "meeting_date": "2026-11-18",
    "doc_numbers": [
@@ -357,7 +364,9 @@
    "url": "https://data.consilium.europa.eu/doc/document/CM-4911-2026-INIT/en/pdf",
    "date": "2026-11-13",
    "step": "Orientación general",
-   "refs": [],
+   "refs": [
+    "2026/0325(COD)"
+   ],
    "read": true,
    "meeting_date": "2026-11-18",
    "doc_numbers": [
@@ -9931,6 +9940,194 @@
     "17013/26"
    ],
    "cm_clean": true
+  },
+  "ST-16354-2026-INIT": {
+   "id": "ST-16354-2026-INIT",
+   "code": "ST 16354/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "AOB item for the meeting of the General Affairs Council on 15 December 2026 Omnibus simplification packages: progress report - Information from the Presidency",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16354-2026-INIT/en/pdf",
+   "date": "2026-12-11",
+   "step": "Informe de situación",
+   "refs": [
+    "2025/0360(COD)",
+    "2025/0391(COD)",
+    "2025/0393(COD)",
+    "2025/0394(COD)",
+    "2025/0395(COD)",
+    "2025/0396(COD)",
+    "2025/0397(COD)",
+    "2025/0409(COD)",
+    "2025/0410(COD)",
+    "2025/0422(COD)",
+    "2025/0424(COD)",
+    "2026/0163(CNS)",
+    "2026/0169(COD)"
+   ],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-15983-2026-INIT": {
+   "id": "ST-15983-2026-INIT",
+   "code": "ST 15983/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Regulation (EU) 2016/2031 of the European Parliament of the Council of 26 October 2016 on protective measures against pests of plants, amending Regulations (EU) No 228/2013, (EU) No 652/2014 and (EU) No 1143/2014 of the European Parliament and of the Council and repealing Council Directives 69/464/EEC, 74/647/EEC, 93/85/EEC, 98/57/EC, 2000/29/EC, 2006/91/EC and 2007/33/EC",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-15983-2026-INIT/en/pdf",
+   "date": "2026-12-11",
+   "step": null,
+   "refs": [
+    "2013/0141(COD)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2013/0141(COD)": "Regulation (EU) 2016/2031 of the European Parliament of the Council of 26 October 2016 on protective measures against pests of plants, amending Regulations (EU) No 228/2013, (EU) No 652/2014 and (EU) No 1143/2014 of the European Parliament and of the Council and repealing Council Directives 69/464/EEC, 74/647/EEC, 93/85/EEC, 98/57/EC, 2000/29/EC, 2006/91/EC and 2007/33/EC (Official Journal of the "
+   }
+  },
+  "ST-16770-2026-INIT": {
+   "id": "ST-16770-2026-INIT",
+   "code": "ST 16770/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Regulation (EU) 2026/1818 of the European Parliament and of the Council of 17 June 2026 on the welfare of dogs and cats and their traceability",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16770-2026-INIT/en/pdf",
+   "date": "2026-12-11",
+   "step": null,
+   "refs": [
+    "2023/0447(COD)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2023/0447(COD)": "Regulation (EU) 2026/1818 of the European Parliament and of the Council of 17 June 2026 on the welfare of dogs and cats and their traceability (Official Journal of the European Union L, 2026/1818, 10 August 2026)"
+   }
+  },
+  "ST-17051-2026-INIT": {
+   "id": "ST-17051-2026-INIT",
+   "code": "ST 17051/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "AOB for the meeting of the Agriculture and Fisheries Council of 14 December 2026 Accelerating and reinforcing research and innovation for fisheries - Information from the Netherlands, Belgium, Bulgaria, Estonia, Finland, Germany, Portugal and Spain, supported by France",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17051-2026-INIT/en/pdf",
+   "date": "2026-12-11",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-17051-2026-REV-1": {
+   "id": "ST-17051-2026-REV-1",
+   "code": "ST 17051/26 REV 1",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "AOB for the meeting of the Agriculture and Fisheries Council of 14 December 2026 Accelerating and reinforcing research and innovation for fisheries - Information from the Netherlands, Belgium, Bulgaria, Estonia, Finland, France, Germany, Portugal and Spain",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17051-2026-REV-1/en/pdf",
+   "date": "2026-12-11",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-17145-2026-INIT": {
+   "id": "ST-17145-2026-INIT",
+   "code": "ST 17145/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Signed Agreed Record of Fisheries Consultations between the European Union, Norway and the United Kingdom for 2027 (10 December 2026).",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17145-2026-INIT/en/pdf",
+   "date": "2026-12-11",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-17151-2026-INIT": {
+   "id": "ST-17151-2026-INIT",
+   "code": "ST 17151/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Information on the signing of the Sustainable Fisheries Partnership Agreement between the European Union and the Republic of Mauritius and of the Protocol on the implementation of the Sustainable Fisheries Partnership Agreement between the European Union and the Republic of Mauritius (2026-2030)",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17151-2026-INIT/en/pdf",
+   "date": "2026-12-11",
+   "step": null,
+   "refs": [
+    "2026/0310(NLE)"
+   ],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-17153-2026-INIT": {
+   "id": "ST-17153-2026-INIT",
+   "code": "ST 17153/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Signed Agreed Record of Fisheries consultations between the European Union and Norway for 2027",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17153-2026-INIT/en/pdf",
+   "date": "2026-12-11",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-17157-2026-INIT": {
+   "id": "ST-17157-2026-INIT",
+   "code": "ST 17157/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Signed Agreed Record of conclusions of Fisheries Consultations between the European Union and Norway on the Fisheries arrangements in Skagerrak and Kattegat for 2027",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17157-2026-INIT/en/pdf",
+   "date": "2026-12-11",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-17158-2026-INIT": {
+   "id": "ST-17158-2026-INIT",
+   "code": "ST 17158/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Protocol of Fisheries Consultations between the European Union, on behalf of Sweden, and Norway for 2027",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17158-2026-INIT/en/pdf",
+   "date": "2026-12-11",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-14550-2026-INIT": {
+   "id": "ST-14550-2026-INIT",
+   "code": "ST 14550/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Directive (EU) 2026/805 of the European Parliament and of the Council of 30 March 2026 amending Directive 2000/60/EC establishing a framework for Community action in the field of water policy, Directive 2006/118/EC on the protection of groundwater against pollution and deterioration and Directive 2008/105/EC on environmental quality standards in the field of water policy",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-14550-2026-INIT/en/pdf",
+   "date": "2026-12-11",
+   "step": null,
+   "refs": [
+    "2022/0344(COD)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2022/0344(COD)": "Directive (EU) 2026/805 of the European Parliament and of the Council of 30 March 2026 amending Directive 2000/60/EC establishing a framework for Community action in the field of water policy, Directive 2006/118/EC on the protection of groundwater against pollution and deterioration and Directive 2008/105/EC on environmental quality standards in the field of water policy (Official Journal of the E"
+   }
+  },
+  "ST-15801-2026-INIT": {
+   "id": "ST-15801-2026-INIT",
+   "code": "ST 15801/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulation (EU) 2024/1787 on the reduction of methane emissions in the energy sector as regards the postponement of certain obligations - Analysis of the final compromise text with a view to agreement",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-15801-2026-INIT/en/pdf",
+   "date": "2026-11-19",
+   "step": "Texto final de compromiso (acuerdo con el PE)",
+   "refs": [
+    "2026/0325(COD)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2026/0325(COD)": "REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulation (EU) 2024/1787 on the reduction of methane emissions in the energy sector as regards the postponement of certain obligations"
+   }
   }
  },
  "first_run_done": true,

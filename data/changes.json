@@ -2968,5 +2968,71 @@
   "importance": "low",
   "seen": "2026-12-11",
   "file_id": "2026-0260"
+ },
+ {
+  "id": "b22d4c6eb636",
+  "date": "2026-12-11",
+  "ref": "2025/0394(COD)",
+  "kind": "council_doc",
+  "text": "Consejo: Informe de situación — ST 16354/26",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-16354-2026-INIT/en/pdf",
+  "importance": "normal",
+  "seen": "2026-12-12",
+  "file_id": "2025-0394"
+ },
+ {
+  "id": "f14cece0866a",
+  "date": "2026-12-11",
+  "ref": "2025/0409(COD)",
+  "kind": "council_doc",
+  "text": "Consejo: Informe de situación — ST 16354/26",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-16354-2026-INIT/en/pdf",
+  "importance": "normal",
+  "seen": "2026-12-12",
+  "file_id": "2025-0409"
+ },
+ {
+  "id": "236a057a284c",
+  "date": "2026-12-11",
+  "ref": "2022/0344(COD)",
+  "kind": "council_doc",
+  "text": "Documento del Consejo: Directive (EU) 2026/805 of the European Parliament and of the Council of 30 March 2026 amending Directive 2000/60/EC establishing a framewor — ST 14550/26",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-14550-2026-INIT/en/pdf",
+  "importance": "low",
+  "seen": "2026-12-12",
+  "file_id": "2022-0344"
+ },
+ {
+  "id": "745bcd5122a2",
+  "date": "2026-12-11",
+  "ref": "2025/0410(COD)",
+  "kind": "council_doc",
+  "text": "Consejo: Informe de situación — ST 16354/26",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-16354-2026-INIT/en/pdf",
+  "importance": "normal",
+  "seen": "2026-12-12",
+  "file_id": "2025-0410"
+ },
+ {
+  "id": "744542065701",
+  "date": "2026-12-11",
+  "ref": "2026/0310(NLE)",
+  "kind": "council_doc",
+  "text": "Documento del Consejo: Information on the signing of the Sustainable Fisheries Partnership Agreement between the European Union and the Republic of Mauritius and o — ST 17151/26",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-17151-2026-INIT/en/pdf",
+  "importance": "low",
+  "seen": "2026-12-12",
+  "file_id": "2026-0310"
+ },
+ {
+  "id": "5abc01778823",
+  "date": "2026-12-11",
+  "ref": "2023/0447(COD)",
+  "kind": "council_doc",
+  "text": "Documento del Consejo: Regulation (EU) 2026/1818 of the European Parliament and of the Council of 17 June 2026 on the welfare of dogs and cats and their traceabili — ST 16770/26",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-16770-2026-INIT/en/pdf",
+  "importance": "low",
+  "seen": "2026-12-12",
+  "file_id": "2023-0447"
  }
 ]
