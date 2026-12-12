@@ -3034,5 +3034,27 @@
   "importance": "low",
   "seen": "2026-12-12",
   "file_id": "2023-0447"
+ },
+ {
+  "id": "0c42718d0f0c",
+  "date": "2026-12-08",
+  "ref": "2025/0394(COD)",
+  "kind": "event",
+  "text": "2026-12-08: Presentado al Pleno (9 documentos)",
+  "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-113-113_EN.pdf",
+  "importance": "low",
+  "seen": "2026-12-12",
+  "file_id": "2025-0394"
+ },
+ {
+  "id": "0d0acde8ee44",
+  "date": "2026-12-08",
+  "ref": "2025/0394(COD)",
+  "kind": "doc",
+  "text": "Nuevo documento: Enmiendas al Pleno 96-96 (informe A10-0329/2026)",
+  "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-096-096_EN.pdf",
+  "importance": "low",
+  "seen": "2026-12-12",
+  "file_id": "2025-0394"
  }
 ]

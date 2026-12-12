@@ -271,7 +271,7 @@
   {
    "date": "2026-12-08",
    "type": "TABLING_PLENARY",
-   "title": "Presentado al Pleno (8 documentos)",
+   "title": "Presentado al Pleno (9 documentos)",
    "docs": [
     {
      "id": "A-10-2026-0329-AM-113-113",
@@ -284,6 +284,13 @@
      "id": "A-10-2026-0329-AM-112-112",
      "title": "Enmiendas al Pleno 112-112 (informe A10-0329/2026)",
      "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-112-112_EN.pdf",
+     "kind": "plenary_amendments",
+     "amendments": 1
+    },
+    {
+     "id": "A-10-2026-0329-AM-096-096",
+     "title": "Enmiendas al Pleno 96-96 (informe A10-0329/2026)",
+     "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-096-096_EN.pdf",
      "kind": "plenary_amendments",
      "amendments": 1
     },
@@ -406,6 +413,14 @@
    "date": "2026-12-08"
   },
   {
+   "id": "A-10-2026-0329-AM-096-096",
+   "title": "Enmiendas al Pleno 96-96 (informe A10-0329/2026)",
+   "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-096-096_EN.pdf",
+   "kind": "plenary_amendments",
+   "amendments": 1,
+   "date": "2026-12-08"
+  },
+  {
    "id": "A-10-2026-0329-AM-095-097",
    "title": "Enmiendas al Pleno 95-97 (informe A10-0329/2026)",
    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-095-097_EN.pdf",
@@ -463,7 +478,7 @@
   }
  ],
  "amendments": {
-  "plenary": 108,
+  "plenary": 109,
   "committee_documents": 2
  },
  "ep_scheduled": [
