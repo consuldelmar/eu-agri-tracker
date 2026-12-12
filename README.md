@@ -54,6 +54,16 @@ Puedes lanzarlo a mano en **Actions → Update tracker → Run workflow**.
 Los correos van a la dirección de notificaciones de tu cuenta de GitHub
 (Settings → Notifications → Default notifications email). Puedes poner ahí el correo del trabajo.
 
+## Resumen para El Parte
+
+Cada ejecución publica además un resumen corto (unos pocos KB) de lo que ha cambiado en los últimos 4 días
+(lo importante y lo normal, sin trámites menores) y de las reuniones de los próximos 14 días:
+
+- `https://consuldelmar.github.io/eu-agri-tracker/parte.md` (texto, para leerlo con una búsqueda web)
+- `https://consuldelmar.github.io/eu-agri-tracker/data/parte.json` (los mismos datos en JSON)
+
+El Parte lo lee cada mañana antes del barrido institucional. Lo genera `tracker/parte.py`.
+
 ## Ajustes (`config.yml`)
 
 Se editan en GitHub con el lápiz y **Commit changes**:

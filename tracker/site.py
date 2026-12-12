@@ -79,6 +79,13 @@ def build(records: dict, calendar: list, changes_log: list, council: dict, cfg: 
     _write("plenary/index.json", index)
     for sid, sess in full.items():
         _write(f"plenary/{sid}.json", sess)
+    try:   # short feed for El Parte; never let it break the site
+        from . import parte
+        owner, _, name = repo.partition("/")
+        url = f"https://{owner.lower()}.github.io/{name}/" if name else ""
+        parte.write(OUT, records, calendar, changes_log, url)
+    except Exception as exc:  # noqa: BLE001
+        print(f"parte feed skipped: {exc}")
     _write("council.json", {
         "docs": sorted((d for d in council.get("docs", {}).values() if d.get("refs")),
                        key=lambda d: d.get("date") or "", reverse=True)[:300],
