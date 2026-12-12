@@ -42,9 +42,29 @@ def change(ref: str, kind: str, text: str, url: str = "", date: str | None = Non
             "text": text, "url": url, "importance": importance}
 
 
-def _people(rec: dict, role: str) -> set[str]:
-    return {f"{p.get('name')} ({p.get('group') or '?'}, {p.get('committee') or '?'})"
+def _known_group(g) -> bool:
+    return bool(g) and g not in ("?", "None")
+
+
+def _people(rec: dict, role: str) -> dict[tuple, dict]:
+    """People in a role, keyed by who they are and for which committee (not by political group:
+    the Parliament's data sometimes drops the group for a day, which used to look like a change)."""
+    return {(str(p.get("id") or p.get("name")), p.get("committee") or ""): p
             for p in rec.get("people", []) if p.get("role") == role}
+
+
+def _who(p: dict) -> str:
+    g = p.get("group") if _known_group(p.get("group")) else "?"
+    return f"{p.get('name')} ({g}, {p.get('committee') or '?'})"
+
+
+def _carry_groups(old: dict, new: dict) -> None:
+    """Keep the last known political group when the new data comes without one."""
+    known = {str(p.get("id") or p.get("name")): p.get("group") for p in old.get("people", [])
+             if _known_group(p.get("group"))}
+    for p in new.get("people", []):
+        if not _known_group(p.get("group")) and known.get(str(p.get("id") or p.get("name"))):
+            p["group"] = known[str(p.get("id") or p.get("name"))]
 
 
 def _event_key(e: dict) -> str:
@@ -97,12 +117,19 @@ def diff_record(old: dict | None, new: dict) -> list[dict]:
                               date=d.get("date"), importance="low"))
 
     # People
+    _carry_groups(old, new)
     for role, label, imp in (("rapporteur", "Ponente", "high"), ("shadow", "Ponente alternativo", "normal"),
                              ("opinion_rapporteur", "Ponente de opinión", "normal")):
-        for p in sorted(_people(new, role) - _people(old, role)):
-            out.append(change(ref, "people", f"{label}: {p}", importance=imp))
-        for p in sorted(_people(old, role) - _people(new, role)):
-            out.append(change(ref, "people", f"Ya no figura como {label.lower()}: {p}", importance="normal"))
+        pn, po = _people(new, role), _people(old, role)
+        for k in sorted(pn.keys() - po.keys()):
+            out.append(change(ref, "people", f"{label}: {_who(pn[k])}", importance=imp))
+        for k in sorted(po.keys() - pn.keys()):
+            out.append(change(ref, "people", f"Ya no figura como {label.lower()}: {_who(po[k])}", importance="normal"))
+        for k in sorted(pn.keys() & po.keys()):
+            g_new, g_old = pn[k].get("group"), po[k].get("group")
+            if _known_group(g_new) and _known_group(g_old) and g_new != g_old:
+                out.append(change(ref, "people", f"{label} cambia de grupo: {pn[k].get('name')} ({g_old} → {g_new})",
+                                  importance="low"))
 
     # Dates announced on an agenda (plenary, committee, Council)
     old_sched = {s.get("id") for s in old.get("scheduled", [])}

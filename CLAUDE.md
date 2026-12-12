@@ -50,8 +50,9 @@ Léelas antes de tocar nada. El README explica qué hace la web; aquí están la
 
 ## Problemas conocidos
 
-- A veces el grupo político de un ponente sale como «?» y luego vuelve: genera cambios «Ya no figura /
-  Ponente alternativo» falsos. `parte.py` los filtra; las notificaciones todavía no.
+- Los datos del PE a veces llegan sin el grupo político de un ponente. Arreglado (12/12/2026): `changes.py`
+  compara a los ponentes por persona y comisión, no por grupo, y conserva el último grupo conocido; un
+  cambio real de grupo sale como trámite menor («cambia de grupo»).
 
 ## Cómo probar
 
