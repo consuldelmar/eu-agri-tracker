@@ -10128,6 +10128,45 @@
    "ref_titles": {
     "2026/0325(COD)": "REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulation (EU) 2024/1787 on the reduction of methane emissions in the energy sector as regards the postponement of certain obligations"
    }
+  },
+  "ST-17188-2026-INIT": {
+   "id": "ST-17188-2026-INIT",
+   "code": "ST 17188/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Signed Agreed Record of Fisheries Consultations between the European Union and Norway on Norwegian Spring Spawning (Atlanto-Scandian) Herring and Blue Whiting for 2027 - 11 December 2026",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17188-2026-INIT/en/pdf",
+   "date": "2026-12-12",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-17189-2026-INIT": {
+   "id": "ST-17189-2026-INIT",
+   "code": "ST 17189/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "EU-UK consultations on king scallops - Signed Written Record",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17189-2026-INIT/en/pdf",
+   "date": "2026-12-12",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-17190-2026-INIT": {
+   "id": "ST-17190-2026-INIT",
+   "code": "ST 17190/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "EU-UK consultations on edible crab - Signed Written Record",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17190-2026-INIT/en/pdf",
+   "date": "2026-12-12",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
   }
  },
  "first_run_done": true,
