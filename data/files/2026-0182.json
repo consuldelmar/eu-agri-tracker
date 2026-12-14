@@ -180,12 +180,23 @@
  },
  "ep_scheduled": [
   {
-   "id": "ep-pl-MTG-PL-2026-12-17-OJ-ITM-D-34",
-   "date": "2026-12-17",
+   "id": "ep-pl-MTG-PL-2026-12-15-OJ-ITM-D-34",
+   "date": "2026-12-15",
    "source": "ep",
    "body": "Pleno del PE",
    "title": "Debate (punto D-34)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-17_ES.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-15_ES.html",
+   "refs": [
+    "2026/0182(NLE)"
+   ]
+  },
+  {
+   "id": "ep-pl-MTG-PL-2026-12-16-OJ-ITM-V-34",
+   "date": "2026-12-16",
+   "source": "ep",
+   "body": "Pleno del PE",
+   "title": "Votación (punto V-34)",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-16_ES.html",
    "refs": [
     "2026/0182(NLE)"
    ]
@@ -211,21 +222,37 @@
    "source": "ep"
   },
   {
-   "id": "ep-pl-MTG-PL-2026-12-17-OJ-ITM-D-34",
-   "date": "2026-12-17",
+   "id": "ep-pl-MTG-PL-2026-12-15-OJ-ITM-D-34",
+   "date": "2026-12-15",
    "body": "Pleno del PE",
    "title": "Debate (punto D-34)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-17_ES.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-15_ES.html",
+   "source": "ep"
+  },
+  {
+   "id": "ep-pl-MTG-PL-2026-12-16-OJ-ITM-V-34",
+   "date": "2026-12-16",
+   "body": "Pleno del PE",
+   "title": "Votación (punto V-34)",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-16_ES.html",
    "source": "ep"
   }
  ],
  "scheduled": [
   {
-   "id": "ep-pl-MTG-PL-2026-12-17-OJ-ITM-D-34",
-   "date": "2026-12-17",
+   "id": "ep-pl-MTG-PL-2026-12-15-OJ-ITM-D-34",
+   "date": "2026-12-15",
    "body": "Pleno del PE",
    "title": "Debate (punto D-34)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-17_ES.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-15_ES.html",
+   "source": "ep"
+  },
+  {
+   "id": "ep-pl-MTG-PL-2026-12-16-OJ-ITM-V-34",
+   "date": "2026-12-16",
+   "body": "Pleno del PE",
+   "title": "Votación (punto V-34)",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-16_ES.html",
    "source": "ep"
   }
  ],
@@ -262,7 +289,7 @@
   "hint": "La comisión del PE prepara y vota su informe",
   "next_label": "Pleno del PE",
   "next_date": {
-   "date": "2026-12-17",
+   "date": "2026-12-15",
    "body": "Pleno del PE"
   }
  },

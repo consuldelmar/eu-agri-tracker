@@ -552,7 +552,8 @@
   "title": "Sesión plenaria",
   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-15_ES.html",
   "refs": [
-   "2025/0394(COD)"
+   "2025/0394(COD)",
+   "2026/0182(NLE)"
   ]
  },
  {
@@ -563,6 +564,7 @@
   "title": "Sesión plenaria",
   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-16_ES.html",
   "refs": [
+   "2026/0182(NLE)",
    "2026/0260(CNS)"
   ]
  },
@@ -573,9 +575,7 @@
   "body": "Pleno del PE (Estrasburgo)",
   "title": "Sesión plenaria",
   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-17_ES.html",
-  "refs": [
-   "2026/0182(NLE)"
-  ]
+  "refs": []
  },
  {
   "id": "ep-com-REGI-2026-12-03",

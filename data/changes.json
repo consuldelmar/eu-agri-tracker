@@ -3067,5 +3067,49 @@
   "importance": "low",
   "seen": "2026-12-14",
   "file_id": "2025-0394"
+ },
+ {
+  "id": "757effdcf836",
+  "date": "2026-12-08",
+  "ref": "2025/0394(COD)",
+  "kind": "event",
+  "text": "2026-12-08: Presentado al Pleno (10 documentos)",
+  "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-113-113_EN.pdf",
+  "importance": "low",
+  "seen": "2026-12-14",
+  "file_id": "2025-0394"
+ },
+ {
+  "id": "50647586a71d",
+  "date": "2026-12-08",
+  "ref": "2025/0394(COD)",
+  "kind": "doc",
+  "text": "Nuevo documento: Enmiendas al Pleno 87-89 (informe A10-0329/2026)",
+  "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-087-089_EN.pdf",
+  "importance": "low",
+  "seen": "2026-12-14",
+  "file_id": "2025-0394"
+ },
+ {
+  "id": "2702d17a9410",
+  "date": "2026-12-14",
+  "ref": "2026/0182(NLE)",
+  "kind": "scheduled",
+  "text": "Previsto: Pleno del PE, 2026-12-15 — Debate (punto D-34)",
+  "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-15_ES.html",
+  "importance": "high",
+  "seen": "2026-12-14",
+  "file_id": "2026-0182"
+ },
+ {
+  "id": "53893d722e5a",
+  "date": "2026-12-14",
+  "ref": "2026/0182(NLE)",
+  "kind": "scheduled",
+  "text": "Previsto: Pleno del PE, 2026-12-16 — Votación (punto V-34)",
+  "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-16_ES.html",
+  "importance": "high",
+  "seen": "2026-12-14",
+  "file_id": "2026-0182"
  }
 ]

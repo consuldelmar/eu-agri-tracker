@@ -5,7 +5,7 @@
   "source": "council",
   "body": "Consejo AGRIFISH",
   "title": "Agriculture and Fisheries Council",
-  "description": "Ministers will aim to reach a political agreement on the proposals on fishing opportunities in the Atlantic and the North Sea for 2027, and in some cases for 2028 and 2029, and on fishing opportunities in the Mediterranean and Black Seas for 2027. The Council will also discuss the topic of farm safety, most notably the findings of the SafeHabitus project.",
+  "description": "​On the first day of the&nbsp;Council, agriculture ministers&nbsp;discussed farm safety, health and wellbeing, focusing in particular on the findings of the SafeHabitus project.",
   "url": "https://www.consilium.europa.eu/en/meetings/agrifish/2026/12/14-15/",
   "refs": []
  },
@@ -47,6 +47,16 @@
   "title": "Agriculture and Fisheries Council",
   "description": "",
   "url": "https://www.consilium.europa.eu/en/meetings/agrifish/2027/06/21/",
+  "refs": []
+ },
+ {
+  "id": "council-agri-147843",
+  "date": "2026-12-14",
+  "source": "council",
+  "body": "Consejo AGRIFISH",
+  "title": "Agriculture and Fisheries Council",
+  "description": "​On the first day of the&nbsp;Council, agriculture ministers&nbsp;discussed farm safety, health and wellbeing, focusing in particular on the findings of the SafeHabitus project.",
+  "url": "https://www.consilium.europa.eu/en/meetings/agrifish/2026/12/14-15/",
   "refs": []
  },
  {
@@ -490,16 +500,6 @@
   "refs": []
  },
  {
-  "id": "council-agri-104762",
-  "date": "2023-07-17",
-  "source": "council",
-  "body": "Consejo AGRIFISH",
-  "title": "Informal meeting of agriculture and fisheries ministers",
-  "description": "",
-  "url": "https://www.consilium.europa.eu/en/meetings/agrifish/2023/07/17-18/",
-  "refs": []
- },
- {
   "id": "council-wp-agri-mpo_372122",
   "date": "2026-12-16",
   "source": "council",
@@ -907,26 +907,6 @@
   "title": "Grupo de trabajo: Animals And Veterinary Questions (Chief Veterinary Officers) (Suite 2/2)",
   "description": "",
   "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/11/wp-on-animals-and-veterinary-questions-chief-veterinary-officers-suite-22-(370800)/",
-  "refs": []
- },
- {
-  "id": "council-wp-agri-mpo_370768",
-  "date": "2026-11-05",
-  "source": "council",
-  "body": "Grupo de trabajo del Consejo",
-  "title": "Grupo de trabajo: Animals And Veterinary Questions (Chief Veterinary Officers) (Suite 1/2)",
-  "description": "",
-  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/11/wp-on-animals-and-veterinary-questions-chief-veterinary-officers-suite-12-(370768)/",
-  "refs": []
- },
- {
-  "id": "council-wp-agri-mpo_370770",
-  "date": "2026-11-05",
-  "source": "council",
-  "body": "Grupo de trabajo del Consejo",
-  "title": "Grupo de trabajo: Fisheries Policy",
-  "description": "",
-  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/11/wp-on-fisheries-policy-(370770)/",
   "refs": []
  },
  {

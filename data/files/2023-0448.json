@@ -202,15 +202,6 @@
    "since": "2024-10-17"
   },
   {
-   "id": "214839",
-   "name": "Emma YTTERELL",
-   "group": "Renew",
-   "country": "SE",
-   "role": "opinion_shadow",
-   "committee": "PECH",
-   "since": "2024-11-28"
-  },
-  {
    "id": "96675",
    "name": "Isabella LÖVIN",
    "group": "Verts/ALE",
@@ -237,19 +228,6 @@
    "type": "REFERRAL",
    "title": "Remitido a comisión",
    "docs": []
-  },
-  {
-   "date": "2025-01-29",
-   "type": "COMMITTEE_TABLING_OPINION",
-   "title": "Proyecto de opinión presentado en comisión",
-   "docs": [
-    {
-     "id": "PECH-PA-768036",
-     "title": "Proyecto de opinión PECH (768036)",
-     "url": "https://www.europarl.europa.eu/doceo/document/PECH-PA-768036_EN.pdf",
-     "kind": "draft_opinion"
-    }
-   ]
   },
   {
    "date": "2025-03-03",
@@ -328,13 +306,6 @@
   }
  ],
  "docs": [
-  {
-   "id": "PECH-PA-768036",
-   "title": "Proyecto de opinión PECH (768036)",
-   "url": "https://www.europarl.europa.eu/doceo/document/PECH-PA-768036_EN.pdf",
-   "kind": "draft_opinion",
-   "date": "2025-01-29"
-  },
   {
    "id": "CJ48-PR-770070",
    "title": "CJ48-PR-770070",
