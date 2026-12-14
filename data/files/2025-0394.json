@@ -176,7 +176,7 @@
   }
  ],
  "started": "2026-02-09",
- "last_activity": "2026-12-11",
+ "last_activity": "2026-12-13",
  "events": [
   {
    "date": "2026-02-09",
@@ -339,7 +339,7 @@
    ]
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-13",
    "type": "TABLING_PLENARY",
    "title": "Presentado al Pleno",
    "docs": [
@@ -474,7 +474,7 @@
    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-001-085_EN.pdf",
    "kind": "plenary_amendments",
    "amendments": 85,
-   "date": "2026-12-11"
+   "date": "2026-12-13"
   }
  ],
  "amendments": {
