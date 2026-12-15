@@ -127,6 +127,42 @@
    "since": "2026-10-16"
   },
   {
+   "id": "112747",
+   "name": "Romana JERKOVIĆ",
+   "group": "S&D",
+   "country": "HR",
+   "role": "opinion_shadow",
+   "committee": "ENVI",
+   "since": "2026-12-10"
+  },
+  {
+   "id": "197691",
+   "name": "Mathilde ANDROUËT",
+   "group": "PfE",
+   "country": "FR",
+   "role": "opinion_shadow",
+   "committee": "ENVI",
+   "since": "2026-12-11"
+  },
+  {
+   "id": "257020",
+   "name": "Stine BOSSE",
+   "group": "Renew",
+   "country": "DK",
+   "role": "opinion_shadow",
+   "committee": "ENVI",
+   "since": "2026-11-26"
+  },
+  {
+   "id": "97236",
+   "name": "Marie TOUSSAINT",
+   "group": "Verts/ALE",
+   "country": "FR",
+   "role": "opinion_shadow",
+   "committee": "ENVI",
+   "since": "2026-12-10"
+  },
+  {
    "id": "257023",
    "name": "Per CLAUSEN",
    "group": "The Left",

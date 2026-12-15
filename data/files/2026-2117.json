@@ -91,7 +91,7 @@
   }
  ],
  "started": "2026-09-17",
- "last_activity": "2026-10-20",
+ "last_activity": "2026-12-14",
  "events": [
   {
    "date": "2026-09-17",
@@ -111,6 +111,25 @@
      "kind": "draft_report"
     }
    ]
+  },
+  {
+   "date": "2026-12-14",
+   "type": "COMMITTEE_TABLING_AMENDMENT",
+   "title": "Enmiendas presentadas en comisión (2 documentos)",
+   "docs": [
+    {
+     "id": "REGI-AM-799678",
+     "title": "Enmiendas en comisión REGI (799678)",
+     "url": "https://www.europarl.europa.eu/doceo/document/REGI-AM-799678_EN.pdf",
+     "kind": "committee_amendments"
+    },
+    {
+     "id": "REGI-AM-799717",
+     "title": "Enmiendas en comisión REGI (799717)",
+     "url": "https://www.europarl.europa.eu/doceo/document/REGI-AM-799717_EN.pdf",
+     "kind": "committee_amendments"
+    }
+   ]
   }
  ],
  "docs": [
@@ -120,11 +139,25 @@
    "url": "https://www.europarl.europa.eu/doceo/document/REGI-PR-796160_EN.pdf",
    "kind": "draft_report",
    "date": "2026-10-20"
+  },
+  {
+   "id": "REGI-AM-799678",
+   "title": "Enmiendas en comisión REGI (799678)",
+   "url": "https://www.europarl.europa.eu/doceo/document/REGI-AM-799678_EN.pdf",
+   "kind": "committee_amendments",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "REGI-AM-799717",
+   "title": "Enmiendas en comisión REGI (799717)",
+   "url": "https://www.europarl.europa.eu/doceo/document/REGI-AM-799717_EN.pdf",
+   "kind": "committee_amendments",
+   "date": "2026-12-14"
   }
  ],
  "amendments": {
   "plenary": 0,
-  "committee_documents": 0
+  "committee_documents": 2
  },
  "ep_scheduled": [],
  "links": {

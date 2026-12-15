@@ -4,7 +4,7 @@
  "type": "COD",
  "title": "Establecimiento de las condiciones para la ejecución de la ayuda de la Unión destinada a la política pesquera común, al Pacto Europeo por el Océano y a la política marítima y de acuicultura de la Unión como parte del Fondo de Colaboración Nacional y Regional establecido en el Reglamento (UE) [Fondo de Colaboración Nacional y Regional] para el período 2028-2034",
  "title_en": "Establishing the conditions for the implementation of the Union support to the Common Fisheries Policy, to the European Ocean Pact and of the Union’s maritime and aquaculture policy as part of the National and Regional Partnership Fund set out in Regulation (EU) […] [NRP Fund] for the period from 2028 to 2034",
- "stage": "Proyecto de informe presentado en comisión",
+ "stage": "Informe aprobado en comisión",
  "ongoing": true,
  "committees": [
   {
@@ -212,7 +212,7 @@
   }
  ],
  "started": "2025-10-23",
- "last_activity": "2026-07-15",
+ "last_activity": "2026-12-14",
  "events": [
   {
    "date": "2025-10-23",
@@ -277,6 +277,12 @@
      "kind": "opinion"
     }
    ]
+  },
+  {
+   "date": "2026-12-14",
+   "type": "COMMITTEE_ADOPTING_REPORT",
+   "title": "Informe aprobado en comisión",
+   "docs": []
   }
  ],
  "docs": [
@@ -370,14 +376,14 @@
    {
     "key": "ep_committee",
     "label": "Comisión del PE",
-    "state": "current",
-    "date": null,
-    "detail": ""
+    "state": "done",
+    "date": "2026-12-14",
+    "detail": "informe aprobado"
    },
    {
     "key": "ep_mandate",
     "label": "Posición del PE",
-    "state": "pending",
+    "state": "current",
     "date": null,
     "detail": ""
    },
@@ -424,12 +430,12 @@
     "detail": ""
    }
   ],
-  "done": 1,
+  "done": 2,
   "total": 9,
-  "current": "ep_committee",
-  "current_label": "Comisión del PE",
-  "hint": "La comisión del PE prepara y vota su informe",
-  "next_label": "Posición del PE",
+  "current": "ep_mandate",
+  "current_label": "Posición del PE",
+  "hint": "El PE fija su posición o el mandato para negociar",
+  "next_label": "Trílogos",
   "next_date": null
  },
  "followed": true,

@@ -3144,5 +3144,82 @@
   "importance": "low",
   "seen": "2026-12-15",
   "file_id": "2026-0182"
+ },
+ {
+  "id": "fcd1366213a1",
+  "date": "2026-12-15",
+  "ref": "2026/0107(NLE)",
+  "kind": "people",
+  "text": "Ponente: Oihane AGIRREGOITIA MARTÍNEZ (Renew, PECH)",
+  "url": "",
+  "importance": "high",
+  "seen": "2026-12-15",
+  "file_id": "2026-0107"
+ },
+ {
+  "id": "7a0393eb8935",
+  "date": "2026-12-15",
+  "ref": "2026/0107(NLE)",
+  "kind": "people",
+  "text": "Ya no figura como ponente: Emma YTTERELL (Renew, PECH)",
+  "url": "",
+  "importance": "normal",
+  "seen": "2026-12-15",
+  "file_id": "2026-0107"
+ },
+ {
+  "id": "af6593fc2bb6",
+  "date": "2026-12-14",
+  "ref": "2026/2117(INI)",
+  "kind": "event",
+  "text": "2026-12-14: Enmiendas presentadas en comisión (2 documentos)",
+  "url": "https://www.europarl.europa.eu/doceo/document/REGI-AM-799678_EN.pdf",
+  "importance": "low",
+  "seen": "2026-12-15",
+  "file_id": "2026-2117"
+ },
+ {
+  "id": "e3e183e914a3",
+  "date": "2026-12-14",
+  "ref": "2026/2117(INI)",
+  "kind": "doc",
+  "text": "Nuevo documento: Enmiendas en comisión REGI (799678)",
+  "url": "https://www.europarl.europa.eu/doceo/document/REGI-AM-799678_EN.pdf",
+  "importance": "low",
+  "seen": "2026-12-15",
+  "file_id": "2026-2117"
+ },
+ {
+  "id": "790d85c0176c",
+  "date": "2026-12-14",
+  "ref": "2026/2117(INI)",
+  "kind": "doc",
+  "text": "Nuevo documento: Enmiendas en comisión REGI (799717)",
+  "url": "https://www.europarl.europa.eu/doceo/document/REGI-AM-799717_EN.pdf",
+  "importance": "low",
+  "seen": "2026-12-15",
+  "file_id": "2026-2117"
+ },
+ {
+  "id": "b5a7a9388f6b",
+  "date": "2026-12-14",
+  "ref": "2025/0235(COD)",
+  "kind": "event",
+  "text": "2026-12-14: Informe aprobado en comisión",
+  "url": "",
+  "importance": "high",
+  "seen": "2026-12-15",
+  "file_id": "2025-0235"
+ },
+ {
+  "id": "172c78a213d2",
+  "date": "2026-12-15",
+  "ref": "2026/0289(COD)",
+  "kind": "people",
+  "text": "Ponente alternativo: Siegbert Frank DROESE (ESN, PECH)",
+  "url": "",
+  "importance": "normal",
+  "seen": "2026-12-15",
+  "file_id": "2026-0289"
  }
 ]
