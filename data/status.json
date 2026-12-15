@@ -1,12 +1,12 @@
 {
- "started": "2026-12-15T10:58:29+00:00",
+ "started": "2026-12-15T13:52:15+00:00",
  "parliament": {
-  "changed_in_feed": 97,
-  "files_read": 97,
+  "changed_in_feed": 109,
+  "files_read": 109,
   "queue_left": 0,
   "tracked": 388,
   "failed": 0,
-  "throttled": 0
+  "throttled": 1
  },
  "plenary": {
   "read": 4,
@@ -28,9 +28,9 @@
   "from_parliament": 0,
   "council_only": 13
  },
- "changes": 7,
- "finished": "2026-12-15T11:02:30+00:00",
- "requests": 168,
+ "changes": 5,
+ "finished": "2026-12-15T13:57:36+00:00",
+ "requests": 181,
  "request_errors": 0,
  "files": 388,
  "problems": []

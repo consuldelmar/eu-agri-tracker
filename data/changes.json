@@ -3221,5 +3221,60 @@
   "importance": "normal",
   "seen": "2026-12-15",
   "file_id": "2026-0289"
+ },
+ {
+  "id": "99e6ea140d8e",
+  "date": "2026-12-14",
+  "ref": "2026/0346(COD)",
+  "kind": "event",
+  "text": "2026-12-14: Remitido a comisión",
+  "url": "",
+  "importance": "high",
+  "seen": "2026-12-15",
+  "file_id": "2026-0346"
+ },
+ {
+  "id": "366f04c432b2",
+  "date": "2026-12-01",
+  "ref": "2026/0182(NLE)",
+  "kind": "event",
+  "text": "2026-12-01: Opinión aprobada en comisión",
+  "url": "",
+  "importance": "low",
+  "seen": "2026-12-15",
+  "file_id": "2026-0182"
+ },
+ {
+  "id": "958de52d3cb3",
+  "date": "2026-12-14",
+  "ref": "2026/0182(NLE)",
+  "kind": "event",
+  "text": "2026-12-14: Informe aprobado en comisión",
+  "url": "",
+  "importance": "high",
+  "seen": "2026-12-15",
+  "file_id": "2026-0182"
+ },
+ {
+  "id": "8f24e3382b3e",
+  "date": "2026-12-14",
+  "ref": "2026/0182(NLE)",
+  "kind": "event",
+  "text": "2026-12-14: Remitido a comisión",
+  "url": "",
+  "importance": "high",
+  "seen": "2026-12-15",
+  "file_id": "2026-0182"
+ },
+ {
+  "id": "eac66360f4a5",
+  "date": "2026-12-01",
+  "ref": "2026/0182(NLE)",
+  "kind": "doc",
+  "text": "Nuevo documento: AGRI-AL-798621",
+  "url": "",
+  "importance": "low",
+  "seen": "2026-12-15",
+  "file_id": "2026-0182"
  }
 ]

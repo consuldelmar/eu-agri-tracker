@@ -4,13 +4,25 @@
  "type": "COD",
  "title": "Zona del Convenio de la Organización de la Pesca del Atlántico Suroriental (SEAFO): medidas de gestión, conservación y control ",
  "title_en": "Convention area of the South East Atlantic Fisheries Organisation (SEAFO): management, conservation and control measures",
- "stage": "",
+ "stage": "Remitido a comisión",
  "ongoing": true,
- "committees": [],
+ "committees": [
+  {
+   "code": "PECH",
+   "role": "lead"
+  }
+ ],
  "people": [],
- "started": null,
- "last_activity": null,
- "events": [],
+ "started": "2026-12-14",
+ "last_activity": "2026-12-14",
+ "events": [
+  {
+   "date": "2026-12-14",
+   "type": "REFERRAL",
+   "title": "Remitido a comisión",
+   "docs": []
+  }
+ ],
  "docs": [],
  "amendments": {
   "plenary": 0,
@@ -24,7 +36,7 @@
   "ep_data": "https://data.europarl.europa.eu/api/v2/procedures/2026-0346?format=application%2Fld%2Bjson"
  },
  "scope": [
-  "citado en documentos de agricultura y pesca del Consejo"
+  "PECH (responsable)"
  ],
  "agenda": [
   {
@@ -80,14 +92,14 @@
    {
     "key": "proposal",
     "label": "Propuesta",
-    "state": "current",
-    "date": null,
-    "detail": ""
+    "state": "done",
+    "date": "2026-12-14",
+    "detail": "remitido al Parlamento"
    },
    {
     "key": "ep_committee",
     "label": "Comisión del PE",
-    "state": "pending",
+    "state": "current",
     "date": null,
     "detail": ""
    },
@@ -141,12 +153,12 @@
     "detail": ""
    }
   ],
-  "done": 0,
+  "done": 1,
   "total": 9,
-  "current": "proposal",
-  "current_label": "Propuesta",
-  "hint": "",
-  "next_label": "Comisión del PE",
+  "current": "ep_committee",
+  "current_label": "Comisión del PE",
+  "hint": "La comisión del PE prepara y vota su informe",
+  "next_label": "Posición del PE",
   "next_date": null
  },
  "followed": false,

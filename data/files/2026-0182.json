@@ -4,7 +4,7 @@
  "type": "NLE",
  "title": "Acuerdo de Asociación Económica Global entre la Unión Europea e Indonesia",
  "title_en": "EU–Indonesia Comprehensive Economic Partnership Agreement",
- "stage": "Proyecto de informe presentado en comisión",
+ "stage": "Remitido a comisión",
  "ongoing": true,
  "committees": [
   {
@@ -91,6 +91,15 @@
    "country": "CZ",
    "role": "opinion_rapporteur",
    "committee": "AGRI",
+   "since": "2026-11-25"
+  },
+  {
+   "id": "197552",
+   "name": "Veronika VRECIONOVÁ",
+   "group": "ECR",
+   "country": "CZ",
+   "role": "opinion_rapporteur",
+   "committee": "AGRI",
    "since": "2026-10-02"
   },
   {
@@ -165,6 +174,31 @@
    ]
   },
   {
+   "date": "2026-12-01",
+   "type": "COMMITTEE_ADOPTING_OPINION",
+   "title": "Opinión aprobada en comisión",
+   "docs": [
+    {
+     "id": "AGRI-AL-798621",
+     "title": "AGRI-AL-798621",
+     "url": "",
+     "kind": "other"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "type": "COMMITTEE_ADOPTING_REPORT",
+   "title": "Informe aprobado en comisión",
+   "docs": []
+  },
+  {
+   "date": "2026-12-14",
+   "type": "REFERRAL",
+   "title": "Remitido a comisión",
+   "docs": []
+  },
+  {
    "date": "2026-12-14",
    "type": "TABLING_PLENARY",
    "title": "Presentado al Pleno",
@@ -185,6 +219,13 @@
    "url": "https://www.europarl.europa.eu/doceo/document/INTA-PR-797390_EN.pdf",
    "kind": "draft_report",
    "date": "2026-10-21"
+  },
+  {
+   "id": "AGRI-AL-798621",
+   "title": "AGRI-AL-798621",
+   "url": "",
+   "kind": "other",
+   "date": "2026-12-01"
   },
   {
    "id": "A-10-2026-0350",
@@ -290,24 +331,24 @@
    {
     "key": "ep_committee",
     "label": "Comisión del PE",
-    "state": "current",
-    "date": null,
-    "detail": ""
+    "state": "done",
+    "date": "2026-12-01",
+    "detail": "informe aprobado"
    },
    {
     "key": "ep_plenary",
     "label": "Pleno del PE",
-    "state": "pending",
+    "state": "current",
     "date": null,
     "detail": ""
    }
   ],
-  "done": 1,
+  "done": 2,
   "total": 3,
-  "current": "ep_committee",
-  "current_label": "Comisión del PE",
-  "hint": "La comisión del PE prepara y vota su informe",
-  "next_label": "Pleno del PE",
+  "current": "ep_plenary",
+  "current_label": "Pleno del PE",
+  "hint": "Votación en el Pleno del PE",
+  "next_label": "",
   "next_date": {
    "date": "2026-12-15",
    "body": "Pleno del PE"
