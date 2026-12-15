@@ -10191,6 +10191,95 @@
     "17193/26"
    ],
    "cm_clean": true
+  },
+  "CM-5240-2026-REV-1": {
+   "id": "CM-5240-2026-REV-1",
+   "code": "CM 5240/26 REV 1",
+   "kind": "agenda",
+   "body": "Grupo de trabajo: Animals and Veterinary Questions (Potsdam Group)",
+   "title": "Informal videoconference of the members of the Working Party on Animals and Veterinary Questions (Potsdam Group)",
+   "url": "https://data.consilium.europa.eu/doc/document/CM-5240-2026-REV-1/en/pdf",
+   "date": "2026-12-11",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {},
+   "meeting_date": "2026-12-16",
+   "doc_numbers": [],
+   "cm_clean": true
+  },
+  "ST-14504-2026-INIT": {
+   "id": "ST-14504-2026-INIT",
+   "code": "ST 14504/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "COUNCIL DECISION on the conclusion of the Sustainable Fisheries Partnership Agreement between the European Union and the Republic of Mauritius and its implementing protocol (2026-2030)",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-14504-2026-INIT/en/pdf",
+   "date": "2026-11-30",
+   "step": null,
+   "refs": [
+    "2026/0310(NLE)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2026/0310(NLE)": "COUNCIL DECISION on the conclusion of the Sustainable Fisheries Partnership Agreement between the European Union and the Republic of Mauritius and its implementing protocol (2026-2030)"
+   }
+  },
+  "ST-17224-2026-INIT": {
+   "id": "ST-17224-2026-INIT",
+   "code": "ST 17224/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "COMMISSION DELEGATED REGULATION (EU) .../... amending Regulation (EU) 2019/1241 of the European Parliament and of the Council as regards the extension of the closure period for fishing for king scallops (Pecten maximus) in the stock recovery area in the English Channel",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17224-2026-INIT/en/pdf",
+   "date": "2026-12-14",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-14981-2026-INIT": {
+   "id": "ST-14981-2026-INIT",
+   "code": "ST 14981/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Regulation (EU) 2024/1244 of the European Parliament and of the Council of 24 April 2024 on reporting of environmental data from industrial installations, establishing an Industrial Emissions Portal and repealing Regulation (EC) No 166/2006",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-14981-2026-INIT/en/pdf",
+   "date": "2026-12-14",
+   "step": null,
+   "refs": [
+    "2022/0105(COD)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2022/0105(COD)": "Regulation (EU) 2024/1244 of the European Parliament and of the Council of 24 April 2024 on reporting of environmental data from industrial installations, establishing an Industrial Emissions Portal and repealing Regulation (EC) No 166/2006 (Official Journal of the European Union L, 2024/1244, 2 May 2024)"
+   }
+  },
+  "ST-17243-2026-ADD-1": {
+   "id": "ST-17243-2026-ADD-1",
+   "code": "ST 17243/26 ADD 1",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "ANNEX to the COMMISSION DELEGATED REGULATION amending Annex II to Regulation (EU) 2024/1244 of the European Parliament and of the Council on reporting of environmental data from industrial installations, establishing an Industrial Emissions Portal and repealing Regulation (EC) No 166/2006",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17243-2026-ADD-1/en/pdf",
+   "date": "2026-12-14",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-17243-2026-INIT": {
+   "id": "ST-17243-2026-INIT",
+   "code": "ST 17243/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "COMMISSION DELEGATED REGULATION (EU) …/... of 14.12.2026 amending Annex II to Regulation (EU) 2024/1244 of the European Parliament and of the Council on reporting of environmental data from industrial installations, establishing an Industrial Emissions Portal and repealing Regulation (EC) No 166/2006",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17243-2026-INIT/en/pdf",
+   "date": "2026-12-14",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
   }
  },
  "first_run_done": true,

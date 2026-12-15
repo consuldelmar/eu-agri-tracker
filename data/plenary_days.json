@@ -705,9 +705,9 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-14",
+   "fetched": "2026-12-15",
    "place": "Estrasburgo",
-   "final": false
+   "final": true
   },
   "2026-11-24": {
    "date": "2026-11-24",
@@ -1119,7 +1119,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-14",
+   "fetched": "2026-12-15",
    "place": "Estrasburgo",
    "final": false
   },
@@ -1989,7 +1989,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-14",
+   "fetched": "2026-12-15",
    "place": "Estrasburgo",
    "final": false
   },
@@ -2219,7 +2219,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-14",
+   "fetched": "2026-12-15",
    "place": "Estrasburgo",
    "final": false
   },
@@ -2335,10 +2335,97 @@
      "end": "21:00",
      "slot": "Debate",
      "docs": []
+    },
+    {
+     "id": "R-000004",
+     "kind": "vote",
+     "title": "Ordre du jour de mercredi - Demande du groupe S&D - Gibraltar - Wednesday’s Agenda - Request from the S&D Group - Gibraltar - Tagesordnung für Mittwoch - Antrag der S&D-Fraktion - Gibraltar",
+     "order": 507.0,
+     "time": "",
+     "end": "",
+     "slot": "",
+     "docs": [],
+     "procs": [],
+     "detail": "Ordre du jour de mercredi - Demande du groupe S&amp;D - Gibraltar (Majorité des suffrages exprimés requise)",
+     "result": {
+      "outcome": "REJECTED",
+      "for": 204,
+      "against": 217,
+      "abst": 11
+     }
+    },
+    {
+     "id": "R-000002",
+     "kind": "vote",
+     "title": "Ordre du jour de mardi - Demande du groupe Renew - Semi-conducteurs - Tuesday’s Agenda - Request from the Renew group - Semiconductors - Tagesordnung für Dienstag - Antrag der Renew-Fraktion - Halbleiter",
+     "order": 508.0,
+     "time": "",
+     "end": "",
+     "slot": "",
+     "docs": [],
+     "procs": [],
+     "detail": "Ordre du jour de mardi - Demande du groupe Renew - Semi-conducteurs (Majorité des suffrages exprimés requise)",
+     "result": {
+      "outcome": "ADOPTED",
+      "for": 394,
+      "against": 11,
+      "abst": 23
+     }
+    },
+    {
+     "id": "R-000001",
+     "kind": "vote",
+     "title": "Ordre du jour de lundi - Demande du groupe The Left - Grèce - Monday’s Agenda - Request from The Left Group - Greece - Tagesordnung für Montag - Antrag der Fraktion The Left - Griechenland",
+     "order": 509.0,
+     "time": "",
+     "end": "",
+     "slot": "",
+     "docs": [],
+     "procs": [],
+     "detail": "Ordre du jour de lundi - Demande du groupe The Left - Grèce (Majorité des suffrages exprimés requise)",
+     "result": {
+      "outcome": "ADOPTED",
+      "for": 266,
+      "against": 149,
+      "abst": 7
+     }
+    },
+    {
+     "id": "R-416108",
+     "kind": "vote",
+     "title": "Ordre du jour de lundi - Demande du groupe Verts/ALE - Serbie",
+     "order": 510.0,
+     "time": "",
+     "end": "",
+     "slot": "",
+     "docs": [],
+     "procs": [],
+     "detail": "Ordre du jour de lundi - Demande du groupe Verts/ALE - Serbie (Majorité des suffrages exprimés requise)",
+     "result": {
+      "outcome": "ADOPTED"
+     }
+    },
+    {
+     "id": "R-000003",
+     "kind": "vote",
+     "title": "Ordre du jour de mardi - Demande du groupe ESN - Allemagne - Tuesday’s Agenda - Request from the ESN group - Germany - Tagesordnung für Dienstag - Antrag der ESN-Fraktion - Deutschland",
+     "order": 511.0,
+     "time": "",
+     "end": "",
+     "slot": "",
+     "docs": [],
+     "procs": [],
+     "detail": "Ordre du jour de mardi - Demande du groupe ESN - Allemagne (Majorité des suffrages exprimés requise)",
+     "result": {
+      "outcome": "REJECTED",
+      "for": 110,
+      "against": 318,
+      "abst": 4
+     }
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-14",
+   "fetched": "2026-12-15",
    "place": "Estrasburgo",
    "final": false
   },
@@ -2977,7 +3064,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-14",
+   "fetched": "2026-12-15",
    "place": "Estrasburgo",
    "final": false
   },
@@ -3389,7 +3476,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-14",
+   "fetched": "2026-12-15",
    "place": "Estrasburgo",
    "final": false
   },
@@ -3658,7 +3745,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-14",
+   "fetched": "2026-12-15",
    "place": "Estrasburgo",
    "final": false
   },

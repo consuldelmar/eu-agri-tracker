@@ -3111,5 +3111,38 @@
   "importance": "high",
   "seen": "2026-12-14",
   "file_id": "2026-0182"
+ },
+ {
+  "id": "1cf62d404bc0",
+  "date": "2026-11-30",
+  "ref": "2026/0310(NLE)",
+  "kind": "council_doc",
+  "text": "Documento del Consejo: COUNCIL DECISION on the conclusion of the Sustainable Fisheries Partnership Agreement between the European Union and the Republic of Mauriti — ST 14504/26",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-14504-2026-INIT/en/pdf",
+  "importance": "low",
+  "seen": "2026-12-15",
+  "file_id": "2026-0310"
+ },
+ {
+  "id": "ad9198b81049",
+  "date": "2026-12-14",
+  "ref": "2026/0182(NLE)",
+  "kind": "event",
+  "text": "2026-12-14: Presentado al Pleno",
+  "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0350_EN.html",
+  "importance": "low",
+  "seen": "2026-12-15",
+  "file_id": "2026-0182"
+ },
+ {
+  "id": "aaafc634d273",
+  "date": "2026-12-14",
+  "ref": "2026/0182(NLE)",
+  "kind": "doc",
+  "text": "Nuevo documento: Informe A10-0350/2026",
+  "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0350_EN.html",
+  "importance": "low",
+  "seen": "2026-12-15",
+  "file_id": "2026-0182"
  }
 ]

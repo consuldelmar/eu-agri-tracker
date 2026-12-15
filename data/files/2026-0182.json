@@ -149,7 +149,7 @@
   }
  ],
  "started": "2026-10-21",
- "last_activity": "2026-10-21",
+ "last_activity": "2026-12-14",
  "events": [
   {
    "date": "2026-10-21",
@@ -163,6 +163,19 @@
      "kind": "draft_report"
     }
    ]
+  },
+  {
+   "date": "2026-12-14",
+   "type": "TABLING_PLENARY",
+   "title": "Presentado al Pleno",
+   "docs": [
+    {
+     "id": "A-10-2026-0350",
+     "title": "Informe A10-0350/2026",
+     "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0350_EN.html",
+     "kind": "report"
+    }
+   ]
   }
  ],
  "docs": [
@@ -172,6 +185,13 @@
    "url": "https://www.europarl.europa.eu/doceo/document/INTA-PR-797390_EN.pdf",
    "kind": "draft_report",
    "date": "2026-10-21"
+  },
+  {
+   "id": "A-10-2026-0350",
+   "title": "Informe A10-0350/2026",
+   "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0350_EN.html",
+   "kind": "report",
+   "date": "2026-12-14"
   }
  ],
  "amendments": {
