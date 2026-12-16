@@ -3298,5 +3298,16 @@
   "importance": "normal",
   "seen": "2026-12-16",
   "file_id": "2026-0069"
+ },
+ {
+  "id": "6e92c84c40a3",
+  "date": "2026-12-16",
+  "ref": "2026/0111(COD)",
+  "kind": "event",
+  "text": "2026-12-16: El Pleno confirma el mandato para negociar",
+  "url": "",
+  "importance": "high",
+  "seen": "2026-12-16",
+  "file_id": "2026-0111"
  }
 ]

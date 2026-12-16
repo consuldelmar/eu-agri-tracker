@@ -4,7 +4,7 @@
  "type": "COD",
  "title": "Incorporación al Derecho de la Unión de las últimas medidas adoptadas por organizaciones regionales de ordenación pesquera",
  "title_en": "Implementation into Union law of the latest measures adopted by regional fisheries management organisations",
- "stage": "Informe aprobado en comisión",
+ "stage": "El Pleno confirma el mandato para negociar",
  "ongoing": true,
  "committees": [
   {
@@ -60,7 +60,7 @@
   }
  ],
  "started": "2026-06-15",
- "last_activity": "2026-12-07",
+ "last_activity": "2026-12-16",
  "events": [
   {
    "date": "2026-06-15",
@@ -112,6 +112,12 @@
      "kind": "report"
     }
    ]
+  },
+  {
+   "date": "2026-12-16",
+   "type": "PLENARY_ENDORSE_COMMITTEE_INTERINSTITUTIONAL_NEGOTIATIONS",
+   "title": "El Pleno confirma el mandato para negociar",
+   "docs": []
   }
  ],
  "docs": [
@@ -176,14 +182,14 @@
    {
     "key": "ep_mandate",
     "label": "Posición del PE",
-    "state": "current",
-    "date": null,
-    "detail": ""
+    "state": "done",
+    "date": "2026-12-16",
+    "detail": "mandato confirmado por el Pleno"
    },
    {
     "key": "council_mandate",
     "label": "Posición del Consejo",
-    "state": "pending",
+    "state": "current",
     "date": null,
     "detail": ""
    },
@@ -223,12 +229,12 @@
     "detail": ""
    }
   ],
-  "done": 2,
+  "done": 3,
   "total": 9,
-  "current": "ep_mandate",
-  "current_label": "Posición del PE",
-  "hint": "El PE fija su posición o el mandato para negociar",
-  "next_label": "Posición del Consejo",
+  "current": "council_mandate",
+  "current_label": "Posición del Consejo",
+  "hint": "El Consejo fija su orientación general o mandato",
+  "next_label": "Trílogos",
   "next_date": null
  },
  "followed": false,
