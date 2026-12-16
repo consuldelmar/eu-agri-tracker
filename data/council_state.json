@@ -10280,6 +10280,32 @@
    "refs": [],
    "read": true,
    "ref_titles": {}
+  },
+  "ST-17193-2026-REV-1": {
+   "id": "ST-17193-2026-REV-1",
+   "code": "ST 17193/26 REV 1",
+   "kind": "agenda",
+   "body": "Coreper I",
+   "title": "PERMANENT REPRESENTATIVES COMMITTEE (Part 1)",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17193-2026-REV-1/en/pdf",
+   "date": "2026-12-15",
+   "step": "Mandato de negociación con el PE",
+   "refs": [],
+   "read": true,
+   "ref_titles": {},
+   "meeting_date": "2026-12-16",
+   "doc_numbers": [
+    "16767/26",
+    "16868/26",
+    "16950/26",
+    "16989/26",
+    "16992/26",
+    "16999/26",
+    "17011/26",
+    "2014/45",
+    "2014/47"
+   ],
+   "cm_clean": true
   }
  },
  "first_run_done": true,

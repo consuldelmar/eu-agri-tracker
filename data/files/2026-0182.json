@@ -301,14 +301,6 @@
  ],
  "scheduled": [
   {
-   "id": "ep-pl-MTG-PL-2026-12-15-OJ-ITM-D-34",
-   "date": "2026-12-15",
-   "body": "Pleno del PE",
-   "title": "Debate (punto D-34)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-15_ES.html",
-   "source": "ep"
-  },
-  {
    "id": "ep-pl-MTG-PL-2026-12-16-OJ-ITM-V-34",
    "date": "2026-12-16",
    "body": "Pleno del PE",
@@ -350,7 +342,7 @@
   "hint": "Votación en el Pleno del PE",
   "next_label": "",
   "next_date": {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "body": "Pleno del PE"
   }
  },

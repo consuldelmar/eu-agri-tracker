@@ -1119,9 +1119,9 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-15",
+   "fetched": "2026-12-16",
    "place": "Estrasburgo",
-   "final": false
+   "final": true
   },
   "2026-11-25": {
    "date": "2026-11-25",
@@ -1989,7 +1989,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-15",
+   "fetched": "2026-12-16",
    "place": "Estrasburgo",
    "final": false
   },
@@ -2219,7 +2219,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-15",
+   "fetched": "2026-12-16",
    "place": "Estrasburgo",
    "final": false
   },
@@ -2425,7 +2425,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-15",
+   "fetched": "2026-12-16",
    "place": "Estrasburgo",
    "final": false
   },
@@ -2467,7 +2467,10 @@
      ],
      "people": [
       "Mario Furore"
-     ]
+     ],
+     "result": {
+      "outcome": "ADOPTED"
+     }
     },
     {
      "id": "V-67",
@@ -2515,7 +2518,10 @@
      ],
      "people": [
       "René Repasi"
-     ]
+     ],
+     "result": {
+      "outcome": "REJECTED"
+     }
     },
     {
      "id": "V-103",
@@ -2538,7 +2544,13 @@
      ],
      "people": [
       "Aurore Lalucq"
-     ]
+     ],
+     "result": {
+      "outcome": "ADOPTED",
+      "for": 477,
+      "against": 89,
+      "abst": 37
+     }
     },
     {
      "id": "V-105",
@@ -2561,7 +2573,13 @@
      ],
      "people": [
       "Aurore Lalucq"
-     ]
+     ],
+     "result": {
+      "outcome": "ADOPTED",
+      "for": 467,
+      "against": 128,
+      "abst": 30
+     }
     },
     {
      "id": "V-104",
@@ -2584,7 +2602,13 @@
      ],
      "people": [
       "Aurore Lalucq"
-     ]
+     ],
+     "result": {
+      "outcome": "ADOPTED",
+      "for": 478,
+      "against": 91,
+      "abst": 51
+     }
     },
     {
      "id": "V-42",
@@ -2609,7 +2633,13 @@
      ],
      "people": [
       "Jeroen Lenaers"
-     ]
+     ],
+     "result": {
+      "outcome": "ADOPTED",
+      "for": 637,
+      "against": 2,
+      "abst": 9
+     }
     },
     {
      "id": "V-78",
@@ -2634,7 +2664,13 @@
      ],
      "people": [
       "Adam Jarubas"
-     ]
+     ],
+     "result": {
+      "outcome": "ADOPTED",
+      "for": 531,
+      "against": 94,
+      "abst": 27
+     }
     },
     {
      "id": "V-56",
@@ -2659,7 +2695,10 @@
      ],
      "people": [
       "Massimiliano Salini"
-     ]
+     ],
+     "result": {
+      "outcome": "ADOPTED"
+     }
     },
     {
      "id": "V-57",
@@ -2686,7 +2725,10 @@
      "people": [
       "Tiemo Wölken",
       "François Kalfon"
-     ]
+     ],
+     "result": {
+      "outcome": "ADOPTED"
+     }
     },
     {
      "id": "V-18",
@@ -2715,7 +2757,10 @@
       "Michael Bloss",
       "Andreas Schwab",
       "Merja Kyllönen"
-     ]
+     ],
+     "result": {
+      "outcome": "ADOPTED"
+     }
     },
     {
      "id": "V-62",
@@ -2740,7 +2785,10 @@
      ],
      "people": [
       "Merja Kyllönen"
-     ]
+     ],
+     "result": {
+      "outcome": "ADOPTED"
+     }
     },
     {
      "id": "V-49",
@@ -2765,7 +2813,13 @@
      ],
      "people": [
       "Susana Solís Pérez"
-     ]
+     ],
+     "result": {
+      "outcome": "ADOPTED",
+      "for": 413,
+      "against": 202,
+      "abst": 12
+     }
     },
     {
      "id": "V-48",
@@ -2790,7 +2844,10 @@
      ],
      "people": [
       "Susana Solís Pérez"
-     ]
+     ],
+     "result": {
+      "outcome": "ADOPTED"
+     }
     },
     {
      "id": "V-83",
@@ -2815,7 +2872,10 @@
      ],
      "people": [
       "Ingeborg Ter Laak"
-     ]
+     ],
+     "result": {
+      "outcome": "ADOPTED"
+     }
     },
     {
      "id": "V-45",
@@ -2838,7 +2898,13 @@
      ],
      "people": [
       "Nicolás González Casares"
-     ]
+     ],
+     "result": {
+      "outcome": "ADOPTED",
+      "for": 541,
+      "against": 44,
+      "abst": 61
+     }
     },
     {
      "id": "V-89",
@@ -2851,7 +2917,13 @@
      "refs": [
       "2026/2957(RPS)"
      ],
-     "docs": []
+     "docs": [],
+     "result": {
+      "outcome": "ADOPTED",
+      "for": 361,
+      "against": 272,
+      "abst": 9
+     }
     },
     {
      "id": "V-88",
@@ -2867,7 +2939,13 @@
      "docs": [
       "B10-0550/2026",
       "B10-0555/2026"
-     ]
+     ],
+     "result": {
+      "outcome": "ADOPTED",
+      "for": 385,
+      "against": 225,
+      "abst": 35
+     }
     },
     {
      "id": "V-75",
@@ -2883,7 +2961,13 @@
      ],
      "docs": [
       "RC-B10-0551/2026"
-     ]
+     ],
+     "result": {
+      "outcome": "ADOPTED",
+      "for": 293,
+      "against": 178,
+      "abst": 166
+     }
     },
     {
      "id": "D-65",
@@ -2916,19 +3000,22 @@
      "time": "13:30",
      "end": "15:00",
      "slot": "Debate (o al final del turno de votaciones)",
+     "long": "Recomendación sobre el proyecto de Decisión del Consejo relativa a la celebración del Acuerdo de Asociación Económica Global entre la Unión Europea y la República de Indonesia",
      "type": "Recomendación",
      "symbol": "***",
      "refs": [
       "2026/0182(NLE)"
      ],
      "com": "COM(2026)0340",
+     "docs": [
+      "A10-0350/2026"
+     ],
      "orgs": [
       "INTA"
      ],
      "people": [
       "Iuliu Winkler"
-     ],
-     "docs": []
+     ]
     },
     {
      "id": "D-33",
@@ -2938,19 +3025,22 @@
      "time": "13:30",
      "end": "15:00",
      "slot": "Debate (o al final del turno de votaciones)",
+     "long": "Recomendación sobre el proyecto de Decisión del Consejo relativa a la celebración del Acuerdo de Protección de las Inversiones entre la Unión Europea y la República de Indonesia",
      "type": "Recomendación",
      "symbol": "***",
      "refs": [
       "2026/0185(NLE)"
      ],
      "com": "COM(2026)0343",
+     "docs": [
+      "A10-0351/2026"
+     ],
      "orgs": [
       "INTA"
      ],
      "people": [
       "Iuliu Winkler"
-     ],
-     "docs": []
+     ]
     },
     {
      "id": "D-53",
@@ -3064,7 +3154,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-15",
+   "fetched": "2026-12-16",
    "place": "Estrasburgo",
    "final": false
   },
@@ -3155,19 +3245,22 @@
      "time": "12:00",
      "end": "13:00",
      "slot": "TURNO DE VOTACIONES",
+     "long": "Recomendación sobre el proyecto de Decisión del Consejo relativa a la celebración del Acuerdo de Asociación Económica Global entre la Unión Europea y la República de Indonesia",
      "type": "Recomendación",
      "symbol": "***",
      "refs": [
       "2026/0182(NLE)"
      ],
      "com": "COM(2026)0340",
+     "docs": [
+      "A10-0350/2026"
+     ],
      "orgs": [
       "INTA"
      ],
      "people": [
       "Iuliu Winkler"
-     ],
-     "docs": []
+     ]
     },
     {
      "id": "V-33",
@@ -3177,19 +3270,22 @@
      "time": "12:00",
      "end": "13:00",
      "slot": "TURNO DE VOTACIONES",
+     "long": "Recomendación sobre el proyecto de Decisión del Consejo relativa a la celebración del Acuerdo de Protección de las Inversiones entre la Unión Europea y la República de Indonesia",
      "type": "Recomendación",
      "symbol": "***",
      "refs": [
       "2026/0185(NLE)"
      ],
      "com": "COM(2026)0343",
+     "docs": [
+      "A10-0351/2026"
+     ],
      "orgs": [
       "INTA"
      ],
      "people": [
       "Iuliu Winkler"
-     ],
-     "docs": []
+     ]
     },
     {
      "id": "V-40",
@@ -3418,8 +3514,10 @@
      ],
      "docs": [
       "B10-0574/2026",
+      "B10-0576/2026",
       "B10-0572/2026",
       "B10-0571/2026",
+      "B10-0575/2026",
       "B10-0570/2026",
       "B10-0573/2026"
      ]
@@ -3435,7 +3533,16 @@
      "refs": [
       "2026/3031(RSP)"
      ],
-     "docs": []
+     "docs": [
+      "B10-0582/2026",
+      "B10-0578/2026",
+      "B10-0580/2026",
+      "B10-0583/2026",
+      "B10-0581/2026",
+      "B10-0584/2026",
+      "B10-0577/2026",
+      "B10-0579/2026"
+     ]
     },
     {
      "id": "D-102",
@@ -3448,7 +3555,16 @@
      "refs": [
       "2026/3032(RSP)"
      ],
-     "docs": []
+     "docs": [
+      "B10-0591/2026",
+      "B10-0587/2026",
+      "B10-0586/2026",
+      "B10-0592/2026",
+      "B10-0588/2026",
+      "B10-0590/2026",
+      "B10-0589/2026",
+      "B10-0585/2026"
+     ]
     },
     {
      "id": "D-107",
@@ -3476,7 +3592,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-15",
+   "fetched": "2026-12-16",
    "place": "Estrasburgo",
    "final": false
   },
@@ -3535,8 +3651,10 @@
      "docs": [
       "B10-0574/2026",
       "B10-0571/2026",
+      "B10-0575/2026",
       "B10-0572/2026",
       "B10-0570/2026",
+      "B10-0576/2026",
       "B10-0573/2026"
      ]
     },
@@ -3552,7 +3670,16 @@
      "refs": [
       "2026/3031(RSP)"
      ],
-     "docs": []
+     "docs": [
+      "B10-0581/2026",
+      "B10-0584/2026",
+      "B10-0582/2026",
+      "B10-0577/2026",
+      "B10-0580/2026",
+      "B10-0579/2026",
+      "B10-0583/2026",
+      "B10-0578/2026"
+     ]
     },
     {
      "id": "V-102",
@@ -3566,7 +3693,16 @@
      "refs": [
       "2026/3032(RSP)"
      ],
-     "docs": []
+     "docs": [
+      "B10-0590/2026",
+      "B10-0588/2026",
+      "B10-0585/2026",
+      "B10-0591/2026",
+      "B10-0589/2026",
+      "B10-0586/2026",
+      "B10-0592/2026",
+      "B10-0587/2026"
+     ]
     },
     {
      "id": "V-35",
@@ -3745,7 +3881,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-15",
+   "fetched": "2026-12-16",
    "place": "Estrasburgo",
    "final": false
   },

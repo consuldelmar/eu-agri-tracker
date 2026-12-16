@@ -30,6 +30,16 @@
   "refs": []
  },
  {
+  "id": "council-agri-152647",
+  "date": "2027-06-06",
+  "source": "council",
+  "body": "Consejo AGRIFISH",
+  "title": "Informal meeting of agriculture and fisheries ministers",
+  "description": "",
+  "url": "https://www.consilium.europa.eu/en/meetings/agrifish/2027/06/06-08/",
+  "refs": []
+ },
+ {
   "id": "council-agri-151280",
   "date": "2027-06-21",
   "source": "council",
@@ -490,26 +500,6 @@
   "refs": []
  },
  {
-  "id": "council-agri-104762",
-  "date": "2023-07-17",
-  "source": "council",
-  "body": "Consejo AGRIFISH",
-  "title": "Informal meeting of agriculture and fisheries ministers",
-  "description": "",
-  "url": "https://www.consilium.europa.eu/en/meetings/agrifish/2023/07/17-18/",
-  "refs": []
- },
- {
-  "id": "council-wp-agri-mpo_372122",
-  "date": "2026-12-16",
-  "source": "council",
-  "body": "Grupo de trabajo del Consejo",
-  "title": "Tbc. Informal Vtc Of The Members Of The Grupo de trabajo: Animals And Veterinary Questions (Potsdam Group)",
-  "description": "",
-  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/12/tbc-informal-vtc-of-the-members-of-the-wp-on-animals-and-veterinary-questions-potsdam-group-(372122)/",
-  "refs": []
- },
- {
   "id": "council-wp-agri-mpo_372545",
   "date": "2027-01-13",
   "source": "council",
@@ -720,6 +710,16 @@
   "refs": []
  },
  {
+  "id": "council-wp-agri-mpo_372122",
+  "date": "2026-12-16",
+  "source": "council",
+  "body": "Grupo de trabajo del Consejo",
+  "title": "Tbc. Informal Vtc Of The Members Of The Grupo de trabajo: Animals And Veterinary Questions (Potsdam Group)",
+  "description": "",
+  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/12/tbc-informal-vtc-of-the-members-of-the-wp-on-animals-and-veterinary-questions-potsdam-group-(372122)/",
+  "refs": []
+ },
+ {
   "id": "council-wp-agri-mpo_371918",
   "date": "2026-12-10",
   "source": "council",
@@ -897,36 +897,6 @@
   "title": "Grupo de trabajo: Plants And Plant Health Questions (Roosendaal Group)",
   "description": "",
   "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/11/wp-on-plants-and-plant-health-questions-roosendaal-group-(372314)/",
-  "refs": []
- },
- {
-  "id": "council-wp-agri-mpo_370800",
-  "date": "2026-11-06",
-  "source": "council",
-  "body": "Grupo de trabajo del Consejo",
-  "title": "Grupo de trabajo: Animals And Veterinary Questions (Chief Veterinary Officers) (Suite 2/2)",
-  "description": "",
-  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/11/wp-on-animals-and-veterinary-questions-chief-veterinary-officers-suite-22-(370800)/",
-  "refs": []
- },
- {
-  "id": "council-coreper-mpo_363135",
-  "date": "2026-12-16",
-  "source": "council",
-  "body": "Coreper I",
-  "title": "Coreper 1 - Permanent Representatives Committee",
-  "description": "",
-  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/12/coreper-1-permanent-representatives-committee-(363135)/",
-  "refs": []
- },
- {
-  "id": "council-coreper-mpo_372108",
-  "date": "2026-12-16",
-  "source": "council",
-  "body": "Coreper II",
-  "title": "Coreper 2 - Permanent Representatives Committee",
-  "description": "",
-  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/12/coreper-2-permanent-representatives-committee-(372108)/",
   "refs": []
  },
  {
@@ -1407,6 +1377,26 @@
   "title": "Coreper 1 - Permanent Representatives Committee",
   "description": "",
   "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/4/coreper-1-permanent-representatives-committee-(368668)/",
+  "refs": []
+ },
+ {
+  "id": "council-coreper-mpo_368670",
+  "date": "2027-04-28",
+  "source": "council",
+  "body": "Coreper II",
+  "title": "Coreper 2 - Permanent Representatives Committee",
+  "description": "",
+  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/4/coreper-2-permanent-representatives-committee-(368670)/",
+  "refs": []
+ },
+ {
+  "id": "council-coreper-mpo_368672",
+  "date": "2027-04-28",
+  "source": "council",
+  "body": "Coreper I",
+  "title": "Coreper 1 - Permanent Representatives Committee",
+  "description": "",
+  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/4/coreper-1-permanent-representatives-committee-(368672)/",
   "refs": []
  },
  {

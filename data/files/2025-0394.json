@@ -176,7 +176,7 @@
   }
  ],
  "started": "2026-02-09",
- "last_activity": "2026-12-11",
+ "last_activity": "2026-12-15",
  "events": [
   {
    "date": "2026-02-09",
@@ -358,6 +358,19 @@
      "amendments": 85
     }
    ]
+  },
+  {
+   "date": "2026-12-15",
+   "type": "PLENARY_VOTE_RESULTS",
+   "title": "Resultados de votación en el Pleno",
+   "docs": [
+    {
+     "id": "A-10-2026-0329",
+     "title": "Informe A10-0329/2026",
+     "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329_EN.html",
+     "kind": "report"
+    }
+   ]
   }
  ],
  "docs": [
@@ -395,13 +408,6 @@
    "url": "https://www.europarl.europa.eu/doceo/document/AGRI-AD-787938_EN.pdf",
    "kind": "opinion",
    "date": "2026-09-02"
-  },
-  {
-   "id": "A-10-2026-0329",
-   "title": "Informe A10-0329/2026",
-   "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329_EN.html",
-   "kind": "report",
-   "date": "2026-12-06"
   },
   {
    "id": "A-10-2026-0329-AM-113-113",
@@ -490,6 +496,13 @@
    "kind": "plenary_amendments",
    "amendments": 85,
    "date": "2026-12-11"
+  },
+  {
+   "id": "A-10-2026-0329",
+   "title": "Informe A10-0329/2026",
+   "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329_EN.html",
+   "kind": "report",
+   "date": "2026-12-15"
   }
  ],
  "amendments": {
@@ -528,16 +541,7 @@
    "source": "ep"
   }
  ],
- "scheduled": [
-  {
-   "id": "ep-pl-MTG-PL-2026-12-15-OJ-ITM-V-49",
-   "date": "2026-12-15",
-   "body": "Pleno del PE",
-   "title": "Votación (punto V-49)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-15_ES.html",
-   "source": "ep"
-  }
- ],
+ "scheduled": [],
  "council_docs": [
   {
    "id": "ST-13819-2026-INIT",
@@ -646,10 +650,7 @@
   "current_label": "Posición del PE",
   "hint": "El PE fija su posición o el mandato para negociar",
   "next_label": "Posición del Consejo",
-  "next_date": {
-   "date": "2026-12-15",
-   "body": "Pleno del PE"
-  }
+  "next_date": null
  },
  "followed": false,
  "follow_url": ""
