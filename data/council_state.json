@@ -10306,6 +10306,92 @@
     "2014/47"
    ],
    "cm_clean": true
+  },
+  "ST-16308-2026-INIT": {
+   "id": "ST-16308-2026-INIT",
+   "code": "ST 16308/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Regulation (EC) No 1107/2009 of the European Parliament and of the Council of 21 October 2009 concerning the placing of plant protection products on the market and repealing Council Directives 79/117/EEC and 91/414/EEC",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16308-2026-INIT/en/pdf",
+   "date": "2026-12-15",
+   "step": null,
+   "refs": [
+    "2006/0136(COD)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2006/0136(COD)": "Regulation (EC) No 1107/2009 of the European Parliament and of the Council of 21 October 2009 concerning the placing of plant protection products on the market and repealing Council Directives 79/117/EEC and 91/414/EEC (Official Journal of the European Union L 309 of 24 November 2009)"
+   }
+  },
+  "CM-5517-2026-INIT": {
+   "id": "CM-5517-2026-INIT",
+   "code": "CM 5517/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "EU-Madagascar SFPA – EU coordination meeting",
+   "url": "https://data.consilium.europa.eu/doc/document/CM-5517-2026-INIT/en/pdf",
+   "date": "2026-12-15",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-17137-2026-INIT": {
+   "id": "ST-17137-2026-INIT",
+   "code": "ST 17137/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Council Regulation (EU) 2026/786 of 30 March 2026 amending Regulation (EU) 2026/249 fixing for 2026, 2027 and 2028 the fishing opportunities for certain fish stocks, applicable in Union waters and, for Union fishing vessels, in certain non-Union waters",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17137-2026-INIT/en/pdf",
+   "date": "2026-12-15",
+   "step": null,
+   "refs": [
+    "2026/0069(NLE)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2026/0069(NLE)": "Council Regulation (EU) 2026/786 of 30 March 2026 amending Regulation (EU) 2026/249 fixing for 2026, 2027 and 2028 the fishing opportunities for certain fish stocks, applicable in Union waters and, for Union fishing vessels, in certain non-Union waters (Official Journal of the European Union L, 2026/786, 31 March 2026)"
+   }
+  },
+  "ST-17280-2026-INIT": {
+   "id": "ST-17280-2026-INIT",
+   "code": "ST 17280/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Council conclusions on the Joint Report on the implementation of the EU Maritime Security Strategy (EUMSS)",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17280-2026-INIT/en/pdf",
+   "date": "2026-12-15",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-17282-2026-ADD-1": {
+   "id": "ST-17282-2026-ADD-1",
+   "code": "ST 17282/26 ADD 1",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "COMMISSION STAFF WORKING DOCUMENT Accompanying the document Report from the Commission to the European Parliament and to the Council pursuant to Article 4 of Regulation (EU) 2026/687 implementing the bilateral safeguard clauses of the EU-Mercosur Partnership Agreement and the EU-Mercosur Interim Trade Agreement for agricultural products",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17282-2026-ADD-1/en/pdf",
+   "date": "2026-12-15",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-17282-2026-INIT": {
+   "id": "ST-17282-2026-INIT",
+   "code": "ST 17282/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "REPORT FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT AND THE COUNCIL pursuant to Article 4 of Regulation (EU) 2026/687 implementing the bilateral safeguard clauses of the EU-Mercosur Partnership Agreement and the EU-Mercosur Interim Trade Agreement for agricultural products",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17282-2026-INIT/en/pdf",
+   "date": "2026-12-15",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
   }
  },
  "first_run_done": true,

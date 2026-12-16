@@ -1,0 +1,95 @@
+{
+ "ref": "2026/0069(NLE)",
+ "id": "2026-0069",
+ "type": "NLE",
+ "title": "Council Regulation (EU) 2026/786 of 30 March 2026 amending Regulation (EU) 2026/249 fixing for 2026, 2027 and 2028 the fishing opportunities for certain fish stocks, applicable in Union waters and, for Union fishing vessels, in certain non-Union waters (Official Journal of the European Union L, 2026/786, 31 March 2026)",
+ "title_en": "Council Regulation (EU) 2026/786 of 30 March 2026 amending Regulation (EU) 2026/249 fixing for 2026, 2027 and 2028 the fishing opportunities for certain fish stocks, applicable in Union waters and, for Union fishing vessels, in certain non-Union waters (Official Journal of the European Union L, 2026/786, 31 March 2026)",
+ "stage": "Primer documento en el Consejo",
+ "ongoing": true,
+ "committees": [],
+ "people": [],
+ "started": "2026-12-15",
+ "last_activity": "2026-12-15",
+ "events": [
+  {
+   "date": "2026-12-15",
+   "type": "COUNCIL_FIRST_DOCUMENT",
+   "title": "Primer documento en el Consejo",
+   "docs": [
+    {
+     "id": "ST 17137/26",
+     "title": "ST 17137/26",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-17137-2026-INIT/en/pdf"
+    }
+   ]
+  }
+ ],
+ "docs": [],
+ "council_only": true,
+ "links": {
+  "eurlex": "https://eur-lex.europa.eu/procedure/EN/2026_69",
+  "oeil": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0069(NLE)",
+  "law_tracker": "https://law-tracker.europa.eu/procedure/2026_69?lang=en",
+  "ep_data": "https://data.europarl.europa.eu/api/v2/procedures/2026-0069?format=application%2Fld%2Bjson"
+ },
+ "scope": [
+  "Citado en documentos de agricultura y pesca del Consejo (sin expediente en el Parlamento)"
+ ],
+ "agenda": [],
+ "scheduled": [],
+ "council_docs": [
+  {
+   "id": "ST-17137-2026-INIT",
+   "code": "ST 17137/26",
+   "date": "2026-12-15",
+   "title": "Council Regulation (EU) 2026/786 of 30 March 2026 amending Regulation (EU) 2026/249 fixing for 2026, 2027 and 2028 the fishing opportunities for certain fish stocks, applicable in Union waters and, for Union fishing vessels, in certain non-Union waters",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17137-2026-INIT/en/pdf",
+   "kind": "document",
+   "body": "Consejo",
+   "step": null,
+   "meeting_date": null
+  }
+ ],
+ "tags": [],
+ "progress": {
+  "stages": [
+   {
+    "key": "proposal",
+    "label": "Propuesta de la Comisión",
+    "state": "done",
+    "date": "2026-12-15",
+    "detail": "en el Consejo (ST 17137/26)"
+   },
+   {
+    "key": "council_wp",
+    "label": "Grupo de trabajo del Consejo",
+    "state": "current",
+    "date": null,
+    "detail": ""
+   },
+   {
+    "key": "council_agreement",
+    "label": "Acuerdo en el Consejo",
+    "state": "pending",
+    "date": null,
+    "detail": ""
+   },
+   {
+    "key": "council_adoption",
+    "label": "Adopción",
+    "state": "pending",
+    "date": null,
+    "detail": ""
+   }
+  ],
+  "done": 1,
+  "total": 4,
+  "current": "council_wp",
+  "current_label": "Grupo de trabajo del Consejo",
+  "hint": "Se negocia en el grupo de trabajo del Consejo",
+  "next_label": "Acuerdo en el Consejo",
+  "next_date": null
+ },
+ "followed": false,
+ "follow_url": ""
+}
