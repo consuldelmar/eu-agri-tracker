@@ -4,7 +4,7 @@
  "type": "COD",
  "title": "Modificación del Reglamento (UE) 2019/1753 en lo que respecta a las modificaciones del Reglamento Común del Arreglo de Lisboa relativo a las Denominaciones de Origen y las Indicaciones Geográficas aprobadas por la Asamblea de la Unión de Lisboa el 14 de julio de 2025\n",
  "title_en": "Amending Regulation (EU) 2019/1753 as regards amendments adopted by the Assembly of the Lisbon Union on 14 July 2025 to the Common Regulations under the Lisbon Agreement on Appellations of Origin and Geographical Indications",
- "stage": "Posición del Parlamento aprobada en el Pleno",
+ "stage": "Acto firmado",
  "ongoing": true,
  "committees": [
   {
@@ -95,7 +95,7 @@
   }
  ],
  "started": "2026-03-09",
- "last_activity": "2026-11-12",
+ "last_activity": "2026-12-16",
  "events": [
   {
    "date": "2026-03-09",
@@ -220,15 +220,15 @@
    "title": "Votación en el Pleno",
    "docs": [
     {
-     "id": "CRE-10-2026-11-12-ITM-006-09",
-     "title": "Debate en el Pleno (acta literal)",
-     "url": "https://www.europarl.europa.eu/doceo/document/CRE-10-2026-11-12-ITM-006-09_EN.html",
-     "kind": "minutes"
-    },
-    {
      "id": "PV-10-2026-11-12-ITM-006-09",
      "title": "Acta del Pleno",
      "url": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-12-ITM-006-09_EN.html",
+     "kind": "minutes"
+    },
+    {
+     "id": "CRE-10-2026-11-12-ITM-006-09",
+     "title": "Debate en el Pleno (acta literal)",
+     "url": "https://www.europarl.europa.eu/doceo/document/CRE-10-2026-11-12-ITM-006-09_EN.html",
      "kind": "minutes"
     }
    ]
@@ -245,6 +245,12 @@
      "kind": "report"
     }
    ]
+  },
+  {
+   "date": "2026-12-16",
+   "type": "SIGNATURE",
+   "title": "Acto firmado",
+   "docs": []
   }
  ],
  "docs": [

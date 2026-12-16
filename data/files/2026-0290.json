@@ -12,7 +12,35 @@
    "role": "lead"
   }
  ],
- "people": [],
+ "people": [
+  {
+   "id": "257080",
+   "name": "Piotr MÜLLER",
+   "group": "ECR",
+   "country": "PL",
+   "role": "rapporteur",
+   "committee": "PECH",
+   "since": "2026-11-09"
+  },
+  {
+   "id": "214839",
+   "name": "Emma YTTERELL",
+   "group": "Renew",
+   "country": "SE",
+   "role": "shadow",
+   "committee": "PECH",
+   "since": "2026-11-04"
+  },
+  {
+   "id": "96675",
+   "name": "Isabella LÖVIN",
+   "group": "Verts/ALE",
+   "country": "SE",
+   "role": "shadow",
+   "committee": "PECH",
+   "since": "2026-11-04"
+  }
+ ],
  "started": "2026-10-19",
  "last_activity": "2026-10-19",
  "events": [
@@ -136,8 +164,6 @@
    "meeting_date": "2026-12-02"
   }
  ],
- "followed": false,
- "follow_url": "",
  "tags": [
   "Pesca"
  ],
@@ -214,5 +240,7 @@
   "hint": "El PE fija su posición o el mandato para negociar",
   "next_label": "Trílogos",
   "next_date": null
- }
+ },
+ "followed": false,
+ "follow_url": ""
 }

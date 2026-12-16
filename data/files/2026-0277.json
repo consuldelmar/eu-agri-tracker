@@ -38,6 +38,24 @@
    "role": "opinion_rapporteur",
    "committee": "AGRI",
    "since": "2026-11-04"
+  },
+  {
+   "id": "197552",
+   "name": "Veronika VRECIONOVÁ",
+   "group": "ECR",
+   "country": "CZ",
+   "role": "opinion_shadow",
+   "committee": "AGRI",
+   "since": "2026-12-15"
+  },
+  {
+   "id": "197558",
+   "name": "Asger CHRISTENSEN",
+   "group": "Renew",
+   "country": "DK",
+   "role": "opinion_shadow",
+   "committee": "AGRI",
+   "since": "2026-12-15"
   }
  ],
  "started": null,

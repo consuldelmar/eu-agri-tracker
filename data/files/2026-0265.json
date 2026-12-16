@@ -55,6 +55,15 @@
    "since": "2026-11-25"
   },
   {
+   "id": "257057",
+   "name": "João COTRIM DE FIGUEIREDO",
+   "group": "Renew",
+   "country": "PT",
+   "role": "opinion_shadow",
+   "committee": "INTA",
+   "since": "2026-12-01"
+  },
+  {
    "id": "257437",
    "name": "Catarina VIEIRA",
    "group": "Verts/ALE",
@@ -89,15 +98,6 @@
    "role": "opinion_shadow",
    "committee": "EMPL",
    "since": "2026-11-04"
-  },
-  {
-   "id": "257143",
-   "name": "Mariateresa VIVALDINI",
-   "group": "ECR",
-   "country": "IT",
-   "role": "opinion_shadow",
-   "committee": "EMPL",
-   "since": "2026-12-02"
   },
   {
    "id": "124700",
@@ -199,6 +199,15 @@
    "since": "2026-10-12"
   },
   {
+   "id": "257143",
+   "name": "Mariateresa VIVALDINI",
+   "group": "ECR",
+   "country": "IT",
+   "role": "opinion_shadow",
+   "committee": "ITRE",
+   "since": "2026-12-02"
+  },
+  {
    "id": "256976",
    "name": "Brigitte VAN DEN BERG",
    "group": "Renew",
@@ -215,6 +224,15 @@
    "role": "opinion_shadow",
    "committee": "ITRE",
    "since": "2026-11-04"
+  },
+  {
+   "id": "236053",
+   "name": "Marina MESURE",
+   "group": "The Left",
+   "country": "FR",
+   "role": "opinion_shadow",
+   "committee": "ITRE",
+   "since": "2026-11-26"
   },
   {
    "id": "257070",
@@ -242,6 +260,15 @@
    "role": "shadow",
    "committee": "IMCO",
    "since": "2026-11-17"
+  },
+  {
+   "id": "197627",
+   "name": "Virginie JORON",
+   "group": "PfE",
+   "country": "FR",
+   "role": "shadow",
+   "committee": "IMCO",
+   "since": "2026-11-23"
   },
   {
    "id": "257003",

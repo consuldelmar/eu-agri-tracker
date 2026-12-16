@@ -4,7 +4,7 @@
  "type": "COD",
  "title": "Modificación de las Directivas 2008/98/CE, 2010/75/UE, (UE) 2015/2193 y (UE) 2024/1785 del Parlamento Europeo y del Consejo en lo que respecta a la simplificación de determinados requisitos y la reducción de la carga administrativa",
  "title_en": "Amending Directives 2008/98/EC, 2010/75/EU, (EU) 2015/2193 and (EU) 2024/1785 of the European Parliament and of the Council as regards simplification of some requirements and reduction of administrative burden",
- "stage": "Informe aprobado en comisión",
+ "stage": "Devuelto a comisión para negociaciones (trílogos)",
  "ongoing": true,
  "committees": [
   {
@@ -361,6 +361,38 @@
   },
   {
    "date": "2026-12-15",
+   "type": "PLENARY_AMEND",
+   "title": "Enmiendas aprobadas en el Pleno",
+   "docs": [
+    {
+     "id": "TA-10-2026-0425",
+     "title": "Texto aprobado P10_TA(2026)0425",
+     "url": "https://www.europarl.europa.eu/doceo/document/TA-10-2026-0425_EN.html",
+     "kind": "adopted_text"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "type": "PLENARY_REFER_COMMITTEE_INTERINSTITUTIONAL_NEGOTIATIONS",
+   "title": "Devuelto a comisión para negociaciones (trílogos)",
+   "docs": []
+  },
+  {
+   "date": "2026-12-15",
+   "type": "PLENARY_VOTE",
+   "title": "Votación en el Pleno",
+   "docs": [
+    {
+     "id": "PV-10-2026-12-15-ITM-009-13",
+     "title": "Acta del Pleno",
+     "url": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-12-15-ITM-009-13_EN.html",
+     "kind": "minutes"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
    "type": "PLENARY_VOTE_RESULTS",
    "title": "Resultados de votación en el Pleno",
    "docs": [
@@ -503,6 +535,13 @@
    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0329_EN.html",
    "kind": "report",
    "date": "2026-12-15"
+  },
+  {
+   "id": "TA-10-2026-0425",
+   "title": "Texto aprobado P10_TA(2026)0425",
+   "url": "https://www.europarl.europa.eu/doceo/document/TA-10-2026-0425_EN.html",
+   "kind": "adopted_text",
+   "date": "2026-12-15"
   }
  ],
  "amendments": {
@@ -597,14 +636,14 @@
    {
     "key": "ep_mandate",
     "label": "Posición del PE",
-    "state": "current",
-    "date": null,
-    "detail": ""
+    "state": "done",
+    "date": "2026-12-15",
+    "detail": "devuelto a comisión para negociar"
    },
    {
     "key": "council_mandate",
     "label": "Posición del Consejo",
-    "state": "pending",
+    "state": "current",
     "date": null,
     "detail": ""
    },
@@ -644,12 +683,12 @@
     "detail": ""
    }
   ],
-  "done": 2,
+  "done": 3,
   "total": 9,
-  "current": "ep_mandate",
-  "current_label": "Posición del PE",
-  "hint": "El PE fija su posición o el mandato para negociar",
-  "next_label": "Posición del Consejo",
+  "current": "council_mandate",
+  "current_label": "Posición del Consejo",
+  "hint": "El Consejo fija su orientación general o mandato",
+  "next_label": "Trílogos",
   "next_date": null
  },
  "followed": false,

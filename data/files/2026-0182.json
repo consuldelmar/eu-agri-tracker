@@ -4,8 +4,8 @@
  "type": "NLE",
  "title": "Acuerdo de Asociación Económica Global entre la Unión Europea e Indonesia",
  "title_en": "EU–Indonesia Comprehensive Economic Partnership Agreement",
- "stage": "Remitido a comisión",
- "ongoing": true,
+ "stage": "Debate en el Pleno",
+ "ongoing": false,
  "committees": [
   {
    "code": "INTA",
@@ -158,7 +158,7 @@
   }
  ],
  "started": "2026-10-21",
- "last_activity": "2026-12-14",
+ "last_activity": "2026-12-16",
  "events": [
   {
    "date": "2026-10-21",
@@ -210,6 +210,56 @@
      "kind": "report"
     }
    ]
+  },
+  {
+   "date": "2026-12-15",
+   "type": "PLENARY_DEBATE",
+   "title": "Debate en el Pleno",
+   "docs": [
+    {
+     "id": "A-10-2026-0321",
+     "title": "Informe A10-0321/2026",
+     "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0321_EN.html",
+     "kind": "report"
+    },
+    {
+     "id": "C-10-2026-0315",
+     "title": "Propuesta o documento recibido C10-0315/2026",
+     "url": "",
+     "kind": "proposal"
+    },
+    {
+     "id": "A-10-2026-0350",
+     "title": "Informe A10-0350/2026",
+     "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0350_EN.html",
+     "kind": "report"
+    },
+    {
+     "id": "A-10-2026-0351",
+     "title": "Informe A10-0351/2026",
+     "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0351_EN.html",
+     "kind": "report"
+    },
+    {
+     "id": "C-10-2026-0316",
+     "title": "Propuesta o documento recibido C10-0316/2026",
+     "url": "",
+     "kind": "proposal"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "type": "PLENARY_VOTE_RESULTS",
+   "title": "Resultados de votación en el Pleno",
+   "docs": [
+    {
+     "id": "A-10-2026-0350",
+     "title": "Informe A10-0350/2026",
+     "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0350_EN.html",
+     "kind": "report"
+    }
+   ]
   }
  ],
  "docs": [
@@ -228,11 +278,39 @@
    "date": "2026-12-01"
   },
   {
+   "id": "A-10-2026-0321",
+   "title": "Informe A10-0321/2026",
+   "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0321_EN.html",
+   "kind": "report",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "C-10-2026-0315",
+   "title": "Propuesta o documento recibido C10-0315/2026",
+   "url": "",
+   "kind": "proposal",
+   "date": "2026-12-15"
+  },
+  {
    "id": "A-10-2026-0350",
    "title": "Informe A10-0350/2026",
    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0350_EN.html",
    "kind": "report",
-   "date": "2026-12-14"
+   "date": "2026-12-15"
+  },
+  {
+   "id": "A-10-2026-0351",
+   "title": "Informe A10-0351/2026",
+   "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0351_EN.html",
+   "kind": "report",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "C-10-2026-0316",
+   "title": "Propuesta o documento recibido C10-0316/2026",
+   "url": "",
+   "kind": "proposal",
+   "date": "2026-12-15"
   }
  ],
  "amendments": {
@@ -330,16 +408,16 @@
    {
     "key": "ep_plenary",
     "label": "Pleno del PE",
-    "state": "current",
-    "date": null,
-    "detail": ""
+    "state": "done",
+    "date": "2026-12-16",
+    "detail": "votado en el Pleno"
    }
   ],
-  "done": 2,
+  "done": 3,
   "total": 3,
-  "current": "ep_plenary",
+  "current": null,
   "current_label": "Pleno del PE",
-  "hint": "Votación en el Pleno del PE",
+  "hint": "",
   "next_label": "",
   "next_date": {
    "date": "2026-12-16",
