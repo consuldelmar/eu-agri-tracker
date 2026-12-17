@@ -220,7 +220,7 @@
   }
  ],
  "started": "2026-05-21",
- "last_activity": "2026-11-13",
+ "last_activity": "2026-12-17",
  "events": [
   {
    "date": "2026-05-21",
@@ -240,6 +240,19 @@
      "kind": "draft_report"
     }
    ]
+  },
+  {
+   "date": "2026-12-17",
+   "type": "COMMITTEE_TABLING_AMENDMENT",
+   "title": "Enmiendas presentadas en comisión",
+   "docs": [
+    {
+     "id": "JURI-AM-799784",
+     "title": "Enmiendas en comisión JURI (799784)",
+     "url": "https://www.europarl.europa.eu/doceo/document/JURI-AM-799784_EN.pdf",
+     "kind": "committee_amendments"
+    }
+   ]
   }
  ],
  "docs": [
@@ -249,11 +262,18 @@
    "url": "https://www.europarl.europa.eu/doceo/document/JURI-PR-797682_EN.pdf",
    "kind": "draft_report",
    "date": "2026-11-13"
+  },
+  {
+   "id": "JURI-AM-799784",
+   "title": "Enmiendas en comisión JURI (799784)",
+   "url": "https://www.europarl.europa.eu/doceo/document/JURI-AM-799784_EN.pdf",
+   "kind": "committee_amendments",
+   "date": "2026-12-17"
   }
  ],
  "amendments": {
   "plenary": 0,
-  "committee_documents": 0
+  "committee_documents": 1
  },
  "ep_scheduled": [],
  "links": {

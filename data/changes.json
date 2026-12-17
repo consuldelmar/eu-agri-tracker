@@ -3650,5 +3650,38 @@
   "importance": "normal",
   "seen": "2026-12-17",
   "file_id": "2026-0383"
+ },
+ {
+  "id": "60338a78f746",
+  "date": "2026-12-17",
+  "ref": "2026/2061(INI)",
+  "kind": "event",
+  "text": "2026-12-17: Enmiendas presentadas en comisión",
+  "url": "https://www.europarl.europa.eu/doceo/document/JURI-AM-799784_EN.pdf",
+  "importance": "low",
+  "seen": "2026-12-17",
+  "file_id": "2026-2061"
+ },
+ {
+  "id": "59e929c1bb36",
+  "date": "2026-12-17",
+  "ref": "2026/2061(INI)",
+  "kind": "doc",
+  "text": "Nuevo documento: Enmiendas en comisión JURI (799784)",
+  "url": "https://www.europarl.europa.eu/doceo/document/JURI-AM-799784_EN.pdf",
+  "importance": "low",
+  "seen": "2026-12-17",
+  "file_id": "2026-2061"
+ },
+ {
+  "id": "f38f35186daa",
+  "date": "2026-12-17",
+  "ref": "2025/0238(COD)",
+  "kind": "event",
+  "text": "2026-12-17: Informe aprobado en comisión",
+  "url": "",
+  "importance": "high",
+  "seen": "2026-12-17",
+  "file_id": "2025-0238"
  }
 ]

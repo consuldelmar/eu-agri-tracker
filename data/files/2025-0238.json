@@ -4,7 +4,7 @@
  "type": "COD",
  "title": "Establecimiento del Fondo Europeo de Desarrollo Regional, en particular para la cooperación territorial europea (Interreg) y el Fondo de Cohesión como parte del Fondo establecido en el Reglamento (UE) [...] [Reglamento sobre los planes CNR], y establecimiento de las condiciones para la ejecución del apoyo de la Unión al desarrollo regional para el período 2028-2034",
  "title_en": "Establishing the European Fund for Regional Development including for European Territorial Cooperation (Interreg) and the Cohesion Fund as part of the Fund set out in Regulation (EU) […]  [NRP] and establishing conditions for the implementation of the Union support to regional development from 2028 to 2034",
- "stage": "Proyecto de informe presentado en comisión",
+ "stage": "Informe aprobado en comisión",
  "ongoing": true,
  "committees": [
   {
@@ -270,7 +270,7 @@
   }
  ],
  "started": "2025-10-23",
- "last_activity": "2026-09-16",
+ "last_activity": "2026-12-17",
  "events": [
   {
    "date": "2025-10-23",
@@ -374,6 +374,12 @@
      "kind": "committee_amendments"
     }
    ]
+  },
+  {
+   "date": "2026-12-17",
+   "type": "COMMITTEE_ADOPTING_REPORT",
+   "title": "Informe aprobado en comisión",
+   "docs": []
   }
  ],
  "docs": [
@@ -493,14 +499,14 @@
    {
     "key": "ep_committee",
     "label": "Comisión del PE",
-    "state": "current",
-    "date": null,
-    "detail": ""
+    "state": "done",
+    "date": "2026-12-17",
+    "detail": "informe aprobado"
    },
    {
     "key": "ep_mandate",
     "label": "Posición del PE",
-    "state": "pending",
+    "state": "current",
     "date": null,
     "detail": ""
    },
@@ -547,12 +553,12 @@
     "detail": ""
    }
   ],
-  "done": 1,
+  "done": 2,
   "total": 9,
-  "current": "ep_committee",
-  "current_label": "Comisión del PE",
-  "hint": "La comisión del PE prepara y vota su informe",
-  "next_label": "Posición del PE",
+  "current": "ep_mandate",
+  "current_label": "Posición del PE",
+  "hint": "El PE fija su posición o el mandato para negociar",
+  "next_label": "Posición del Consejo",
   "next_date": {
    "date": "2026-12-17",
    "body": "Comisión REGI del PE"
