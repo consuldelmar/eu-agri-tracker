@@ -3683,5 +3683,38 @@
   "importance": "high",
   "seen": "2026-12-17",
   "file_id": "2025-0238"
+ },
+ {
+  "id": "29dde5e62c0e",
+  "date": "2026-12-15",
+  "ref": "2026/0289(COD)",
+  "kind": "event",
+  "text": "2026-12-15: Proyecto de informe presentado en comisión",
+  "url": "https://www.europarl.europa.eu/doceo/document/PECH-PR-799715_EN.pdf",
+  "importance": "high",
+  "seen": "2026-12-17",
+  "file_id": "2026-0289"
+ },
+ {
+  "id": "d392219516fd",
+  "date": "2026-12-15",
+  "ref": "2026/0289(COD)",
+  "kind": "doc",
+  "text": "Nuevo documento: Proyecto de informe PECH (799715)",
+  "url": "https://www.europarl.europa.eu/doceo/document/PECH-PR-799715_EN.pdf",
+  "importance": "low",
+  "seen": "2026-12-17",
+  "file_id": "2026-0289"
+ },
+ {
+  "id": "b9e30cc0a104",
+  "date": "2026-12-17",
+  "ref": "2026/3038(DEA)",
+  "kind": "new",
+  "text": "Nuevo expediente en seguimiento: Reglamento Delegado de la Comisión por el que se modifica el Reglamento (UE) 2019/1241 del Parlamento Europeo y del Consejo en lo que respecta a la prórroga del período de veda de la pesca de vieira (Pecten maximus) en la zona de recuperación de la población del canal de la Mancha",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/3038(DEA)",
+  "importance": "normal",
+  "seen": "2026-12-17",
+  "file_id": "2026-3038"
  }
 ]
