@@ -10418,6 +10418,221 @@
     "2014/47"
    ],
    "cm_clean": true
+  },
+  "ST-14908-2026-INIT": {
+   "id": "ST-14908-2026-INIT",
+   "code": "ST 14908/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on establishing a framework of measures for strengthening Union's biotechnology and biomanufacturing sectors particularly in the area of health and amending Regulations (EC) No 178/2002, (EC) No 1394/2007, (EU) No 536/2014, (EU) 2019/6, (EU) 2024/795 and (EU) 2024/1938 (European Biotech Act) - First Presidency compromise text on Chapter 4 (SPC)",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-14908-2026-INIT/en/pdf",
+   "date": "2026-10-29",
+   "step": "Texto de compromiso de la Presidencia",
+   "refs": [
+    "2025/0406(COD)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2025/0406(COD)": "REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on establishing a framework of measures for strengthening Union's biotechnology and biomanufacturing sectors particularly in the area of health and amending Regulations (EC) No 178/2002, (EC) No 1394/2007, (EU) No 536/2014, (EU) 2019/6, (EU) 2024/795 and (EU) 2024/1938 (European Biotech Act)"
+   }
+  },
+  "WK-16179-2026-INIT": {
+   "id": "WK-16179-2026-INIT",
+   "code": "WK 16179/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Meeting of the Working Party on Pharmaceuticals and Medical Devices\n- Presentation by the Presidency",
+   "url": "https://data.consilium.europa.eu/doc/document/WK-16179-2026-INIT/en/pdf",
+   "date": "2026-10-21",
+   "step": null,
+   "refs": [
+    "2025/0406(COD)"
+   ],
+   "read": true,
+   "ref_titles": {}
+  },
+  "WK-18442-2026-INIT": {
+   "id": "WK-18442-2026-INIT",
+   "code": "WK 18442/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "AHWP MFF - National and Regional Partnerships: Indicative timetable for the 1st semester of 2027",
+   "url": "https://data.consilium.europa.eu/doc/document/WK-18442-2026-INIT/en/pdf",
+   "date": "2026-11-27",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-17394-2026-INIT": {
+   "id": "ST-17394-2026-INIT",
+   "code": "ST 17394/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "COMMISSION DELEGATED REGULATION (EU) .../...amending Delegated Regulation (EU) 2019/624 as regards ante- and post-mortem inspections in low-capacity slaughterhouses and game-handling establishments",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17394-2026-INIT/en/pdf",
+   "date": "2026-12-16",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-17397-2026-INIT": {
+   "id": "ST-17397-2026-INIT",
+   "code": "ST 17397/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "COMMISSION DELEGATED REGULATION (EU) ... /... amending Delegated Regulation (EU) 2022/2292 as regards the requirements for the entry into the Union of certain highly refined products and certain composite products of animal origin",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17397-2026-INIT/en/pdf",
+   "date": "2026-12-16",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-17391-2026-INIT": {
+   "id": "ST-17391-2026-INIT",
+   "code": "ST 17391/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "COMMISSION DELEGATED REGULATION (EU) .../... amending Delegated Regulation (EU) 2026/744 on a temporary exceptional crisis distillation measure to address the market disturbance in the wine sector in France in the marketing year 2025/2026, as regards the deadline for payments to be eligible for financial support and the deadline for notification",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17391-2026-INIT/en/pdf",
+   "date": "2026-12-16",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
+  },
+  "PE-68-2026-REV-1": {
+   "id": "PE-68-2026-REV-1",
+   "code": "PE 68/26 REV 1",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL AMENDING REGULATION (EU) 2018/848 AS REGARDS CERTAIN PRODUCTION, LABELLING AND CERTIFICATION RULES AND CERTAIN RULES ON TRADE WITH THIRD COUNTRIES",
+   "url": "https://data.consilium.europa.eu/doc/document/PE-68-2026-REV-1/en/pdf",
+   "date": "2026-12-16",
+   "step": null,
+   "refs": [
+    "2025/0417(COD)"
+   ],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-16429-2026-INIT": {
+   "id": "ST-16429-2026-INIT",
+   "code": "ST 16429/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "COUNCIL OF THE EUROPEAN UNION (Agriculture and Fisheries)",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16429-2026-INIT/en/pdf",
+   "date": "2026-12-17",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-14873-2026-INIT": {
+   "id": "ST-14873-2026-INIT",
+   "code": "ST 14873/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Blue NDC Challenge: Commission's intention to participate in a non-binding instrument - informal written consultation",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-14873-2026-INIT/en/pdf",
+   "date": "2026-10-30",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-17388-2026-INIT": {
+   "id": "ST-17388-2026-INIT",
+   "code": "ST 17388/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulation (EU) 2019/1022 as regards certain rules for the fixing of fishing opportunities in the western Mediterranean Sea",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17388-2026-INIT/en/pdf",
+   "date": "2026-12-16",
+   "step": null,
+   "refs": [
+    "2026/0383(COD)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2026/0383(COD)": "REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulation (EU) 2019/1022 as regards certain rules for the fixing of fishing opportunities in the western Mediterranean Sea"
+   }
+  },
+  "ST-17396-2026-INIT": {
+   "id": "ST-17396-2026-INIT",
+   "code": "ST 17396/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "REPORT FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT AND THE COUNCIL on the implementation of Regulation (EC) No 762/2008 of the European Parliament and of the Council on the submission by Member States of statistics on aquaculture and repealing Council Regulation (EC) 788/96",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17396-2026-INIT/en/pdf",
+   "date": "2026-12-16",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
+  },
+  "PE-57-2026-REV-1": {
+   "id": "PE-57-2026-REV-1",
+   "code": "PE 57/26 REV 1",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL ON THE EUROPEAN CHEMICALS AGENCY AND AMENDING REGULATIONS (EC) No 1907/2006, (EU) No 528/2012, (EU) No 649/2012 AND (EU) 2019/1021",
+   "url": "https://data.consilium.europa.eu/doc/document/PE-57-2026-REV-1/en/pdf",
+   "date": "2026-12-16",
+   "step": null,
+   "refs": [
+    "2025/0207(COD)"
+   ],
+   "read": true,
+   "ref_titles": {}
+  },
+  "PE-63-2026-REV-1": {
+   "id": "PE-63-2026-REV-1",
+   "code": "PE 63/26 REV 1",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL AMENDING REGULATION (EU) 2019/1753 AS REGARDS AMENDMENTS TO THE COMMON REGULATIONS UNDER THE LISBON AGREEMENT FOR THE PROTECTION OF APPELLATIONS OF ORIGIN AND THEIR INTERNATIONAL REGISTRATION AND THE GENEVA ACT OF THE LISBON AGREEMENT ON APPELLATIONS OF ORIGIN AND GEOGRAPHICAL INDICATIONS",
+   "url": "https://data.consilium.europa.eu/doc/document/PE-63-2026-REV-1/en/pdf",
+   "date": "2026-12-16",
+   "step": null,
+   "refs": [
+    "2026/0044(COD)"
+   ],
+   "read": true,
+   "ref_titles": {}
+  },
+  "PE-67-2026-REV-1": {
+   "id": "PE-67-2026-REV-1",
+   "code": "PE 67/26 REV 1",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "DECISION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL AMENDING DECISION (EU) 2015/1814 AS REGARDS THE INVALIDATION OF ALLOWANCES IN THE MARKET STABILITY RESERVE",
+   "url": "https://data.consilium.europa.eu/doc/document/PE-67-2026-REV-1/en/pdf",
+   "date": "2026-12-16",
+   "step": null,
+   "refs": [
+    "2026/0085(COD)"
+   ],
+   "read": true,
+   "ref_titles": {}
+  },
+  "PE-71-2026-REV-1": {
+   "id": "PE-71-2026-REV-1",
+   "code": "PE 71/26 REV 1",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL AMENDING REGULATION (EU) 2024/1787 ON THE REDUCTION OF METHANE EMISSIONS IN THE ENERGY SECTOR AS REGARDS THE POSTPONEMENT OF CERTAIN OBLIGATIONS",
+   "url": "https://data.consilium.europa.eu/doc/document/PE-71-2026-REV-1/en/pdf",
+   "date": "2026-12-16",
+   "step": null,
+   "refs": [
+    "2026/0325(COD)"
+   ],
+   "read": true,
+   "ref_titles": {}
   }
  },
  "first_run_done": true,

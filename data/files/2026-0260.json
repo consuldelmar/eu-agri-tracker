@@ -4,7 +4,7 @@
  "type": "CNS",
  "title": "Régimen del arbitrio de los departamentos franceses de ultramar en las regiones ultraperiféricas francesas",
  "title_en": "Dock dues scheme in the French outermost regions",
- "stage": "Informe aprobado en comisión",
+ "stage": "Decisión del Pleno",
  "ongoing": false,
  "committees": [
   {
@@ -107,6 +107,32 @@
   },
   {
    "date": "2026-12-16",
+   "type": "PLENARY_DECISION",
+   "title": "Decisión del Pleno",
+   "docs": [
+    {
+     "id": "TA-10-2026-0438",
+     "title": "Texto aprobado P10_TA(2026)0438",
+     "url": "https://www.europarl.europa.eu/doceo/document/TA-10-2026-0438_EN.html",
+     "kind": "adopted_text"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "type": "PLENARY_VOTE",
+   "title": "Votación en el Pleno",
+   "docs": [
+    {
+     "id": "PV-10-2026-12-16-ITM-008-06",
+     "title": "Acta del Pleno",
+     "url": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-12-16-ITM-008-06_EN.html",
+     "kind": "minutes"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
    "type": "PLENARY_VOTE_RESULTS",
    "title": "Resultados de votación en el Pleno",
    "docs": [
@@ -141,6 +167,13 @@
    "kind": "plenary_amendments",
    "amendments": 9,
    "date": "2026-12-08"
+  },
+  {
+   "id": "TA-10-2026-0438",
+   "title": "Texto aprobado P10_TA(2026)0438",
+   "url": "https://www.europarl.europa.eu/doceo/document/TA-10-2026-0438_EN.html",
+   "kind": "adopted_text",
+   "date": "2026-12-16"
   }
  ],
  "amendments": {

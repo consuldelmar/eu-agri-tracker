@@ -3540,5 +3540,115 @@
   "importance": "high",
   "seen": "2026-12-16",
   "file_id": "2026-0260"
+ },
+ {
+  "id": "f1f099f5e9c1",
+  "date": "2026-12-16",
+  "ref": "2026/0044(COD)",
+  "kind": "council_doc",
+  "text": "Documento del Consejo: REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL AMENDING REGULATION (EU) 2019/1753 AS REGARDS AMENDMENTS TO THE COMMON REGULATIONS  — PE 63/26 REV 1",
+  "url": "https://data.consilium.europa.eu/doc/document/PE-63-2026-REV-1/en/pdf",
+  "importance": "low",
+  "seen": "2026-12-17",
+  "file_id": "2026-0044"
+ },
+ {
+  "id": "09fbb7319770",
+  "date": "2026-12-16",
+  "ref": "2026/0182(NLE)",
+  "kind": "event",
+  "text": "2026-12-16: Decisión del Pleno",
+  "url": "https://www.europarl.europa.eu/doceo/document/TA-10-2026-0435_EN.html",
+  "importance": "high",
+  "seen": "2026-12-17",
+  "file_id": "2026-0182"
+ },
+ {
+  "id": "d1c19d69817b",
+  "date": "2026-12-16",
+  "ref": "2026/0182(NLE)",
+  "kind": "event",
+  "text": "2026-12-16: Votación en el Pleno",
+  "url": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-12-16-ITM-008-03_EN.html",
+  "importance": "low",
+  "seen": "2026-12-17",
+  "file_id": "2026-0182"
+ },
+ {
+  "id": "b78bb527d090",
+  "date": "2026-12-16",
+  "ref": "2026/0182(NLE)",
+  "kind": "doc",
+  "text": "Nuevo documento: Texto aprobado P10_TA(2026)0435",
+  "url": "https://www.europarl.europa.eu/doceo/document/TA-10-2026-0435_EN.html",
+  "importance": "low",
+  "seen": "2026-12-17",
+  "file_id": "2026-0182"
+ },
+ {
+  "id": "3a291f503a80",
+  "date": "2026-12-17",
+  "ref": "2025/0545(COD)",
+  "kind": "event",
+  "text": "2026-12-17: Informe aprobado en comisión",
+  "url": "",
+  "importance": "high",
+  "seen": "2026-12-17",
+  "file_id": "2025-0545"
+ },
+ {
+  "id": "a68d42dd2f51",
+  "date": "2026-12-16",
+  "ref": "2025/0417(COD)",
+  "kind": "council_doc",
+  "text": "Documento del Consejo: REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL AMENDING REGULATION (EU) 2018/848 AS REGARDS CERTAIN PRODUCTION, LABELLING AND CERT — PE 68/26 REV 1",
+  "url": "https://data.consilium.europa.eu/doc/document/PE-68-2026-REV-1/en/pdf",
+  "importance": "low",
+  "seen": "2026-12-17",
+  "file_id": "2025-0417"
+ },
+ {
+  "id": "9364124b8b64",
+  "date": "2026-12-16",
+  "ref": "2026/0260(CNS)",
+  "kind": "event",
+  "text": "2026-12-16: Decisión del Pleno",
+  "url": "https://www.europarl.europa.eu/doceo/document/TA-10-2026-0438_EN.html",
+  "importance": "high",
+  "seen": "2026-12-17",
+  "file_id": "2026-0260"
+ },
+ {
+  "id": "1f1c716d1d17",
+  "date": "2026-12-16",
+  "ref": "2026/0260(CNS)",
+  "kind": "event",
+  "text": "2026-12-16: Votación en el Pleno",
+  "url": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-12-16-ITM-008-06_EN.html",
+  "importance": "low",
+  "seen": "2026-12-17",
+  "file_id": "2026-0260"
+ },
+ {
+  "id": "f13ac29a445d",
+  "date": "2026-12-16",
+  "ref": "2026/0260(CNS)",
+  "kind": "doc",
+  "text": "Nuevo documento: Texto aprobado P10_TA(2026)0438",
+  "url": "https://www.europarl.europa.eu/doceo/document/TA-10-2026-0438_EN.html",
+  "importance": "low",
+  "seen": "2026-12-17",
+  "file_id": "2026-0260"
+ },
+ {
+  "id": "d9e3866b13a9",
+  "date": "2026-12-17",
+  "ref": "2026/0383(COD)",
+  "kind": "new",
+  "text": "Nuevo expediente en seguimiento: 2026/0383(COD)",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0383(COD)",
+  "importance": "normal",
+  "seen": "2026-12-17",
+  "file_id": "2026-0383"
  }
 ]

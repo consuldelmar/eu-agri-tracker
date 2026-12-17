@@ -4,7 +4,7 @@
  "type": "NLE",
  "title": "Acuerdo de Asociación Económica Global entre la Unión Europea e Indonesia",
  "title_en": "EU–Indonesia Comprehensive Economic Partnership Agreement",
- "stage": "Debate en el Pleno",
+ "stage": "Decisión del Pleno",
  "ongoing": false,
  "committees": [
   {
@@ -250,6 +250,32 @@
   },
   {
    "date": "2026-12-16",
+   "type": "PLENARY_DECISION",
+   "title": "Decisión del Pleno",
+   "docs": [
+    {
+     "id": "TA-10-2026-0435",
+     "title": "Texto aprobado P10_TA(2026)0435",
+     "url": "https://www.europarl.europa.eu/doceo/document/TA-10-2026-0435_EN.html",
+     "kind": "adopted_text"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "type": "PLENARY_VOTE",
+   "title": "Votación en el Pleno",
+   "docs": [
+    {
+     "id": "PV-10-2026-12-16-ITM-008-03",
+     "title": "Acta del Pleno",
+     "url": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-12-16-ITM-008-03_EN.html",
+     "kind": "minutes"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
    "type": "PLENARY_VOTE_RESULTS",
    "title": "Resultados de votación en el Pleno",
    "docs": [
@@ -311,6 +337,13 @@
    "url": "",
    "kind": "proposal",
    "date": "2026-12-15"
+  },
+  {
+   "id": "TA-10-2026-0435",
+   "title": "Texto aprobado P10_TA(2026)0435",
+   "url": "https://www.europarl.europa.eu/doceo/document/TA-10-2026-0435_EN.html",
+   "kind": "adopted_text",
+   "date": "2026-12-16"
   }
  ],
  "amendments": {
