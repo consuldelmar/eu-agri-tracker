@@ -1989,9 +1989,9 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-16",
+   "fetched": "2026-12-17",
    "place": "Estrasburgo",
-   "final": false
+   "final": true
   },
   "2026-11-26": {
    "date": "2026-11-26",
@@ -2219,7 +2219,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-16",
+   "fetched": "2026-12-17",
    "place": "Estrasburgo",
    "final": false
   },
@@ -2425,7 +2425,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-16",
+   "fetched": "2026-12-17",
    "place": "Estrasburgo",
    "final": false
   },
@@ -3156,7 +3156,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-16",
+   "fetched": "2026-12-17",
    "place": "Estrasburgo",
    "final": false
   },
@@ -3214,7 +3214,10 @@
      ],
      "people": [
       "Oliver Schenk"
-     ]
+     ],
+     "result": {
+      "outcome": "ADOPTED"
+     }
     },
     {
      "id": "V-65",
@@ -3237,7 +3240,13 @@
      ],
      "people": [
       "Iuliu Winkler"
-     ]
+     ],
+     "result": {
+      "outcome": "ADOPTED",
+      "for": 448,
+      "against": 87,
+      "abst": 103
+     }
     },
     {
      "id": "V-34",
@@ -3262,7 +3271,13 @@
      ],
      "people": [
       "Iuliu Winkler"
-     ]
+     ],
+     "result": {
+      "outcome": "ADOPTED",
+      "for": 471,
+      "against": 91,
+      "abst": 80
+     }
     },
     {
      "id": "V-33",
@@ -3287,7 +3302,13 @@
      ],
      "people": [
       "Iuliu Winkler"
-     ]
+     ],
+     "result": {
+      "outcome": "ADOPTED",
+      "for": 528,
+      "against": 75,
+      "abst": 40
+     }
     },
     {
      "id": "V-40",
@@ -3312,7 +3333,13 @@
      ],
      "people": [
       "Jana Toom"
-     ]
+     ],
+     "result": {
+      "outcome": "ADOPTED",
+      "for": 468,
+      "against": 135,
+      "abst": 40
+     }
     },
     {
      "id": "V-64",
@@ -3337,7 +3364,13 @@
      ],
      "people": [
       "Gabriella Gerzsenyi"
-     ]
+     ],
+     "result": {
+      "outcome": "ADOPTED",
+      "for": 524,
+      "against": 112,
+      "abst": 6
+     }
     },
     {
      "id": "V-76",
@@ -3360,7 +3393,13 @@
      ],
      "people": [
       "Giusi Princi"
-     ]
+     ],
+     "result": {
+      "outcome": "ADOPTED",
+      "for": 417,
+      "against": 171,
+      "abst": 51
+     }
     },
     {
      "id": "V-46",
@@ -3383,7 +3422,13 @@
      ],
      "people": [
       "Tomáš Zdechovský"
-     ]
+     ],
+     "result": {
+      "outcome": "ADOPTED",
+      "for": 436,
+      "against": 123,
+      "abst": 85
+     }
     },
     {
      "id": "V-32",
@@ -3406,7 +3451,13 @@
      ],
      "people": [
       "Jan-Christoph Oetjen"
-     ]
+     ],
+     "result": {
+      "outcome": "ADOPTED",
+      "for": 542,
+      "against": 49,
+      "abst": 53
+     }
     },
     {
      "id": "V-87",
@@ -3422,7 +3473,13 @@
      ],
      "docs": [
       "RC-B10-0553/2026"
-     ]
+     ],
+     "result": {
+      "outcome": "ADOPTED",
+      "for": 464,
+      "against": 42,
+      "abst": 84
+     }
     },
     {
      "id": "D-10",
@@ -3574,7 +3631,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-16",
+   "fetched": "2026-12-17",
    "place": "Estrasburgo",
    "final": false
   },
@@ -3843,7 +3900,7 @@
     }
    ],
    "source": "agenda",
-   "fetched": "2026-12-16",
+   "fetched": "2026-12-17",
    "place": "Estrasburgo",
    "final": false
   },

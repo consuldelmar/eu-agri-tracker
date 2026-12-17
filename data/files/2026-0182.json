@@ -377,16 +377,7 @@
    "source": "ep"
   }
  ],
- "scheduled": [
-  {
-   "id": "ep-pl-MTG-PL-2026-12-16-OJ-ITM-V-34",
-   "date": "2026-12-16",
-   "body": "Pleno del PE",
-   "title": "Votación (punto V-34)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-16_ES.html",
-   "source": "ep"
-  }
- ],
+ "scheduled": [],
  "council_docs": [],
  "tags": [],
  "progress": {
@@ -419,10 +410,7 @@
   "current_label": "Pleno del PE",
   "hint": "",
   "next_label": "",
-  "next_date": {
-   "date": "2026-12-16",
-   "body": "Pleno del PE"
-  }
+  "next_date": null
  },
  "followed": false,
  "follow_url": ""
