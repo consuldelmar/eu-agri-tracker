@@ -4,7 +4,7 @@
  "type": "COD",
  "title": "Producción y comercialización de materiales de reproducción vegetal en la Unión, modificación de los Reglamentos (UE) 2016/2031, (UE) 2017/625 y (UE) 2018/848 del Parlamento Europeo y del Consejo y derogación de las Directivas 66/401/CEE, 66/402/CEE, 68/193/CEE, 2002/53/CE, 2002/54/CE, 2002/55/CE, 2002/56/CE, 2002/57/CE, 2008/72/CE y 2008/90 del Consejo (Reglamento sobre materiales de reproducción vegetal)",
  "title_en": "Production and marketing of plant reproductive material in the Union, amending Regulations (EU) 2016/2031, 2017/625 and 2018/848 of the European Parliament and of the Council, and repealing Council Directives 66/401/EEC, 66/402/EEC, 68/193/EEC, 2002/53/EC, 2002/54/EC, 2002/55/EC, 2002/56/EC, 2002/57/EC, 2008/72/EC and 2008/90/EC (Regulation on plant reproductive material)",
- "stage": "Acuerdo provisional aprobado en comisión",
+ "stage": "Remitido a comisión",
  "ongoing": true,
  "committees": [
   {
@@ -154,7 +154,7 @@
   }
  ],
  "started": "2023-10-19",
- "last_activity": "2026-07-14",
+ "last_activity": "2026-12-17",
  "events": [
   {
    "date": "2023-10-19",
@@ -309,9 +309,21 @@
    ]
   },
   {
+   "date": "2024-11-13",
+   "type": "REFERRAL",
+   "title": "Remitido a comisión",
+   "docs": []
+  },
+  {
    "date": "2026-07-14",
    "type": "COMMITTEE_APPROVE_PROVISIONAL_AGREEMENT",
    "title": "Acuerdo provisional aprobado en comisión",
+   "docs": []
+  },
+  {
+   "date": "2026-12-17",
+   "type": "REFERRAL",
+   "title": "Remitido a comisión",
    "docs": []
   }
  ],

@@ -9874,7 +9874,9 @@
    "url": "https://data.consilium.europa.eu/doc/document/CM-5437-2026-INIT/en/pdf",
    "date": "2026-12-11",
    "step": "Mandato de negociación con el PE",
-   "refs": [],
+   "refs": [
+    "2026/0346(COD)"
+   ],
    "read": true,
    "ref_titles": {},
    "meeting_date": "2026-12-16",
@@ -10651,6 +10653,297 @@
     "17079/26"
    ],
    "cm_clean": true
+  },
+  "ST-17193-2026-REV-3": {
+   "id": "ST-17193-2026-REV-3",
+   "code": "ST 17193/26 REV 3",
+   "kind": "agenda",
+   "body": "Coreper I",
+   "title": "PERMANENT REPRESENTATIVES COMMITTEE (Part 1)",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17193-2026-REV-3/en/pdf",
+   "date": "2026-12-18",
+   "step": "Mandato de negociación con el PE",
+   "refs": [],
+   "read": true,
+   "ref_titles": {},
+   "meeting_date": "2026-12-18",
+   "doc_numbers": [
+    "16767/26",
+    "16950/26",
+    "16989/26",
+    "16992/26",
+    "16999/26",
+    "17011/26",
+    "17099/26",
+    "2014/45",
+    "2014/47"
+   ],
+   "cm_clean": true
+  },
+  "WK-18194-2026-INIT": {
+   "id": "WK-18194-2026-INIT",
+   "code": "WK 18194/26",
+   "kind": "document",
+   "body": "Coreper I",
+   "title": "List of Working Parties and Committees officially organised in Lithuania under the Lithuanian Presidency (First Half of 2027)",
+   "url": "https://data.consilium.europa.eu/doc/document/WK-18194-2026-INIT/en/pdf",
+   "date": "2026-11-27",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
+  },
+  "WK-16509-2026-INIT": {
+   "id": "WK-16509-2026-INIT",
+   "code": "WK 16509/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Biotech Act Regulation\n- Comments from the delegations",
+   "url": "https://data.consilium.europa.eu/doc/document/WK-16509-2026-INIT/en/pdf",
+   "date": "2026-11-03",
+   "step": null,
+   "refs": [
+    "2025/0406(COD)"
+   ],
+   "read": true,
+   "ref_titles": {}
+  },
+  "WK-17357-2026-INIT": {
+   "id": "WK-17357-2026-INIT",
+   "code": "WK 17357/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Market situation, in particular following the invasion of Ukraine\n- Comments from Poland",
+   "url": "https://data.consilium.europa.eu/doc/document/WK-17357-2026-INIT/en/pdf",
+   "date": "2026-11-10",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-17405-2026-ADD-1": {
+   "id": "ST-17405-2026-ADD-1",
+   "code": "ST 17405/26 ADD 1",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "ANNEX to the Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulation (EU) 2021/2115 as regards measures responding to the severe increase in fertiliser and energy prices due to the impact of the Middle East crisis, as regards enhancing water resilience and climate preparedness, and as regards simplification and the adaptation of certain interventions to the end of the CAP programming period, and amending Regulation (EU) 2021/2116 as regards the payment of advances and the scrutiny of transactions and repealing Council Regulation (EC) No 870/2004",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17405-2026-ADD-1/en/pdf",
+   "date": "2026-12-17",
+   "step": null,
+   "refs": [
+    "2026/0410(COD)"
+   ],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-17405-2026-INIT": {
+   "id": "ST-17405-2026-INIT",
+   "code": "ST 17405/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulation (EU) 2021/2115 as regards measures responding to the severe increase in fertiliser and energy prices due to the impact of the Middle East crisis, as regards enhancing water resilience and climate preparedness, and as regards simplification and the adaptation of certain interventions to the end of the CAP programming period, and amending Regulation (EU) 2021/2116 as regards the payment of advances and the scrutiny of transactions and repealing Council Regulation (EC) No 870/2004",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17405-2026-INIT/en/pdf",
+   "date": "2026-12-17",
+   "step": null,
+   "refs": [
+    "2026/0410(COD)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2026/0410(COD)": "REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulation (EU) 2021/2115 as regards measures responding to the severe increase in fertiliser and energy prices due to the impact of the Middle East crisis, as regards enhancing water resilience and climate preparedness, and as regards simplification and the adaptation of certain interventions to the end of the CAP programming perio"
+   }
+  },
+  "ST-15172-2026-INIT": {
+   "id": "ST-15172-2026-INIT",
+   "code": "ST 15172/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Draft Council conclusions on the Progress Report on the implementation of the EU Maritime Security Strategy (EUMSS)",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-15172-2026-INIT/en/pdf",
+   "date": "2026-11-06",
+   "step": "Informe de situación",
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-16986-2026-INIT": {
+   "id": "ST-16986-2026-INIT",
+   "code": "ST 16986/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL laying down management, conservation and control measures applicable in the Convention area of the South East Atlantic Fisheries Organisation (SEAFO) - Mandate for negotiations with the European Parliament",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16986-2026-INIT/en/pdf",
+   "date": "2026-12-09",
+   "step": "Mandato de negociación con el PE",
+   "refs": [
+    "2026/0346(COD)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2026/0346(COD)": "REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL laying down management, conservation and control measures applicable in the Convention area of the South East Atlantic Fisheries Organisation (SEAFO)"
+   }
+  },
+  "ST-17420-2026-ADD-1": {
+   "id": "ST-17420-2026-ADD-1",
+   "code": "ST 17420/26 ADD 1",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "ANNEX to the Proposal for a Council Decision on the signing of the Framework Agreement on Comprehensive Partnership and Cooperation between the European Union, of the one part, and the People's Republic of Bangladesh, of the other part",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17420-2026-ADD-1/en/pdf",
+   "date": "2026-12-17",
+   "step": null,
+   "refs": [
+    "2026/0401(NLE)"
+   ],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-17420-2026-INIT": {
+   "id": "ST-17420-2026-INIT",
+   "code": "ST 17420/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Proposal for a COUNCIL DECISION on the signing of the Framework Agreement on Comprehensive Partnership and Cooperation between the European Union, of the one part, and the People's Republic of Bangladesh, of the other part",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17420-2026-INIT/en/pdf",
+   "date": "2026-12-17",
+   "step": null,
+   "refs": [
+    "2026/0401(NLE)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2026/0401(NLE)": "COUNCIL DECISION on the signing of the Framework Agreement on Comprehensive Partnership and Cooperation between the European Union, of the one part, and the People's Republic of Bangladesh, of the other part"
+   }
+  },
+  "ST-17422-2026-ADD-1": {
+   "id": "ST-17422-2026-ADD-1",
+   "code": "ST 17422/26 ADD 1",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Proposal for a COUNCIL DECISION on the conclusion of the Framework Agreement on Comprehensive Partnership and Cooperation between the European Union, of the one part, and the People's Republic of Bangladesh, of the other part",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17422-2026-ADD-1/en/pdf",
+   "date": "2026-12-17",
+   "step": null,
+   "refs": [
+    "2026/0402(NLE)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2026/0402(NLE)": "COUNCIL DECISION on the conclusion of the Framework Agreement on Comprehensive Partnership and Cooperation between the European Union, of the one part, and the People's Republic of Bangladesh, of the other part"
+   }
+  },
+  "ST-17422-2026-INIT": {
+   "id": "ST-17422-2026-INIT",
+   "code": "ST 17422/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Proposal for a COUNCIL DECISION on the conclusion of the Framework Agreement on Comprehensive Partnership and Cooperation between the European Union, of the one part, and the People's Republic of Bangladesh, of the other part",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17422-2026-INIT/en/pdf",
+   "date": "2026-12-17",
+   "step": null,
+   "refs": [
+    "2026/0402(NLE)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2026/0402(NLE)": "COUNCIL DECISION on the conclusion of the Framework Agreement on Comprehensive Partnership and Cooperation between the European Union, of the one part, and the People's Republic of Bangladesh, of the other part"
+   }
+  },
+  "ST-17427-2026-ADD-1": {
+   "id": "ST-17427-2026-ADD-1",
+   "code": "ST 17427/26 ADD 1",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "ANNEX to the Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL implementing the bilateral safeguard clause of the EU-Australia Free Trade Agreement for agricultural goods",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17427-2026-ADD-1/en/pdf",
+   "date": "2026-12-17",
+   "step": null,
+   "refs": [
+    "2026/0404(COD)"
+   ],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-17427-2026-INIT": {
+   "id": "ST-17427-2026-INIT",
+   "code": "ST 17427/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL implementing the bilateral safeguard clause of the EU-Australia Free Trade Agreement for agricultural goods",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17427-2026-INIT/en/pdf",
+   "date": "2026-12-17",
+   "step": null,
+   "refs": [
+    "2026/0404(COD)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2026/0404(COD)": "REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL implementing the bilateral safeguard clause of the EU-Australia Free Trade Agreement for agricultural goods"
+   }
+  },
+  "ST-17441-2026-ADD-1": {
+   "id": "ST-17441-2026-ADD-1",
+   "code": "ST 17441/26 ADD 1",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "ANNEX to the Proposal for a COUNCIL DECISION on the signing of the Agreement between the European Union and Australia on trade in wine",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17441-2026-ADD-1/en/pdf",
+   "date": "2026-12-17",
+   "step": null,
+   "refs": [
+    "2026/0406(NLE)"
+   ],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-17441-2026-INIT": {
+   "id": "ST-17441-2026-INIT",
+   "code": "ST 17441/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Proposal for a COUNCIL DECISION on the signing of the Agreement between the European Union and Australia on trade in wine",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17441-2026-INIT/en/pdf",
+   "date": "2026-12-17",
+   "step": null,
+   "refs": [
+    "2026/0406(NLE)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2026/0406(NLE)": "COUNCIL DECISION on the signing of the Agreement between the European Union and Australia on trade in wine"
+   }
+  },
+  "ST-17443-2026-ADD-1": {
+   "id": "ST-17443-2026-ADD-1",
+   "code": "ST 17443/26 ADD 1",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "ANNEX to the Proposal for a COUNCIL DECISION on the conclusion of the Agreement between the European Union and Australia on trade in wine",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17443-2026-ADD-1/en/pdf",
+   "date": "2026-12-17",
+   "step": null,
+   "refs": [
+    "2026/0407(NLE)"
+   ],
+   "read": true,
+   "ref_titles": {}
+  },
+  "ST-17443-2026-INIT": {
+   "id": "ST-17443-2026-INIT",
+   "code": "ST 17443/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Proposal for a COUNCIL DECISION on the conclusion of the Agreement between the European Union and Australia on trade in wine",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17443-2026-INIT/en/pdf",
+   "date": "2026-12-17",
+   "step": null,
+   "refs": [
+    "2026/0407(NLE)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2026/0407(NLE)": "COUNCIL DECISION on the conclusion of the Agreement between the European Union and Australia on trade in wine"
+   }
   }
  },
  "first_run_done": true,

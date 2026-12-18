@@ -1,0 +1,90 @@
+{
+ "ref": "2026/0407(NLE)",
+ "id": "2026-0407",
+ "type": "NLE",
+ "title": "",
+ "title_en": "",
+ "stage": "",
+ "ongoing": true,
+ "committees": [],
+ "people": [],
+ "started": null,
+ "last_activity": null,
+ "events": [],
+ "docs": [],
+ "amendments": {
+  "plenary": 0,
+  "committee_documents": 0
+ },
+ "ep_scheduled": [],
+ "links": {
+  "oeil": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0407(NLE)",
+  "eurlex": "https://eur-lex.europa.eu/procedure/EN/2026_407",
+  "law_tracker": "https://law-tracker.europa.eu/procedure/2026_407?lang=en",
+  "ep_data": "https://data.europarl.europa.eu/api/v2/procedures/2026-0407?format=application%2Fld%2Bjson"
+ },
+ "scope": [
+  "citado en documentos de agricultura y pesca del Consejo"
+ ],
+ "agenda": [],
+ "scheduled": [],
+ "council_docs": [
+  {
+   "id": "ST-17443-2026-ADD-1",
+   "code": "ST 17443/26 ADD 1",
+   "date": "2026-12-17",
+   "title": "ANNEX to the Proposal for a COUNCIL DECISION on the conclusion of the Agreement between the European Union and Australia on trade in wine",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17443-2026-ADD-1/en/pdf",
+   "kind": "document",
+   "body": "Consejo",
+   "step": null,
+   "meeting_date": null
+  },
+  {
+   "id": "ST-17443-2026-INIT",
+   "code": "ST 17443/26",
+   "date": "2026-12-17",
+   "title": "Proposal for a COUNCIL DECISION on the conclusion of the Agreement between the European Union and Australia on trade in wine",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17443-2026-INIT/en/pdf",
+   "kind": "document",
+   "body": "Consejo",
+   "step": null,
+   "meeting_date": null
+  }
+ ],
+ "tags": [],
+ "progress": {
+  "stages": [
+   {
+    "key": "start",
+    "label": "Inicio",
+    "state": "current",
+    "date": null,
+    "detail": ""
+   },
+   {
+    "key": "ep_committee",
+    "label": "Comisión del PE",
+    "state": "pending",
+    "date": null,
+    "detail": ""
+   },
+   {
+    "key": "ep_plenary",
+    "label": "Pleno del PE",
+    "state": "pending",
+    "date": null,
+    "detail": ""
+   }
+  ],
+  "done": 0,
+  "total": 3,
+  "current": "start",
+  "current_label": "Inicio",
+  "hint": "",
+  "next_label": "Comisión del PE",
+  "next_date": null
+ },
+ "followed": false,
+ "follow_url": ""
+}

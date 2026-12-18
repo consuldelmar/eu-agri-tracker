@@ -4,7 +4,7 @@
  "type": "INI",
  "title": "Papel de la pesca y la acuicultura sostenibles en la economía azul mediterránea",
  "title_en": "Role of sustainable fisheries and aquaculture in the Mediterranean blue economy",
- "stage": "Remitido a comisión",
+ "stage": "Proyecto de informe presentado en comisión",
  "ongoing": true,
  "committees": [
   {
@@ -60,16 +60,37 @@
   }
  ],
  "started": "2026-03-12",
- "last_activity": "2026-03-12",
+ "last_activity": "2026-12-15",
  "events": [
   {
    "date": "2026-03-12",
    "type": "REFERRAL",
    "title": "Remitido a comisión",
    "docs": []
+  },
+  {
+   "date": "2026-12-15",
+   "type": "COMMITTEE_TABLING_REPORT",
+   "title": "Proyecto de informe presentado en comisión",
+   "docs": [
+    {
+     "id": "PECH-PR-792090",
+     "title": "Proyecto de informe PECH (792090)",
+     "url": "https://www.europarl.europa.eu/doceo/document/PECH-PR-792090_EN.pdf",
+     "kind": "draft_report"
+    }
+   ]
   }
  ],
- "docs": [],
+ "docs": [
+  {
+   "id": "PECH-PR-792090",
+   "title": "Proyecto de informe PECH (792090)",
+   "url": "https://www.europarl.europa.eu/doceo/document/PECH-PR-792090_EN.pdf",
+   "kind": "draft_report",
+   "date": "2026-12-15"
+  }
+ ],
  "amendments": {
   "plenary": 0,
   "committee_documents": 0

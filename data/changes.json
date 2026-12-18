@@ -3716,5 +3716,93 @@
   "importance": "normal",
   "seen": "2026-12-17",
   "file_id": "2026-3038"
+ },
+ {
+  "id": "60a3cfc9a480",
+  "date": "2026-12-17",
+  "ref": "2023/0227(COD)",
+  "kind": "event",
+  "text": "2026-12-17: Remitido a comisión",
+  "url": "",
+  "importance": "high",
+  "seen": "2026-12-18",
+  "file_id": "2023-0227"
+ },
+ {
+  "id": "8a0e4192ceb1",
+  "date": "2026-12-15",
+  "ref": "2026/2029(INI)",
+  "kind": "event",
+  "text": "2026-12-15: Proyecto de informe presentado en comisión",
+  "url": "https://www.europarl.europa.eu/doceo/document/PECH-PR-792090_EN.pdf",
+  "importance": "high",
+  "seen": "2026-12-18",
+  "file_id": "2026-2029"
+ },
+ {
+  "id": "ecfcf4f7b1a2",
+  "date": "2026-12-15",
+  "ref": "2026/2029(INI)",
+  "kind": "doc",
+  "text": "Nuevo documento: Proyecto de informe PECH (792090)",
+  "url": "https://www.europarl.europa.eu/doceo/document/PECH-PR-792090_EN.pdf",
+  "importance": "low",
+  "seen": "2026-12-18",
+  "file_id": "2026-2029"
+ },
+ {
+  "id": "4665bc4c8973",
+  "date": "2026-12-09",
+  "ref": "2026/0346(COD)",
+  "kind": "council_doc",
+  "text": "Consejo: Mandato de negociación con el PE — ST 16986/26",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-16986-2026-INIT/en/pdf",
+  "importance": "high",
+  "seen": "2026-12-18",
+  "file_id": "2026-0346"
+ },
+ {
+  "id": "585746811de6",
+  "date": "2026-12-18",
+  "ref": "2026/0404(COD)",
+  "kind": "new",
+  "text": "Nuevo expediente en seguimiento: 2026/0404(COD)",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0404(COD)",
+  "importance": "normal",
+  "seen": "2026-12-18",
+  "file_id": "2026-0404"
+ },
+ {
+  "id": "b7de6f4c9886",
+  "date": "2026-12-18",
+  "ref": "2026/0407(NLE)",
+  "kind": "new",
+  "text": "Nuevo expediente en seguimiento: 2026/0407(NLE)",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0407(NLE)",
+  "importance": "normal",
+  "seen": "2026-12-18",
+  "file_id": "2026-0407"
+ },
+ {
+  "id": "08c3e2a4d3ac",
+  "date": "2026-12-18",
+  "ref": "2026/0410(COD)",
+  "kind": "new",
+  "text": "Nuevo expediente en seguimiento: 2026/0410(COD)",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0410(COD)",
+  "importance": "normal",
+  "seen": "2026-12-18",
+  "file_id": "2026-0410"
+ },
+ {
+  "id": "5672d450dde1",
+  "date": "2026-12-18",
+  "ref": "2026/0406(NLE)",
+  "kind": "new",
+  "text": "Nuevo expediente en seguimiento: COUNCIL DECISION on the signing of the Agreement between the European Union and Australia on trade in wine",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0406(NLE)",
+  "importance": "normal",
+  "seen": "2026-12-18",
+  "file_id": "2026-0406"
  }
 ]
