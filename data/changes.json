@@ -3804,5 +3804,27 @@
   "importance": "normal",
   "seen": "2026-12-18",
   "file_id": "2026-0406"
+ },
+ {
+  "id": "2ffc80a5fd68",
+  "date": "2026-12-18",
+  "ref": "2025/0235(COD)",
+  "kind": "event",
+  "text": "2026-12-18: Presentado al Pleno",
+  "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0354_EN.html",
+  "importance": "low",
+  "seen": "2026-12-18",
+  "file_id": "2025-0235"
+ },
+ {
+  "id": "8a472dc9dec0",
+  "date": "2026-12-18",
+  "ref": "2025/0235(COD)",
+  "kind": "doc",
+  "text": "Nuevo documento: Informe A10-0354/2026",
+  "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0354_EN.html",
+  "importance": "low",
+  "seen": "2026-12-18",
+  "file_id": "2025-0235"
  }
 ]

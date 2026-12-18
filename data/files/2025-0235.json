@@ -212,7 +212,7 @@
   }
  ],
  "started": "2025-10-23",
- "last_activity": "2026-12-14",
+ "last_activity": "2026-12-18",
  "events": [
   {
    "date": "2025-10-23",
@@ -283,6 +283,19 @@
    "type": "COMMITTEE_ADOPTING_REPORT",
    "title": "Informe aprobado en comisión",
    "docs": []
+  },
+  {
+   "date": "2026-12-18",
+   "type": "TABLING_PLENARY",
+   "title": "Presentado al Pleno",
+   "docs": [
+    {
+     "id": "A-10-2026-0354",
+     "title": "Informe A10-0354/2026",
+     "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0354_EN.html",
+     "kind": "report"
+    }
+   ]
   }
  ],
  "docs": [
@@ -320,6 +333,13 @@
    "url": "https://www.europarl.europa.eu/doceo/document/BUDG-AD-786808_EN.pdf",
    "kind": "opinion",
    "date": "2026-07-15"
+  },
+  {
+   "id": "A-10-2026-0354",
+   "title": "Informe A10-0354/2026",
+   "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0354_EN.html",
+   "kind": "report",
+   "date": "2026-12-18"
   }
  ],
  "amendments": {
