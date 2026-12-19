@@ -10944,6 +10944,84 @@
    "ref_titles": {
     "2026/0407(NLE)": "COUNCIL DECISION on the conclusion of the Agreement between the European Union and Australia on trade in wine"
    }
+  },
+  "CM-5551-2026-INIT": {
+   "id": "CM-5551-2026-INIT",
+   "code": "CM 5551/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Bilateral EU-UK consultations on fishing opportunities for 2027 - Authorisation to use the written procedure - Authorisation of the approval of the specification of the Union position in English only - Approval of the specification of the Union position = START OF THE WRITTEN PROCEDURE",
+   "url": "https://data.consilium.europa.eu/doc/document/CM-5551-2026-INIT/en/pdf",
+   "date": "2026-12-18",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
+  },
+  "CM-5552-2026-INIT": {
+   "id": "CM-5552-2026-INIT",
+   "code": "CM 5552/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Bilateral EU-UK consultations on fishing opportunities for 2027 - Authorisation to use the written procedure - Authorisation of the approval of the specification of the Union position in English only - Approval of the specification of the Union position = END OF THE WRITTEN PROCEDURE",
+   "url": "https://data.consilium.europa.eu/doc/document/CM-5552-2026-INIT/en/pdf",
+   "date": "2026-12-18",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {}
+  },
+  "CM-4636-2026-REV-1": {
+   "id": "CM-4636-2026-REV-1",
+   "code": "CM 4636/26 REV 1",
+   "kind": "agenda",
+   "body": "Grupo de trabajo: Defence Industry (DIWP)",
+   "title": "Ad hoc Working Party on preparedness, response capability and resilience to future crises",
+   "url": "https://data.consilium.europa.eu/doc/document/CM-4636-2026-REV-1/en/pdf",
+   "date": "2026-11-04",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {},
+   "meeting_date": "2026-11-09",
+   "doc_numbers": [],
+   "cm_clean": true
+  },
+  "CM-5430-2026-INIT": {
+   "id": "CM-5430-2026-INIT",
+   "code": "CM 5430/26",
+   "kind": "agenda",
+   "body": "Consejo",
+   "title": "Meeting of the Antici Group (Simplification)",
+   "url": "https://data.consilium.europa.eu/doc/document/CM-5430-2026-INIT/en/pdf",
+   "date": "2026-12-18",
+   "step": null,
+   "refs": [],
+   "read": true,
+   "ref_titles": {},
+   "meeting_date": "2027-01-07",
+   "doc_numbers": [
+    "19574/26",
+    "19763/26"
+   ],
+   "cm_clean": true
+  },
+  "ST-17237-2026-INIT": {
+   "id": "ST-17237-2026-INIT",
+   "code": "ST 17237/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Regulation of the European Parliament and of the Council amending Regulation (EU) 2019/1753 as regards amendments to the Common Regulations under the Lisbon Agreement for the Protection of Appellations of Origin and their International Registration and the Geneva Act of the Lisbon Agreement on Appellations of Origin and Geographical Indications",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17237-2026-INIT/en/pdf",
+   "date": "2026-12-18",
+   "step": null,
+   "refs": [
+    "2026/0044(COD)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2026/0044(COD)": "Regulation of the European Parliament and of the Council amending Regulation (EU) 2019/1753 as regards amendments to the Common Regulations under the Lisbon Agreement for the Protection of Appellations of Origin and their International Registration and the Geneva Act of the Lisbon Agreement on Appellations of Origin and Geographical Indications (PE 63/26 REV1, 18 November 2026)"
+   }
   }
  },
  "first_run_done": true,
