@@ -1528,8 +1528,6 @@
    "meeting_date": null
   }
  ],
- "followed": true,
- "follow_url": "https://github.com/consuldelmar/eu-agri-tracker/issues/5",
  "tags": [
   "MFF 2028-2034",
   "Pesca",
@@ -1608,5 +1606,7 @@
   "hint": "La comisión del PE prepara y vota su informe",
   "next_label": "Posición del PE",
   "next_date": null
- }
+ },
+ "followed": true,
+ "follow_url": "https://github.com/consuldelmar/eu-agri-tracker/issues/5"
 }

@@ -11056,6 +11056,83 @@
    "ref_titles": {
     "2023/0448(COD)": "Regulation of the European Parliament and of the Council on the protection of animals during transport and related operations, amending Council Regulation (EC) No 1255/97 and repealing Council Regulation (EC) No 1/2005"
    }
+  },
+  "ST-17193-2026-REV-4": {
+   "id": "ST-17193-2026-REV-4",
+   "code": "ST 17193/26 REV 4",
+   "kind": "agenda",
+   "body": "Coreper I",
+   "title": "PERMANENT REPRESENTATIVES COMMITTEE (Part 1)",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17193-2026-REV-4/en/pdf",
+   "date": "2026-12-20",
+   "step": "Mandato de negociación con el PE",
+   "refs": [],
+   "read": true,
+   "ref_titles": {},
+   "meeting_date": "2026-12-20",
+   "doc_numbers": [
+    "16767/26",
+    "16950/26",
+    "16989/26",
+    "16992/26",
+    "16999/26",
+    "17011/26",
+    "17099/26",
+    "2014/45",
+    "2014/47"
+   ],
+   "cm_clean": true
+  },
+  "ST-17210-2026-ADD-1": {
+   "id": "ST-17210-2026-ADD-1",
+   "code": "ST 17210/26 ADD 1",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Proposal for a COUNCIL REGULATION fixing for 2027, and in some cases also for 2028 and 2029, the fishing opportunities for certain fish stocks, applicable in Union waters and, for Union fishing vessels, in certain non-Union waters - Consolidated version post-Council",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17210-2026-ADD-1/en/pdf",
+   "date": "2026-12-20",
+   "step": null,
+   "refs": [
+    "2026/0349(NLE)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2026/0349(NLE)": "COUNCIL REGULATION fixing for 2027, and in some cases also for 2028 and 2029, the fishing opportunities for certain fish stocks, applicable in Union waters and, for Union fishing vessels, in certain non- Union waters"
+   }
+  },
+  "ST-17210-2026-ADD-2": {
+   "id": "ST-17210-2026-ADD-2",
+   "code": "ST 17210/26 ADD 2",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Proposal for a COUNCIL REGULATION fixing for 2027, and in some cases also for 2028 and 2029, the fishing opportunities for certain fish stocks, applicable in Union waters and, for Union fishing vessels, in certain non-Union waters - Consolidated version post-Council",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17210-2026-ADD-2/en/pdf",
+   "date": "2026-12-20",
+   "step": null,
+   "refs": [
+    "2026/0349(NLE)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2026/0349(NLE)": "COUNCIL REGULATION fixing for 2027, and in some cases also for 2028 and 2029, the fishing opportunities for certain fish stocks, applicable in Union waters and, for Union fishing vessels, in certain non- Union waters"
+   }
+  },
+  "ST-17210-2026-INIT": {
+   "id": "ST-17210-2026-INIT",
+   "code": "ST 17210/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Proposal for a COUNCIL REGULATION fixing for 2027, and in some cases also for 2028 and 2029, the fishing opportunities for certain fish stocks, applicable in Union waters and, for Union fishing vessels, in certain non-Union waters - Consolidated version post-Council",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17210-2026-INIT/en/pdf",
+   "date": "2026-12-20",
+   "step": null,
+   "refs": [
+    "2026/0349(NLE)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2026/0349(NLE)": "COUNCIL REGULATION fixing for 2027, and in some cases also for 2028 and 2029, the fishing opportunities for certain fish stocks, applicable in Union waters and, for Union fishing vessels, in certain non- Union waters"
+   }
   }
  },
  "first_run_done": true,

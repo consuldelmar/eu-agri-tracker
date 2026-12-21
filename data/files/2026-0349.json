@@ -9,7 +9,7 @@
  "committees": [],
  "people": [],
  "started": "2026-11-03",
- "last_activity": "2026-12-08",
+ "last_activity": "2026-12-20",
  "events": [
   {
    "date": "2026-11-05",
@@ -261,6 +261,39 @@
    "body": "Grupo de trabajo: Fisheries Policy",
    "step": "Texto de compromiso de la Presidencia",
    "meeting_date": "2026-12-10"
+  },
+  {
+   "id": "ST-17210-2026-ADD-1",
+   "code": "ST 17210/26 ADD 1",
+   "date": "2026-12-20",
+   "title": "Proposal for a COUNCIL REGULATION fixing for 2027, and in some cases also for 2028 and 2029, the fishing opportunities for certain fish stocks, applicable in Union waters and, for Union fishing vessels, in certain non-Union waters - Consolidated version post-Council",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17210-2026-ADD-1/en/pdf",
+   "kind": "document",
+   "body": "Consejo",
+   "step": null,
+   "meeting_date": null
+  },
+  {
+   "id": "ST-17210-2026-ADD-2",
+   "code": "ST 17210/26 ADD 2",
+   "date": "2026-12-20",
+   "title": "Proposal for a COUNCIL REGULATION fixing for 2027, and in some cases also for 2028 and 2029, the fishing opportunities for certain fish stocks, applicable in Union waters and, for Union fishing vessels, in certain non-Union waters - Consolidated version post-Council",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17210-2026-ADD-2/en/pdf",
+   "kind": "document",
+   "body": "Consejo",
+   "step": null,
+   "meeting_date": null
+  },
+  {
+   "id": "ST-17210-2026-INIT",
+   "code": "ST 17210/26",
+   "date": "2026-12-20",
+   "title": "Proposal for a COUNCIL REGULATION fixing for 2027, and in some cases also for 2028 and 2029, the fishing opportunities for certain fish stocks, applicable in Union waters and, for Union fishing vessels, in certain non-Union waters - Consolidated version post-Council",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17210-2026-INIT/en/pdf",
+   "kind": "document",
+   "body": "Consejo",
+   "step": null,
+   "meeting_date": null
   }
  ],
  "tags": [],
