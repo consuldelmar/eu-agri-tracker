@@ -3870,5 +3870,27 @@
   "importance": "low",
   "seen": "2026-12-21",
   "file_id": "2026-0349"
+ },
+ {
+  "id": "500fc05ec9b7",
+  "date": "2026-12-17",
+  "ref": "2026/0302(COD)",
+  "kind": "event",
+  "text": "2026-12-17: Proyecto de informe presentado en comisión",
+  "url": "https://www.europarl.europa.eu/doceo/document/PECH-PR-799767_EN.pdf",
+  "importance": "high",
+  "seen": "2026-12-21",
+  "file_id": "2026-0302"
+ },
+ {
+  "id": "f67151254291",
+  "date": "2026-12-17",
+  "ref": "2026/0302(COD)",
+  "kind": "doc",
+  "text": "Nuevo documento: Proyecto de informe PECH (799767)",
+  "url": "https://www.europarl.europa.eu/doceo/document/PECH-PR-799767_EN.pdf",
+  "importance": "low",
+  "seen": "2026-12-21",
+  "file_id": "2026-0302"
  }
 ]
