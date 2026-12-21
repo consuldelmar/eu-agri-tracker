@@ -1,5 +1,5 @@
 {
- "started": "2026-12-21T18:52:22+00:00",
+ "started": "2026-12-21T21:49:40+00:00",
  "parliament": {
   "changed_in_feed": 314,
   "files_read": 310,
@@ -28,8 +28,8 @@
   "from_parliament": 0,
   "council_only": 15
  },
- "changes": 2,
- "finished": "2026-12-21T19:02:11+00:00",
+ "changes": 0,
+ "finished": "2026-12-21T21:58:36+00:00",
  "requests": 380,
  "request_errors": 0,
  "files": 395,
