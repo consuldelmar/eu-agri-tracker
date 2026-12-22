@@ -901,18 +901,18 @@
   {
    "date": "2026-05-18",
    "type": "COMMITTEE_TABLING_AMENDMENT",
-   "title": "Enmiendas presentadas en comisión (7 documentos)",
+   "title": "Enmiendas presentadas en comisión (5 documentos)",
    "docs": [
+    {
+     "id": "ITRE-AM-788896",
+     "title": "Enmiendas en comisión ITRE (788896)",
+     "url": "https://www.europarl.europa.eu/doceo/document/ITRE-AM-788896_EN.pdf",
+     "kind": "committee_amendments"
+    },
     {
      "id": "ITRE-AM-788849",
      "title": "Enmiendas en comisión ITRE (788849)",
      "url": "https://www.europarl.europa.eu/doceo/document/ITRE-AM-788849_EN.pdf",
-     "kind": "committee_amendments"
-    },
-    {
-     "id": "ITRE-AM-788894",
-     "title": "Enmiendas en comisión ITRE (788894)",
-     "url": "https://www.europarl.europa.eu/doceo/document/ITRE-AM-788894_EN.pdf",
      "kind": "committee_amendments"
     },
     {
@@ -922,27 +922,15 @@
      "kind": "committee_amendments"
     },
     {
-     "id": "ITRE-AM-788893",
-     "title": "Enmiendas en comisión ITRE (788893)",
-     "url": "https://www.europarl.europa.eu/doceo/document/ITRE-AM-788893_EN.pdf",
-     "kind": "committee_amendments"
-    },
-    {
      "id": "ITRE-AM-788905",
      "title": "Enmiendas en comisión ITRE (788905)",
      "url": "https://www.europarl.europa.eu/doceo/document/ITRE-AM-788905_EN.pdf",
      "kind": "committee_amendments"
     },
     {
-     "id": "ITRE-AM-788895",
-     "title": "Enmiendas en comisión ITRE (788895)",
-     "url": "https://www.europarl.europa.eu/doceo/document/ITRE-AM-788895_EN.pdf",
-     "kind": "committee_amendments"
-    },
-    {
-     "id": "ITRE-AM-788892",
-     "title": "Enmiendas en comisión ITRE (788892)",
-     "url": "https://www.europarl.europa.eu/doceo/document/ITRE-AM-788892_EN.pdf",
+     "id": "ITRE-AM-788902",
+     "title": "Enmiendas en comisión ITRE (788902)",
+     "url": "https://www.europarl.europa.eu/doceo/document/ITRE-AM-788902_EN.pdf",
      "kind": "committee_amendments"
     }
    ]
@@ -991,15 +979,15 @@
    "title": "Votación en el Pleno",
    "docs": [
     {
-     "id": "PV-10-2026-11-25-ITM-008-07",
-     "title": "Acta del Pleno",
-     "url": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-ITM-008-07_EN.html",
-     "kind": "minutes"
-    },
-    {
      "id": "CRE-10-2026-11-25-ITM-008-07",
      "title": "Debate en el Pleno (acta literal)",
      "url": "https://www.europarl.europa.eu/doceo/document/CRE-10-2026-11-25-ITM-008-07_EN.html",
+     "kind": "minutes"
+    },
+    {
+     "id": "PV-10-2026-11-25-ITM-008-07",
+     "title": "Acta del Pleno",
+     "url": "https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-ITM-008-07_EN.html",
      "kind": "minutes"
     }
    ]
@@ -1090,16 +1078,16 @@
    "date": "2026-05-07"
   },
   {
-   "id": "ITRE-AM-788849",
-   "title": "Enmiendas en comisión ITRE (788849)",
-   "url": "https://www.europarl.europa.eu/doceo/document/ITRE-AM-788849_EN.pdf",
+   "id": "ITRE-AM-788896",
+   "title": "Enmiendas en comisión ITRE (788896)",
+   "url": "https://www.europarl.europa.eu/doceo/document/ITRE-AM-788896_EN.pdf",
    "kind": "committee_amendments",
    "date": "2026-05-18"
   },
   {
-   "id": "ITRE-AM-788894",
-   "title": "Enmiendas en comisión ITRE (788894)",
-   "url": "https://www.europarl.europa.eu/doceo/document/ITRE-AM-788894_EN.pdf",
+   "id": "ITRE-AM-788849",
+   "title": "Enmiendas en comisión ITRE (788849)",
+   "url": "https://www.europarl.europa.eu/doceo/document/ITRE-AM-788849_EN.pdf",
    "kind": "committee_amendments",
    "date": "2026-05-18"
   },
@@ -1111,13 +1099,6 @@
    "date": "2026-05-18"
   },
   {
-   "id": "ITRE-AM-788893",
-   "title": "Enmiendas en comisión ITRE (788893)",
-   "url": "https://www.europarl.europa.eu/doceo/document/ITRE-AM-788893_EN.pdf",
-   "kind": "committee_amendments",
-   "date": "2026-05-18"
-  },
-  {
    "id": "ITRE-AM-788905",
    "title": "Enmiendas en comisión ITRE (788905)",
    "url": "https://www.europarl.europa.eu/doceo/document/ITRE-AM-788905_EN.pdf",
@@ -1125,16 +1106,9 @@
    "date": "2026-05-18"
   },
   {
-   "id": "ITRE-AM-788895",
-   "title": "Enmiendas en comisión ITRE (788895)",
-   "url": "https://www.europarl.europa.eu/doceo/document/ITRE-AM-788895_EN.pdf",
-   "kind": "committee_amendments",
-   "date": "2026-05-18"
-  },
-  {
-   "id": "ITRE-AM-788892",
-   "title": "Enmiendas en comisión ITRE (788892)",
-   "url": "https://www.europarl.europa.eu/doceo/document/ITRE-AM-788892_EN.pdf",
+   "id": "ITRE-AM-788902",
+   "title": "Enmiendas en comisión ITRE (788902)",
+   "url": "https://www.europarl.europa.eu/doceo/document/ITRE-AM-788902_EN.pdf",
    "kind": "committee_amendments",
    "date": "2026-05-18"
   },
@@ -1155,7 +1129,7 @@
  ],
  "amendments": {
   "plenary": 0,
-  "committee_documents": 7
+  "committee_documents": 5
  },
  "ep_scheduled": [
   {

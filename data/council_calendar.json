@@ -520,26 +520,6 @@
   "refs": []
  },
  {
-  "id": "council-wp-agri-mpo_372846",
-  "date": "2027-01-20",
-  "source": "council",
-  "body": "Grupo de trabajo del Consejo",
-  "title": "Grupo de trabajo: Horizontal Agricultural Questions (Organic Farming)",
-  "description": "",
-  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/1/wp-on-horizontal-agricultural-questions-organic-farming-(372846)/",
-  "refs": []
- },
- {
-  "id": "council-wp-agri-mpo_372865",
-  "date": "2027-01-21",
-  "source": "council",
-  "body": "Grupo de trabajo del Consejo",
-  "title": "Grupo de trabajo: Fisheries Policy",
-  "description": "",
-  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/1/wp-on-fisheries-policy-(372865)/",
-  "refs": []
- },
- {
   "id": "council-wp-agri-mpo_372891",
   "date": "2027-01-21",
   "source": "council",
@@ -910,6 +890,16 @@
   "refs": []
  },
  {
+  "id": "council-wp-agri-mpo_371432",
+  "date": "2026-11-23",
+  "source": "council",
+  "body": "Grupo de trabajo del Consejo",
+  "title": "Grupo de trabajo: Int. Food And Agric. Questions (Food And Agric Organization Of The United Nations (Fao))",
+  "description": "",
+  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2026/11/wp-on-int-food-and-agric-questions-food-and-agric-organization-of-the-united-nations-fao-(371432)/",
+  "refs": []
+ },
+ {
   "id": "council-coreper-mpo_368521",
   "date": "2027-01-06",
   "source": "council",
@@ -957,16 +947,6 @@
   "title": "Coreper 2 - Permanent Representatives Committee (posible)",
   "description": "",
   "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/1/poss-coreper-2-permanent-representatives-committee-(373270)/",
-  "refs": []
- },
- {
-  "id": "council-coreper-mpo_368580",
-  "date": "2027-01-22",
-  "source": "council",
-  "body": "Coreper I",
-  "title": "Coreper 1 - Permanent Representatives Committee (posible)",
-  "description": "",
-  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/1/poss-coreper-1-permanent-representatives-committee-(368580)/",
   "refs": []
  },
  {
@@ -1407,6 +1387,16 @@
   "title": "Coreper 2 - Permanent Representatives Committee",
   "description": "",
   "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/5/coreper-2-permanent-representatives-committee-(368679)/",
+  "refs": []
+ },
+ {
+  "id": "council-coreper-mpo_368678",
+  "date": "2027-05-05",
+  "source": "council",
+  "body": "Coreper I",
+  "title": "Coreper 1 - Permanent Representatives Committee",
+  "description": "",
+  "url": "https://www.consilium.europa.eu//en/meetings/mpo/2027/5/coreper-1-permanent-representatives-committee-(368678)/",
   "refs": []
  },
  {
