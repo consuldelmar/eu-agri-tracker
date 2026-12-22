@@ -109,6 +109,15 @@
    "role": "rapporteur",
    "committee": "IMCO",
    "since": "2026-11-16"
+  },
+  {
+   "id": "256853",
+   "name": "Klara DOSTALOVA",
+   "group": "PfE",
+   "country": "CZ",
+   "role": "shadow",
+   "committee": "IMCO",
+   "since": "2026-12-01"
   }
  ],
  "started": "2026-10-22",

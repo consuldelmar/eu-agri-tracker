@@ -200,7 +200,7 @@
    "source": "ep",
    "body": "Pleno del PE",
    "title": "Votación (punto V-67)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-10-22_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-10-22_ES.html",
    "refs": [
     "2026/2054(INI)"
    ]
@@ -221,14 +221,12 @@
    "date": "2026-10-22",
    "body": "Pleno del PE",
    "title": "Votación (punto V-67)",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-10-22_EN.html",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-10-22_ES.html",
    "source": "ep"
   }
  ],
  "scheduled": [],
  "council_docs": [],
- "followed": false,
- "follow_url": "",
  "tags": [
   "Cohesión"
  ],
@@ -263,5 +261,7 @@
   "hint": "",
   "next_label": "",
   "next_date": null
- }
+ },
+ "followed": false,
+ "follow_url": ""
 }
