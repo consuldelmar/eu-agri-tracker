@@ -1,5 +1,5 @@
 {
- "started": "2026-12-23T19:41:37+00:00",
+ "started": "2026-12-23T22:50:45+00:00",
  "parliament": {
   "changed_in_feed": 1,
   "files_read": 1,
@@ -19,7 +19,7 @@
   "coreper": "50 meetings",
   "AGNDCSA": "500 documents in feed",
   "AGNDCRP1": "500 documents in feed",
-  "THMAF": "500 documents in feed",
+  "THMAF": "0 documents in feed",
   "cited_documents": "0 read (0 with a file number), 0 left",
   "pdfs": "0 read, 0 left for the next run",
   "press": "3 relevant press releases"
@@ -29,7 +29,7 @@
   "council_only": 15
  },
  "changes": 0,
- "finished": "2026-12-23T19:42:54+00:00",
+ "finished": "2026-12-23T22:52:00+00:00",
  "requests": 67,
  "request_errors": 0,
  "files": 395,
