@@ -1,15 +1,15 @@
 {
- "started": "2026-12-23T11:48:57+00:00",
+ "started": "2026-12-23T16:30:22+00:00",
  "parliament": {
-  "changed_in_feed": 421,
-  "files_read": 420,
+  "changed_in_feed": 1,
+  "files_read": 1,
   "queue_left": 0,
   "tracked": 395,
   "failed": 0,
-  "throttled": 1
+  "throttled": 0
  },
  "plenary": {
-  "read": 4,
+  "read": 0,
   "left": 2,
   "days": 132
  },
@@ -19,9 +19,9 @@
   "coreper": "50 meetings",
   "AGNDCSA": "500 documents in feed",
   "AGNDCRP1": "500 documents in feed",
-  "THMAF": "0 documents in feed",
+  "THMAF": "500 documents in feed",
   "cited_documents": "0 read (0 with a file number), 0 left",
-  "pdfs": "0 read, 0 left for the next run",
+  "pdfs": "5 read, 0 left for the next run",
   "press": "3 relevant press releases"
  },
  "council_cited": {
@@ -29,8 +29,8 @@
   "council_only": 15
  },
  "changes": 0,
- "finished": "2026-12-23T12:02:12+00:00",
- "requests": 511,
+ "finished": "2026-12-23T16:33:07+00:00",
+ "requests": 72,
  "request_errors": 0,
  "files": 395,
  "problems": []
