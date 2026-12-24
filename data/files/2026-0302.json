@@ -94,9 +94,26 @@
    "title": "Orden del día (CM 5301/26 COR 1)",
    "url": "https://data.consilium.europa.eu/doc/document/CM-5301-2026-COR-1/en/pdf",
    "source": "council"
+  },
+  {
+   "id": "ep-com-PECH-2027-01-14",
+   "date": "2027-01-14",
+   "body": "Comisión PECH del PE",
+   "title": "Orden del día de la reunión",
+   "url": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iCmOj/PECH-OJ-2027-01-14-1/PECH-OJ-2027-01-14-1_en.pdf",
+   "source": "ep"
   }
  ],
- "scheduled": [],
+ "scheduled": [
+  {
+   "id": "ep-com-PECH-2027-01-14",
+   "date": "2027-01-14",
+   "body": "Comisión PECH del PE",
+   "title": "Orden del día de la reunión",
+   "url": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iCmOj/PECH-OJ-2027-01-14-1/PECH-OJ-2027-01-14-1_en.pdf",
+   "source": "ep"
+  }
+ ],
  "council_docs": [
   {
    "id": "ST-13992-2026-ADD-2",
@@ -273,7 +290,10 @@
   "current_label": "Posición del PE",
   "hint": "El PE fija su posición o el mandato para negociar",
   "next_label": "Trílogos",
-  "next_date": null
+  "next_date": {
+   "date": "2027-01-14",
+   "body": "Comisión PECH del PE"
+  }
  },
  "followed": false,
  "follow_url": ""

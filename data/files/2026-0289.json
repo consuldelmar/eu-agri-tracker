@@ -140,8 +140,26 @@
  "scope": [
   "PECH (responsable)"
  ],
- "agenda": [],
- "scheduled": [],
+ "agenda": [
+  {
+   "id": "ep-com-PECH-2027-01-14",
+   "date": "2027-01-14",
+   "body": "Comisión PECH del PE",
+   "title": "Orden del día de la reunión",
+   "url": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iCmOj/PECH-OJ-2027-01-14-1/PECH-OJ-2027-01-14-1_en.pdf",
+   "source": "ep"
+  }
+ ],
+ "scheduled": [
+  {
+   "id": "ep-com-PECH-2027-01-14",
+   "date": "2027-01-14",
+   "body": "Comisión PECH del PE",
+   "title": "Orden del día de la reunión",
+   "url": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iCmOj/PECH-OJ-2027-01-14-1/PECH-OJ-2027-01-14-1_en.pdf",
+   "source": "ep"
+  }
+ ],
  "council_docs": [
   {
    "id": "ST-17059-2026-INIT",
@@ -230,7 +248,10 @@
   "current_label": "Posición del PE",
   "hint": "El PE fija su posición o el mandato para negociar",
   "next_label": "Trílogos",
-  "next_date": null
+  "next_date": {
+   "date": "2027-01-14",
+   "body": "Comisión PECH del PE"
+  }
  },
  "followed": true,
  "follow_url": "https://github.com/consuldelmar/eu-agri-tracker/issues/4"

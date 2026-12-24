@@ -8117,6 +8117,7 @@
    "step": "Orientación general",
    "refs": [
     "2023/0227(COD)",
+    "2025/0400(COD)",
     "2026/0290(COD)",
     "2026/0309(NLE)",
     "2026/0310(NLE)",
@@ -8412,7 +8413,9 @@
    "url": "https://data.consilium.europa.eu/doc/document/ST-16487-2026-INIT/en/pdf",
    "date": "2026-11-30",
    "step": "Orientación general",
-   "refs": [],
+   "refs": [
+    "2025/0400(COD)"
+   ],
    "read": true,
    "ref_titles": {},
    "meeting_date": "2026-12-02",
@@ -9003,6 +9006,7 @@
    "date": "2026-12-04",
    "step": "Orientación general",
    "refs": [
+    "2025/0400(COD)",
     "2026/0085(COD)",
     "2026/0302(COD)",
     "2026/0325(COD)"
@@ -11260,6 +11264,40 @@
    "meeting_date": "2027-01-18",
    "doc_numbers": [],
    "cm_clean": true
+  },
+  "ST-15919-2026-COR-1": {
+   "id": "ST-15919-2026-COR-1",
+   "code": "ST 15919/26 COR 1",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Proposal for a DIRECTIVE OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Directives (EU) 2018/2001, (EU) 2019/944, (EU) 2024/1788 as regards acceleration of permit-granting procedures - Analysis of the final compromise text with a view to agreement",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-15919-2026-COR-1/en/pdf",
+   "date": "2026-12-04",
+   "step": "Texto final de compromiso (acuerdo con el PE)",
+   "refs": [
+    "2025/0400(COD)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2025/0400(COD)": "DIRECTIVE OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Directives (EU) 2018/2001, (EU) 2019/944, (EU) 2024/1788 as regards acceleration of permit-granting procedures"
+   }
+  },
+  "ST-15919-2026-INIT": {
+   "id": "ST-15919-2026-INIT",
+   "code": "ST 15919/26",
+   "kind": "document",
+   "body": "Consejo",
+   "title": "Proposal for a DIRECTIVE OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Directives (EU) 2018/2001, (EU) 2019/944, (EU) 2024/1788 as regards acceleration of permit-granting procedures - Analysis of the final compromise text with a view to agreement",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-15919-2026-INIT/en/pdf",
+   "date": "2026-11-27",
+   "step": "Texto final de compromiso (acuerdo con el PE)",
+   "refs": [
+    "2025/0400(COD)"
+   ],
+   "read": true,
+   "ref_titles": {
+    "2025/0400(COD)": "DIRECTIVE OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Directives (EU) 2018/2001, (EU) 2019/944, (EU) 2024/1788 as regards acceleration of permit-granting procedures"
+   }
   }
  },
  "first_run_done": true,

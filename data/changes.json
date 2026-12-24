@@ -3903,5 +3903,38 @@
   "importance": "normal",
   "seen": "2026-12-22",
   "file_id": "2026-0268"
+ },
+ {
+  "id": "ace0f592b544",
+  "date": "2026-12-24",
+  "ref": "2026/2029(INI)",
+  "kind": "scheduled",
+  "text": "Previsto: Comisión PECH del PE, 2027-01-14 — Orden del día de la reunión",
+  "url": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iCmOj/PECH-OJ-2027-01-14-1/PECH-OJ-2027-01-14-1_en.pdf",
+  "importance": "high",
+  "seen": "2026-12-24",
+  "file_id": "2026-2029"
+ },
+ {
+  "id": "4aee038fbe2d",
+  "date": "2026-12-24",
+  "ref": "2026/0302(COD)",
+  "kind": "scheduled",
+  "text": "Previsto: Comisión PECH del PE, 2027-01-14 — Orden del día de la reunión",
+  "url": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iCmOj/PECH-OJ-2027-01-14-1/PECH-OJ-2027-01-14-1_en.pdf",
+  "importance": "high",
+  "seen": "2026-12-24",
+  "file_id": "2026-0302"
+ },
+ {
+  "id": "c03a9db46803",
+  "date": "2026-12-24",
+  "ref": "2026/0289(COD)",
+  "kind": "scheduled",
+  "text": "Previsto: Comisión PECH del PE, 2027-01-14 — Orden del día de la reunión",
+  "url": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iCmOj/PECH-OJ-2027-01-14-1/PECH-OJ-2027-01-14-1_en.pdf",
+  "importance": "high",
+  "seen": "2026-12-24",
+  "file_id": "2026-0289"
  }
 ]
