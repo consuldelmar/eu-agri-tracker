@@ -1,8 +1,8 @@
 {
- "started": "2026-12-27T16:35:42+00:00",
+ "started": "2026-12-28T13:40:37+00:00",
  "parliament": {
-  "changed_in_feed": 1,
-  "files_read": 1,
+  "changed_in_feed": 0,
+  "files_read": 0,
   "queue_left": 0,
   "tracked": 395,
   "failed": 0,
@@ -18,7 +18,7 @@
   "wp-agri": "41 meetings",
   "coreper": "50 meetings",
   "AGNDCSA": "500 documents in feed",
-  "AGNDCRP1": "0 documents in feed",
+  "AGNDCRP1": "500 documents in feed",
   "THMAF": "500 documents in feed",
   "cited_documents": "0 read (0 with a file number), 0 left",
   "pdfs": "0 read, 0 left for the next run",
@@ -29,8 +29,8 @@
   "council_only": 15
  },
  "changes": 0,
- "finished": "2026-12-27T16:37:04+00:00",
- "requests": 75,
+ "finished": "2026-12-28T13:42:06+00:00",
+ "requests": 77,
  "request_errors": 0,
  "files": 395,
  "problems": []
