@@ -1,5 +1,5 @@
 {
- "started": "2027-01-01T13:11:46+00:00",
+ "started": "2027-01-01T17:17:37+00:00",
  "parliament": {
   "changed_in_feed": 0,
   "files_read": 0,
@@ -9,7 +9,7 @@
   "throttled": 0
  },
  "plenary": {
-  "read": 4,
+  "read": 0,
   "left": 0,
   "days": 134
  },
@@ -29,9 +29,9 @@
   "council_only": 15
  },
  "changes": 0,
- "finished": "2027-01-01T13:18:18+00:00",
- "requests": 117,
- "request_errors": 21,
+ "finished": "2027-01-01T17:20:55+00:00",
+ "requests": 81,
+ "request_errors": 9,
  "files": 395,
  "problems": []
 }
